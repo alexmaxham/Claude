@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 # Publishes the AH tools in tools/ (plain static files) at https://alexmaxham.github.io/Claude/:
 # the Image Resizer at the root, the Screenshot Framer at /screenshot-framer/, Photo Compare at /photo-compare/
-# and the Samsung Watch and Google Store Watch dashboards at /samsung-watch/ and /google-store-watch/.
+# and the Samsung, Google Store and Apple.com Watch dashboards at /samsung-watch/, /google-store-watch/ and /apple-com-watch/.
 on:
   push:
     branches: [main, claude/gamified-todo-app-wc0pod]
@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p _site/image-resizer
           cd tools
-          cp -r index.html styles.css app.js zip.js meta.js alt-text.js assets.js assets screenshot-framer photo-compare site-watch samsung-watch google-store-watch ../_site/
+          cp -r index.html styles.css app.js zip.js meta.js alt-text.js assets.js assets screenshot-framer photo-compare site-watch samsung-watch google-store-watch apple-com-watch ../_site/
           # The resizer first lived at /Claude/image-resizer/; send that old link to the new home.
           cp moved.html ../_site/image-resizer/index.html
       - if: github.event_name != 'pull_request'

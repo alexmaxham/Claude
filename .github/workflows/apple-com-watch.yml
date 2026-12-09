@@ -1,0 +1,35 @@
+name: Apple.com Watch
+
+# Every 6 hours: Apple's site and online store in every country (www.apple.com), new, updated
+# and removed pages and new images and videos, with Apple's own captions. Findings go to the
+# apple-com-watch-data branch; dashboard: https://alexmaxham.github.io/Claude/apple-com-watch/
+# Optional: an APPLE_COM_WATCH_WEBHOOK secret (Discord or Slack incoming webhook) gets a summary.
+on:
+  schedule:
+    - cron: "59 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: "Only these countries, comma separated (e.g. us,uk,jp). Empty for all."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apple-com-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    uses: ./.github/workflows/site-watch.yml
+    with:
+      site: apple
+      data_branch: apple-com-watch-data
+      state_dir: site-watch-state/apple
+      cache_prefix: apple-com-watch-db-
+      dashboard: https://alexmaxham.github.io/Claude/apple-com-watch/
+      countries: ${{ github.event.inputs.countries }}
+    secrets:
+      webhook: ${{ secrets.APPLE_COM_WATCH_WEBHOOK }}

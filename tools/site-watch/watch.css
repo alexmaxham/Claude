@@ -79,6 +79,8 @@
 .tile-img img, .tile-img video { width: 100%; height: 100%; object-fit: contain; display: block; }
 .tile .name { overflow-wrap: anywhere; color: var(--text); text-decoration: none; }
 .tile .name:hover { text-decoration: underline; }
+.tile .caption { color: var(--text); font-size: 12.5px; line-height: 1.4; }
+.tile-note { display: grid; place-items: center; height: 100%; padding: 8px; text-align: center; color: var(--text-2); }
 .tile .from { color: var(--text-2); overflow-wrap: anywhere; }
 .tile .from a { color: var(--text-2); }
 
