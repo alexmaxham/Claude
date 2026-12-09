@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "run": 2,
+   "started_at": "2026-12-09T23:19:47+00:00",
+   "finished_at": "2026-12-09T23:38:07+00:00",
+   "baseline": false,
+   "countries": 91,
+   "pages_in_sitemaps": 3120656,
+   "pages_opened": 10074,
+   "counts": {
+    "new_pages": 24,
+    "changed_pages": 13929,
+    "removed_pages": 93,
+    "new_images": 1264
+   },
+   "file": "runs/2026-12-09/2026-12-09T2319.json"
+  },
+  {
    "run": 1,
    "started_at": "2026-12-09T21:07:30+00:00",
    "finished_at": "2026-12-09T21:29:46+00:00",
@@ -17,7 +33,7 @@
    "file": "runs/2026-12-09/2026-12-09T2107.json"
   }
  ],
- "updated_at": "2026-12-09T21:29:46+00:00",
+ "updated_at": "2026-12-09T23:38:07+00:00",
  "country_names": {
   "ae": "UAE",
   "ae_ar": "UAE (Arabic)",
@@ -111,7 +127,10 @@
   "uz_ru": "Uzbekistan (Russian)",
   "uz_uz": "Uzbekistan (Uzbek)",
   "vn": "Vietnam",
-  "za": "South Africa"
+  "za": "South Africa",
+  "gb": "United Kingdom",
+  "pr": "Puerto Rico",
+  "default": "No country"
  },
  "country_codes": [
   "ae",
@@ -205,5 +224,7 @@
   "uz_uz",
   "vn",
   "za"
- ]
+ ],
+ "site": "samsung",
+ "site_name": "Samsung Watch"
 }
