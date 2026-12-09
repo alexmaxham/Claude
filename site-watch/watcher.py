@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""Samsung Watch: finds new pages and images on samsung.com in every country.
+"""Site Watch: finds new pages and images on a manufacturer's site, in every country.
+
+Sites (choose with --site): samsung (www.samsung.com) and google-store (store.google.com).
 
 Each run:
-  1. Reads https://www.samsung.com/robots.txt for the list of country sitemaps.
+  1. Finds the site's country sitemaps (from robots.txt).
   2. Walks every country's sitemap tree and records each page with its lastmod.
-     Pages not seen before are new; pages whose lastmod moved are changed;
+     Pages not seen before are new; pages whose lastmod moved are updated;
      pages that dropped out of a sitemap that was read in full are removed.
-  3. Opens each country's home page, the new and changed pages, and a slice of
-     pages never opened before, and collects every images.samsung.com picture
-     on them. A picture is reported as new only when it turns up on a page that
-     is itself new, or one opened on an earlier run. Pictures on pages opened for
-     the first time are added quietly, so the backlog doesn't swamp the report.
+  3. Opens each country's home page, the new and updated pages, and a slice of
+     pages never opened before, and collects every picture and video from the
+     site's image hosts on them. A picture is reported as new only when it turns
+     up on a page that is itself new, or one opened on an earlier run. Pictures on
+     pages opened for the first time are added quietly, so the backlog doesn't
+     swamp the report.
   4. Writes the findings as JSON and Markdown, and posts a summary to a
-     Discord or Slack webhook if SAMSUNG_WATCH_WEBHOOK is set.
+     Discord or Slack webhook if WATCH_WEBHOOK is set.
 
 The first run only builds the baseline and reports nothing.
 Standard library only: python3 watcher.py --help
@@ -37,20 +40,19 @@ import urllib.parse
 import urllib.request
 import zlib
 
-BASE = "https://www.samsung.com"
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-    "Chrome/131.0 Safari/537.36 SamsungWatch/1.0"
+    "Chrome/131.0 Safari/537.36 SiteWatch/1.0"
 )
 
-IMAGE_HOSTS = ("images.samsung.com", "image-us.samsung.com")
-IMAGE_RE = re.compile(
+SAMSUNG_IMAGE_HOSTS = ("images.samsung.com", "image-us.samsung.com")
+SAMSUNG_IMAGE_RE = re.compile(
     r"(?:https?:)?//(?:images|image-us)\.samsung\.com/[^\s\"'<>()\\,]+?"
     r"\.(?:jpe?g|png|webp|gif|avif|svg|mp4|webm)",
     re.IGNORECASE,
 )
 # Scene7 paths without a file extension: /is/image/samsung/p6pim/uk/sm-s938bzkdeub/gallery/...
-SCENE7_RE = re.compile(
+SAMSUNG_SCENE7_RE = re.compile(
     r"(?:https?:)?//images\.samsung\.com/is/image/samsung/[A-Za-z0-9_\-./%]+",
     re.IGNORECASE,
 )
@@ -75,6 +77,7 @@ COUNTRY_NAMES = {
     "si": "Slovenia", "sk": "Slovakia", "th": "Thailand", "tr": "Turkey", "tw": "Taiwan", "ua": "Ukraine",
     "uk": "United Kingdom", "us": "United States", "uy": "Uruguay", "uz_ru": "Uzbekistan (Russian)",
     "uz_uz": "Uzbekistan (Uzbek)", "vn": "Vietnam", "za": "South Africa",
+    "gb": "United Kingdom", "pr": "Puerto Rico", "default": "No country",
 }
 
 
@@ -227,11 +230,11 @@ CREATE TABLE IF NOT EXISTS runs (
 
 
 def short(url: str) -> str:
-    return url[len(BASE):] if url.startswith(BASE + "/") else url
+    return url[len(SITE.base):] if url.startswith(SITE.base + "/") else url
 
 
 def full(key: str) -> str:
-    return BASE + key if key.startswith("/") else key
+    return SITE.base + key if key.startswith("/") else key
 
 
 def open_db(path: str) -> sqlite3.Connection:
@@ -255,12 +258,12 @@ def unescape(url: str) -> str:
     return url.replace("&amp;", "&").strip()
 
 
-def country_of(url: str) -> str:
+def first_segment(url: str, default: str) -> str:
     path = urllib.parse.urlsplit(url).path.strip("/")
-    return path.split("/", 1)[0] if path else "global"
+    return path.split("/", 1)[0] if path else default
 
 
-def section_of(url: str, country: str) -> str:
+def samsung_section(url: str) -> str:
     rest = urllib.parse.urlsplit(url).path.strip("/").split("/")[1:]
     first = rest[0] if rest else ""
     if first in ("support", "business", "aboutsamsung", "offer", "offers", "explore", "news", "multistore"):
@@ -306,12 +309,12 @@ def walk_sitemap(fetcher: Fetcher, root: str, pages: dict, seen: set, read_ok: s
 # ------------------------------------------------------------------ images --
 
 
-def normalise_image(url: str) -> str | None:
+def samsung_image(url: str) -> str | None:
     url = url.replace("\\/", "/").replace("&amp;", "&")
     if url.startswith("//"):
         url = "https:" + url
     parts = urllib.parse.urlsplit(url)
-    if parts.hostname not in IMAGE_HOSTS:
+    if parts.hostname not in SAMSUNG_IMAGE_HOSTS:
         return None
     path = urllib.parse.unquote(parts.path).rstrip("/")
     # Drop Scene7 size presets and query strings; keep the asset itself.
@@ -321,12 +324,16 @@ def normalise_image(url: str) -> str | None:
     return f"https://{parts.hostname}{path}"
 
 
-def extract_images(html: str) -> set[str]:
-    html = html.replace("\\/", "/").replace("\\u002F", "/")
+def unescape_html(html: str) -> str:
+    return html.replace("\\/", "/").replace("\\u002F", "/").replace("\\u002f", "/").replace("\\x2F", "/")
+
+
+def samsung_images(html: str) -> set[str]:
+    html = unescape_html(html)
     found = set()
-    for rx in (IMAGE_RE, SCENE7_RE):
+    for rx in (SAMSUNG_IMAGE_RE, SAMSUNG_SCENE7_RE):
         for raw in rx.findall(html):
-            img = normalise_image(raw)
+            img = samsung_image(raw)
             if img:
                 found.add(img)
     # A Scene7 match can stop at a folder ("…/galaxy-z-flip7") when the file name follows
@@ -335,19 +342,114 @@ def extract_images(html: str) -> set[str]:
     return {u for u in found if u not in folders}
 
 
+# Google Store: product pictures on lh3.googleusercontent.com (an id, then "=w800" style options),
+# videos and some artwork on storage.googleapis.com/mannequin/blobs/<uuid>.<ext>.
+GOOGLE_LH3_RE = re.compile(r"(?:https?:)?//lh3\.googleusercontent\.com/([A-Za-z0-9_-]{30,})")
+GOOGLE_BLOB_RE = re.compile(
+    r"(?:https?:)?//storage\.googleapis\.com/mannequin/blobs/([0-9a-f-]{36}\.[a-z0-9]{2,5})", re.IGNORECASE
+)
+
+
+def google_images(html: str) -> set[str]:
+    html = unescape_html(html)
+    found = {f"https://lh3.googleusercontent.com/{m}" for m in GOOGLE_LH3_RE.findall(html)}
+    found |= {f"https://storage.googleapis.com/mannequin/blobs/{m}" for m in GOOGLE_BLOB_RE.findall(html)}
+    return found
+
+
+def google_section(url: str) -> str:
+    parts = urllib.parse.urlsplit(url).path.strip("/").split("/")
+    kind = parts[1] if len(parts) > 1 else ""
+    return {"product": "product", "config": "product", "category": "category",
+            "collection": "category", "magazine": "magazine"}.get(kind, "store" if not kind else "other")
+
+
+# ------------------------------------------------------------------- sites --
+
+
+class Site:
+    """Everything that differs between the sites watched."""
+
+    def __init__(self, key, name, base, sections, images, home=None, country_of=None,
+                 low_sections=(), sitemap_country=None, skip_countries=(), defaults=None):
+        self.key = key
+        self.name = name
+        self.base = base
+        self.section_of = sections          # url -> section
+        self.extract_images = images        # html -> set of image urls
+        self.low_sections = tuple(low_sections)  # opened after everything else
+        self.sitemap_country = sitemap_country   # sitemap url -> country, for one sitemap per country
+        self.skip_countries = set(skip_countries)
+        self.country_of = country_of or (lambda url: first_segment(url, "global"))
+        self.home = home or (lambda country, pages: f"{base}/{country}/")
+        self.defaults = defaults or {}
+
+    def countries(self, fetcher: "Fetcher", robots: "Robots") -> dict[str, list[str]]:
+        """country -> its sitemap urls."""
+        out: dict[str, list[str]] = {}
+        for sm in robots.sitemaps:
+            if not sm.startswith(self.base):
+                continue
+            if self.sitemap_country:
+                # The robots sitemap is an index of one sitemap per country.
+                text = fetcher.get(sm) or ""
+                for block in SITEMAP_BLOCK_RE.findall(text):
+                    m = LOC_RE.search(block)
+                    country = m and self.sitemap_country(unescape(m.group(1)))
+                    if country:
+                        out.setdefault(country, []).append(unescape(m.group(1)))
+            elif urllib.parse.urlsplit(sm).path != "/sitemap.xml":
+                out.setdefault(self.country_of(sm), []).append(sm)
+        return {c: v for c, v in out.items() if c not in self.skip_countries}
+
+
+def google_home(country: str, pages: dict) -> str:
+    # The store's home page carries ?hl=; use the one in the sitemap.
+    for url in pages:
+        if urllib.parse.urlsplit(url).path.rstrip("/") == f"/{country}":
+            return url
+    return f"https://store.google.com/{country}/"
+
+
+SITES = {
+    "samsung": Site(
+        key="samsung",
+        name="Samsung Watch",
+        base="https://www.samsung.com",
+        sections=samsung_section,
+        images=samsung_images,
+        low_sections=("support",),
+        defaults={"max_pages_per_country": 250, "backfill": 40, "baseline_scan": 150},
+    ),
+    "google-store": Site(
+        key="google-store",
+        name="Google Store Watch",
+        base="https://store.google.com",
+        sections=google_section,
+        images=google_images,
+        home=google_home,
+        country_of=lambda url: first_segment(url, "default"),
+        low_sections=("magazine",),
+        sitemap_country=lambda url: (re.search(r"/sitemap_([a-z]{2,3}(?:_[a-z]+)?)\.xml$", url) or [None, None])[1],
+        # sitemap_default lists the country-less addresses, which show whichever store
+        # the visitor's location picks: the US one from GitHub's servers.
+        skip_countries=("default",),
+        # Product pages are about 5 MB each, so open fewer per run.
+        defaults={"max_pages_per_country": 120, "backfill": 10, "baseline_scan": 40},
+    ),
+}
+SITE: Site = SITES["samsung"]
+
+
 # --------------------------------------------------------------------- run --
 
 
 def discover_countries(fetcher: Fetcher, only: list[str] | None) -> tuple[Robots, dict[str, list[str]]]:
-    text = fetcher.get(f"{BASE}/robots.txt")
+    text = fetcher.get(f"{SITE.base}/robots.txt")
     if not text:
         raise SystemExit("Could not read robots.txt")
     robots = Robots(text)
-    countries: dict[str, list[str]] = {}
-    for sm in robots.sitemaps:
-        if not sm.startswith(BASE) or urllib.parse.urlsplit(sm).path == "/sitemap.xml":
-            continue
-        countries.setdefault(country_of(sm), []).append(sm)
+    countries = SITE.countries(fetcher, robots)
     if only:
         countries = {c: v for c, v in countries.items() if c in only}
     return robots, countries
@@ -397,15 +499,14 @@ def run(args) -> dict:
             }
             n_new = n_changed = 0
             scan = []
-            home = f"{BASE}/{country}/"
-            scan.append((0, home))
+            scan.append((0, SITE.home(country, pages)))
             rows_new, rows_update = [], []
             for url, (lastmod, sitemap_url) in pages.items():
                 sitemap = sitemap_ids[sitemap_url]
                 page_country = country
-                section = section_of(url, country)
+                section = SITE.section_of(url)
                 old = known.get(url)
-                support = section == "support"
+                support = section in SITE.low_sections
                 if old is None:
                     rows_new.append((page_country, short(url), section, lastmod, sitemap, run_id, run_id))
                     if not baseline:
@@ -470,10 +571,11 @@ def run(args) -> dict:
                 db.commit()
             # Backfill: pages never opened, to grow the image baseline a little every run.
             # Consumer pages first; support pages are mostly manuals and spec sheets.
+            low = ",".join("?" * len(SITE.low_sections)) or "''"
             backlog = db.execute(
                 "SELECT url FROM pages WHERE country = ? AND scanned_run IS NULL AND removed_run IS NULL"
-                " AND url LIKE '/%' ORDER BY (section = 'support'), url LIMIT ?",
-                (country, args.backfill if not baseline else args.baseline_scan),
+                f" AND url LIKE '/%' ORDER BY (section IN ({low})), url LIMIT ?",
+                (country, *SITE.low_sections, args.backfill if not baseline else args.baseline_scan),
             ).fetchall()
             scan.extend((5, full(u)) for (u,) in backlog)
             to_scan[country] = scan
@@ -488,7 +590,7 @@ def run(args) -> dict:
         seen_urls = set()
         picked = []
         for prio, url in sorted(scan):
-            if url in seen_urls or not url.startswith(BASE + "/") or not robots.allowed(url):
+            if url in seen_urls or not url.startswith(SITE.base + "/") or not robots.allowed(url):
                 continue
             seen_urls.add(url)
             picked.append((country, url))
@@ -506,7 +608,7 @@ def run(args) -> dict:
     def do_page(target: tuple[str, str]):
         country, url = target
         html = fetcher.get(url, tries=2, timeout=60)
-        return country, url, (extract_images(html) if html is not None else None)
+        return country, url, (SITE.extract_images(html) if html is not None else None)
 
     with cf.ThreadPoolExecutor(max_workers=args.workers) as pool:
         for country, url, images in pool.map(do_page, targets):
@@ -542,6 +644,7 @@ def run(args) -> dict:
     db.commit()
 
     summary = {
+        "site": SITE.key,
         "run": run_id,
         "started_at": started,
         "finished_at": now_iso(),
@@ -605,6 +708,8 @@ def write_reports(result: dict, out_dir: str, keep_days: int) -> str:
     cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=keep_days)).isoformat()
     index["runs"] = [r for r in index["runs"] if r["started_at"] >= cutoff]
     index["updated_at"] = s["finished_at"]
+    index["site"] = SITE.key
+    index["site_name"] = SITE.name
     index["country_names"] = COUNTRY_NAMES
     index["country_codes"] = sorted(s["by_country"])
     with open(index_path, "w") as f:
@@ -615,7 +720,7 @@ def write_reports(result: dict, out_dir: str, keep_days: int) -> str:
 def markdown(result: dict, limit: int = 300) -> str:
     s = result["summary"]
     c = s["counts"]
-    lines = [f"# Samsung Watch, run {s['run']} ({s['started_at'][:16].replace('T', ' ')} UTC)", ""]
+    lines = [f"# {SITE.name}, run {s['run']} ({s['started_at'][:16].replace('T', ' ')} UTC)", ""]
     if s["baseline"]:
         lines.append(f"Baseline run: recorded {s['pages_in_sitemaps']:,} pages in {s['countries']} countries. "
                      "New pages and images are reported from the next run.")
@@ -643,10 +748,10 @@ def notify(result: dict, webhook: str, dashboard: str | None) -> None:
     c = s["counts"]
     if s["baseline"] or not (c["new_pages"] or c["new_images"]):
         return
-    head = f"Samsung Watch: {c['new_pages']} new pages and {c['new_images']} new images"
+    head = f"{SITE.name}: {c['new_pages']} new pages and {c['new_images']} new images"
     body = []
-    consumer = [p for p in result["new_pages"] if p["section"] != "support"]
-    support = [p for p in result["new_pages"] if p["section"] == "support"]
+    consumer = [p for p in result["new_pages"] if p["section"] not in SITE.low_sections]
+    support = [p for p in result["new_pages"] if p["section"] in SITE.low_sections]
     for p in (consumer + support)[:15]:
         body.append(f"• [{p['country']}] {p['url']}")
     for p in result["new_images"][:10]:
@@ -668,33 +773,41 @@ def notify(result: dict, webhook: str, dashboard: str | None) -> None:
 
 
 def main(argv=None) -> int:
+    global SITE
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--db", default="state/watch.db", help="SQLite state file (default: state/watch.db)")
-    p.add_argument("--out", default="findings", help="Folder for the reports (default: findings)")
+    p.add_argument("--site", choices=sorted(SITES), default="samsung", help="Site to watch (default: samsung)")
+    p.add_argument("--db", help="SQLite state file (default: state/<site>.db)")
+    p.add_argument("--out", help="Folder for the reports (default: findings/<site>)")
     p.add_argument("--countries", help="Comma-separated country codes to check, e.g. us,uk,de (default: all)")
     p.add_argument("--workers", type=int, default=8, help="Requests at a time (default: 8)")
     p.add_argument("--delay", type=float, default=0.1, help="Pause after each request, seconds (default: 0.1)")
-    p.add_argument("--max-pages-per-country", type=int, default=250,
-                   help="Most pages opened for images per country per run (default: 250)")
+    p.add_argument("--max-pages-per-country", type=int,
+                   help="Most pages opened for images per country per run (default: 250 Samsung, 120 Google)")
     p.add_argument("--max-pages", type=int, default=12000, help="Most pages opened per run (default: 12000)")
-    p.add_argument("--backfill", type=int, default=40,
-                   help="Pages never opened before to open per country per run (default: 40)")
-    p.add_argument("--baseline-scan", type=int, default=150,
-                   help="Pages per country opened on the baseline run (default: 150)")
+    p.add_argument("--backfill", type=int,
+                   help="Pages never opened before to open per country per run (default: 40 Samsung, 10 Google)")
+    p.add_argument("--baseline-scan", type=int,
+                   help="Pages per country opened on the baseline run (default: 150 Samsung, 40 Google)")
     p.add_argument("--keep-days", type=int, default=30, help="Days of runs listed in index.json (default: 30)")
     p.add_argument("--baseline", action="store_true", help="Record everything without reporting it")
     p.add_argument("--every", type=float, help="Keep running, every N hours (e.g. 6). Default: run once.")
     args = p.parse_args(argv)
     args.countries = [c.strip() for c in args.countries.split(",")] if args.countries else None
+    SITE = SITES[args.site]
+    for key, value in SITE.defaults.items():
+        if getattr(args, key) is None:
+            setattr(args, key, value)
+    args.db = args.db or f"state/{SITE.key}.db"
+    args.out = args.out or f"findings/{SITE.key}"
 
     while True:
         t0 = time.time()
         result = run(args)
         md = write_reports(result, args.out, args.keep_days)
         print(md if len(md) < 4000 else md[:4000] + "\n…")
-        webhook = os.environ.get("SAMSUNG_WATCH_WEBHOOK")
+        webhook = os.environ.get("WATCH_WEBHOOK")
         if webhook:
-            notify(result, webhook, os.environ.get("SAMSUNG_WATCH_DASHBOARD"))
+            notify(result, webhook, os.environ.get("WATCH_DASHBOARD"))
         log(f"Done in {(time.time() - t0) / 60:.1f} min")
         if not args.every:
             return 0
