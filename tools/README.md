@@ -75,3 +75,12 @@ Puts photos taken on different phones into one image so they can be compared, fo
 **Live:** https://alexmaxham.github.io/Claude/ (Image Resizer), https://alexmaxham.github.io/Claude/screenshot-framer/ and https://alexmaxham.github.io/Claude/photo-compare/
 
 The repo's GitHub Pages deploy (`.github/workflows/deploy.yml`) publishes this folder as the whole site on every push to the default branch. The resizer's first address, `/Claude/image-resizer/`, redirects to the root (`moved.html`). The pages ask search engines not to index them, but anyone with the link can open them.
+
+# Samsung Watch
+
+The dashboard for the Samsung Watch scraper (`samsung-watch/` at the repo root). It lists the new pages, new images, removed pages and updated pages found on samsung.com, across every country, in the last run, 24 hours, 7 days or 30 days. You can filter by country and section and search for a model number. The scraper runs every 6 hours in GitHub Actions and commits its findings to the `samsung-watch-data` branch, which the page reads from raw.githubusercontent.com. `?data=<folder>` points it at another copy of the findings.
+
+| File | What it is |
+|---|---|
+| `samsung-watch/index.html`, `watch.css` | The page and its styles |
+| `samsung-watch/watch.js` | Loads the findings, filters them, and draws the lists and image grid |
