@@ -1,0 +1,111 @@
+name: Site Watch (shared)
+
+# The steps every site watcher runs; samsung-watch.yml and google-store-watch.yml call it on
+# their own schedules. It runs site-watch/watcher.py for one site, keeps that site's state
+# (every page and image seen so far) in the Actions cache, and commits the findings to the
+# site's data branch, which its dashboard reads.
+on:
+  workflow_call:
+    inputs:
+      site:
+        description: "Site key in watcher.py, e.g. samsung or google-store"
+        required: true
+        type: string
+      data_branch:
+        description: "Branch the findings are committed to"
+        required: true
+        type: string
+      state_dir:
+        description: "Folder the state database lives in (cached between runs)"
+        required: true
+        type: string
+      cache_prefix:
+        description: "Actions cache key prefix for the state"
+        required: true
+        type: string
+      dashboard:
+        description: "Dashboard link for alerts"
+        required: true
+        type: string
+      countries:
+        description: "Only these countries, comma separated. Empty for all."
+        required: false
+        type: string
+        default: ""
+    secrets:
+      webhook:
+        description: "Discord or Slack incoming webhook for alerts (optional)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check out the findings branch
+        env:
+          DATA_BRANCH: ${{ inputs.data_branch }}
+        run: |
+          git config --global user.name "site-watch"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth 1 origin "$DATA_BRANCH"; then
+            git worktree add -B "$DATA_BRANCH" data FETCH_HEAD
+          else
+            git worktree add --detach data
+            git -C data checkout --orphan "$DATA_BRANCH"
+            git -C data rm -rfq --ignore-unmatch .
+          fi
+
+      - name: Restore what has been seen so far
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ inputs.state_dir }}
+          key: ${{ inputs.cache_prefix }}${{ github.run_id }}
+          restore-keys: ${{ inputs.cache_prefix }}
+
+      - name: Check the site
+        env:
+          WATCH_WEBHOOK: ${{ secrets.webhook }}
+          WATCH_DASHBOARD: ${{ inputs.dashboard }}
+          SITE: ${{ inputs.site }}
+          STATE_DIR: ${{ inputs.state_dir }}
+          COUNTRIES: ${{ inputs.countries }}
+        run: |
+          python3 site-watch/watcher.py --site "$SITE" \
+            --db "$STATE_DIR/watch.db" \
+            --out data/findings \
+            ${COUNTRIES:+--countries "$COUNTRIES"}
+
+      - name: Save what has been seen
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ inputs.state_dir }}
+          key: ${{ inputs.cache_prefix }}${{ github.run_id }}
+
+      - name: Commit the findings
+        env:
+          DATA_BRANCH: ${{ inputs.data_branch }}
+          DASHBOARD: ${{ inputs.dashboard }}
+          SITE: ${{ inputs.site }}
+        run: |
+          cd data
+          cat > README.md <<EOF
+          # Findings for $SITE
+
+          Written by the site watcher every 6 hours. \`findings/index.json\` lists the runs,
+          \`findings/latest.json\` is the newest, and \`findings/runs/<day>/\` holds each run as JSON and Markdown.
+          See the dashboard: $DASHBOARD
+          EOF
+          git add -A
+          git commit -qm "$SITE run ${{ github.run_number }}" || { echo "Nothing to commit"; exit 0; }
+          for i in 1 2 3; do git push origin "$DATA_BRANCH" && break; sleep $((i * 10)); done

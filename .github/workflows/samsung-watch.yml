@@ -1,9 +1,7 @@
 name: Samsung Watch
 
-# Every 6 hours: walk every samsung.com country sitemap, record new, updated and
-# removed pages and new images, and commit the findings to the samsung-watch-data
-# branch, which the dashboard at https://alexmaxham.github.io/Claude/samsung-watch/ reads.
-# The state (every page and image seen so far) is kept in the Actions cache.
+# Every 6 hours: every samsung.com country site, new, updated and removed pages and new images.
+# Findings go to the samsung-watch-data branch; dashboard: https://alexmaxham.github.io/Claude/samsung-watch/
 # Optional: a SAMSUNG_WATCH_WEBHOOK secret (Discord or Slack incoming webhook) gets a summary.
 on:
   schedule:
@@ -24,62 +22,14 @@ concurrency:
 
 jobs:
   watch:
-    runs-on: ubuntu-latest
-    timeout-minutes: 240
-    steps:
-      - uses: actions/checkout@v5
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Check out the findings branch
-        run: |
-          git config --global user.name "samsung-watch"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git fetch --depth 1 origin samsung-watch-data; then
-            git worktree add -B samsung-watch-data data FETCH_HEAD
-          else
-            git worktree add --detach data
-            git -C data checkout --orphan samsung-watch-data
-            git -C data rm -rfq --ignore-unmatch .
-          fi
-
-      - name: Restore what has been seen so far
-        uses: actions/cache/restore@v4
-        with:
-          path: samsung-watch/state
-          key: samsung-watch-db-${{ github.run_id }}
-          restore-keys: samsung-watch-db-
-
-      - name: Check samsung.com
-        env:
-          SAMSUNG_WATCH_WEBHOOK: ${{ secrets.SAMSUNG_WATCH_WEBHOOK }}
-          SAMSUNG_WATCH_DASHBOARD: https://alexmaxham.github.io/Claude/samsung-watch/
-          COUNTRIES: ${{ github.event.inputs.countries }}
-        run: |
-          python3 samsung-watch/watcher.py \
-            --db samsung-watch/state/watch.db \
-            --out data/findings \
-            ${COUNTRIES:+--countries "$COUNTRIES"}
-
-      - name: Save what has been seen
-        if: success()
-        uses: actions/cache/save@v4
-        with:
-          path: samsung-watch/state
-          key: samsung-watch-db-${{ github.run_id }}
-
-      - name: Commit the findings
-        run: |
-          cd data
-          cat > README.md <<'EOF'
-          # Samsung Watch findings
-
-          Written by the Samsung Watch workflow every 6 hours. `findings/index.json` lists the runs,
-          `findings/latest.json` is the newest, and `findings/runs/<day>/` holds each run as JSON and Markdown.
-          See the dashboard: https://alexmaxham.github.io/Claude/samsung-watch/
-          EOF
-          git add -A
-          git commit -qm "Samsung Watch run ${{ github.run_number }}" || { echo "Nothing to commit"; exit 0; }
-          for i in 1 2 3; do git push origin samsung-watch-data && break; sleep $((i * 10)); done
+    uses: ./.github/workflows/site-watch.yml
+    with:
+      site: samsung
+      data_branch: samsung-watch-data
+      # Same folder and cache key as before the watcher was shared, so the saved state carries on.
+      state_dir: samsung-watch/state
+      cache_prefix: samsung-watch-db-
+      dashboard: https://alexmaxham.github.io/Claude/samsung-watch/
+      countries: ${{ github.event.inputs.countries }}
+    secrets:
+      webhook: ${{ secrets.SAMSUNG_WATCH_WEBHOOK }}

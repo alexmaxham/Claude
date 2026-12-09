@@ -1,11 +1,15 @@
 'use strict';
 
-// Samsung Watch dashboard. Reads the findings that the Samsung Watch workflow
-// commits to the samsung-watch-data branch every 6 hours.
+// Site Watch dashboard, shared by the Samsung Watch and Google Store Watch pages.
+// Each page says where its findings are on its <body>:
+//   data-branch   the branch the watcher workflow commits the findings to every 6 hours
+//   data-base     the site's address, left off the links shown
+//   data-main     the site's main section, which gets no tag
 // ?data=<url of the findings folder> points it somewhere else (e.g. a local copy).
 
+const SITE = document.body.dataset;
 const DATA = new URLSearchParams(location.search).get('data') ||
-  'https://raw.githubusercontent.com/alexmaxham/Claude/samsung-watch-data/findings';
+  `https://raw.githubusercontent.com/alexmaxham/Claude/${SITE.branch}/findings`;
 const PAGE_SIZE = 300;
 
 const TABS = {
@@ -86,7 +90,10 @@ async function loadRuns(count) {
 
 function sectionMatches(item, section) {
   if (!section) return true;
-  if (section === 'other') return !['consumer', 'support', 'business'].includes(item.section);
+  if (section === 'other') {
+    const named = [...$('section').options].map((o) => o.value).filter((v) => v && v !== 'other');
+    return !named.includes(item.section);
+  }
   return item.section === section;
 }
 
@@ -156,18 +163,21 @@ function pageRows(list) {
       : item.lastmod ? `dated ${item.lastmod.slice(0, 10)}` : null;
     ul.append(el('li', {},
       el('span', { class: 'tag', title: countryName(item.country), text: item.country }),
-      item.section && item.section !== 'consumer' ? el('span', { class: 'tag tag-red', text: item.section }) : null,
-      el('a', { href: item.url, target: '_blank', rel: 'noopener', text: item.url.replace('https://www.samsung.com', '') }),
+      item.section && item.section !== SITE.main ? el('span', { class: 'tag tag-red', text: item.section }) : null,
+      el('a', { href: item.url, target: '_blank', rel: 'noopener', text: item.url.replace(SITE.base, '') }),
       meta ? el('span', { class: 'meta', text: meta }) : null));
   }
   return ul;
 }
 
 function thumb(url) {
-  if (/\.(mp4|webm)$/i.test(url)) {
+  if (/\.(mp4|webm|mov)$/i.test(url)) {
     return el('video', { src: `${url}#t=0.1`, muted: '', preload: 'metadata', playsinline: '' });
   }
-  const src = url.includes('/is/image/') ? `${url}?imwidth=320` : url;
+  // Ask the image hosts for a small copy: Samsung's Scene7 takes ?imwidth=, Google's lh3 takes =w.
+  const src = url.includes('/is/image/') ? `${url}?imwidth=320`
+    : url.includes('googleusercontent.com/') ? `${url}=w320`
+    : url;
   return el('img', { src, alt: '', loading: 'lazy', decoding: 'async' });
 }
 
@@ -177,10 +187,11 @@ function imageGrid(list) {
     const file = item.url.split('/').pop();
     grid.append(el('div', { class: 'tile' },
       el('a', { class: 'tile-img', href: item.url, target: '_blank', rel: 'noopener' }, thumb(item.url)),
-      el('a', { class: 'name', href: item.url, target: '_blank', rel: 'noopener', text: file }),
+      el('a', { class: 'name', href: item.url, target: '_blank', rel: 'noopener', title: file,
+        text: file.length > 48 ? `${file.slice(0, 28)}…` : file }),
       el('span', { class: 'from' },
         el('span', { class: 'tag', text: item.country }), ' on ',
-        el('a', { href: item.page, target: '_blank', rel: 'noopener', text: item.page.replace('https://www.samsung.com', '') }))));
+        el('a', { href: item.page, target: '_blank', rel: 'noopener', text: item.page.replace(SITE.base, '') }))));
   }
   return grid;
 }

@@ -1,0 +1,35 @@
+name: Google Store Watch
+
+# Every 6 hours: every Google Store country (store.google.com), new, updated and removed pages
+# and new images. Findings go to the google-store-watch-data branch;
+# dashboard: https://alexmaxham.github.io/Claude/google-store-watch/
+# Optional: a GOOGLE_STORE_WATCH_WEBHOOK secret (Discord or Slack incoming webhook) gets a summary.
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: "Only these countries, comma separated (e.g. us,gb,de). Empty for all."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: google-store-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    uses: ./.github/workflows/site-watch.yml
+    with:
+      site: google-store
+      data_branch: google-store-watch-data
+      state_dir: site-watch-state/google-store
+      cache_prefix: google-store-watch-db-
+      dashboard: https://alexmaxham.github.io/Claude/google-store-watch/
+      countries: ${{ github.event.inputs.countries }}
+    secrets:
+      webhook: ${{ secrets.GOOGLE_STORE_WATCH_WEBHOOK }}
