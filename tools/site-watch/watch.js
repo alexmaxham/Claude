@@ -111,7 +111,7 @@ async function refresh() {
       for (const item of run[key] || []) {
         if (country && item.country !== country) continue;
         if (key !== 'new_images' && !sectionMatches(item, section)) continue;
-        const hay = `${item.url} ${item.page || ''}`.toLowerCase();
+        const hay = `${item.url} ${item.page || ''} ${item.caption || ''}`.toLowerCase();
         if (terms.length && !terms.every((t) => hay.includes(t))) continue;
         const id = `${key} ${item.url}`;
         if (seen.has(id)) continue;
@@ -171,12 +171,17 @@ function pageRows(list) {
 }
 
 function thumb(url) {
-  if (/\.(mp4|webm|mov)$/i.test(url)) {
+  if (/\.m3u8$/i.test(url)) {
+    return el('span', { class: 'tile-note', text: 'Video stream (opens in Safari)' });
+  }
+  if (/\.(mp4|webm|mov|m4v)$/i.test(url)) {
     return el('video', { src: `${url}#t=0.1`, muted: '', preload: 'metadata', playsinline: '' });
   }
-  // Ask the image hosts for a small copy: Samsung's Scene7 takes ?imwidth=, Google's lh3 takes =w.
+  // Ask the image hosts for a small copy: Samsung's Scene7 takes ?imwidth=, Google's lh3 takes =w,
+  // Apple's store image server takes ?wid=.
   const src = url.includes('/is/image/') ? `${url}?imwidth=320`
     : url.includes('googleusercontent.com/') ? `${url}=w320`
+    : url.includes('storeimages.cdn-apple.com/') ? `${url}?wid=320&hei=320&fmt=jpeg`
     : url;
   return el('img', { src, alt: '', loading: 'lazy', decoding: 'async' });
 }
@@ -189,6 +194,7 @@ function imageGrid(list) {
       el('a', { class: 'tile-img', href: item.url, target: '_blank', rel: 'noopener' }, thumb(item.url)),
       el('a', { class: 'name', href: item.url, target: '_blank', rel: 'noopener', title: file,
         text: file.length > 48 ? `${file.slice(0, 28)}…` : file }),
+      item.caption ? el('span', { class: 'caption', text: item.caption }) : null,
       el('span', { class: 'from' },
         el('span', { class: 'tag', text: item.country }), ' on ',
         el('a', { href: item.page, target: '_blank', rel: 'noopener', text: item.page.replace(SITE.base, '') }))));

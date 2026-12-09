@@ -76,12 +76,12 @@ Puts photos taken on different phones into one image so they can be compared, fo
 
 The repo's GitHub Pages deploy (`.github/workflows/deploy.yml`) publishes this folder as the whole site on every push to the default branch. The resizer's first address, `/Claude/image-resizer/`, redirects to the root (`moved.html`). The pages ask search engines not to index them, but anyone with the link can open them.
 
-# Samsung Watch and Google Store Watch
+# Samsung Watch, Google Store Watch and Apple.com Watch
 
-The dashboards for the site watchers (`site-watch/` at the repo root). Each lists the new pages, new images, removed pages and updated pages found on its site, across every country, in the last run, 24 hours, 7 days or 30 days. You can filter by country and section and search for a model or product name. The watchers run every 6 hours in GitHub Actions and commit their findings to a data branch, which the page reads from raw.githubusercontent.com. `?data=<folder>` points a page at another copy of the findings.
+The dashboards for the site watchers (`site-watch/` at the repo root). Each lists the new pages, new images, removed pages and updated pages found on its site, across every country, in the last run, 24 hours, 7 days or 30 days. You can filter by country and section and search for a model or product name, or in Apple's picture captions. The watchers run every 6 hours in GitHub Actions and commit their findings to a data branch, which the page reads from raw.githubusercontent.com. `?data=<folder>` points a page at another copy of the findings.
 
 | File | What it is |
 |---|---|
-| `samsung-watch/index.html`, `google-store-watch/index.html` | The two pages. Their `<body>` says which data branch to read (`data-branch`), the site address to leave off links (`data-base`) and the site's main section (`data-main`). |
+| `samsung-watch/index.html`, `google-store-watch/index.html`, `apple-com-watch/index.html` | The three pages. Their `<body>` says which data branch to read (`data-branch`), the site address to leave off links (`data-base`) and the site's main section (`data-main`). |
 | `site-watch/watch.js` | Shared: loads the findings, filters them, and draws the lists and image grid |
 | `site-watch/watch.css` | Shared styles |

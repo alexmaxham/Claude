@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AH Apple.com Watch</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../assets/ah-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../site-watch/watch.css">
+</head>
+<body data-branch="apple-com-watch-data" data-base="https://www.apple.com" data-main="site">
+
+<header class="masthead">
+  <img src="../assets/ah-logo-white.png" alt="Android Headlines" class="masthead-logo">
+  <span class="masthead-rule" aria-hidden="true"></span>
+  <h1 class="masthead-title">Apple.com Watch</h1>
+  <nav class="masthead-nav" aria-label="AH tools">
+    <a href="../">Image Resizer</a>
+    <a href="../screenshot-framer/">Screenshot Framer</a>
+    <a href="../photo-compare/">Photo Compare</a>
+    <a href="../samsung-watch/">Samsung Watch</a>
+    <a href="../google-store-watch/">Google Store Watch</a>
+    <a href="./" aria-current="page">Apple.com Watch</a>
+  </nav>
+  <p class="masthead-note" id="updated">Loading…</p>
+</header>
+
+<main class="watch">
+
+  <section class="stats" aria-label="Totals for the period shown">
+    <button type="button" class="stat" data-tab="new_pages" aria-pressed="true">
+      <span class="stat-num" id="n-new_pages">–</span><span class="stat-label">New pages</span>
+    </button>
+    <button type="button" class="stat" data-tab="new_images" aria-pressed="false">
+      <span class="stat-num" id="n-new_images">–</span><span class="stat-label">New images</span>
+    </button>
+    <button type="button" class="stat" data-tab="removed_pages" aria-pressed="false">
+      <span class="stat-num" id="n-removed_pages">–</span><span class="stat-label">Removed pages</span>
+    </button>
+    <button type="button" class="stat" data-tab="changed_pages" aria-pressed="false">
+      <span class="stat-num" id="n-changed_pages">–</span><span class="stat-label">Updated pages</span>
+    </button>
+  </section>
+
+  <section class="card filters" aria-label="Filters">
+    <label class="field">Period
+      <select id="period">
+        <option value="1">Last run</option>
+        <option value="4">Last 24 hours</option>
+        <option value="28" selected>Last 7 days</option>
+        <option value="120">Last 30 days</option>
+      </select>
+    </label>
+    <label class="field">Country
+      <select id="country"><option value="">All countries</option></select>
+    </label>
+    <label class="field">Section
+      <select id="section">
+        <option value="">All sections</option>
+        <option value="site">Apple.com pages</option>
+        <option value="shop">Online store</option>
+        <option value="refurbished">Refurbished</option>
+        <option value="newsroom">Newsroom</option>
+      </select>
+    </label>
+    <label class="field grow">Search
+      <input type="search" id="search" placeholder="Product, part number or caption, e.g. iphone-18, mxpd3 or burgundy" autocomplete="off">
+    </label>
+  </section>
+
+  <p class="notice" id="status" role="status" hidden></p>
+
+  <section class="card results" aria-labelledby="results-h">
+    <div class="card-head">
+      <div>
+        <div class="eyebrow" id="results-eyebrow">New pages</div>
+        <h2 id="results-h">–</h2>
+      </div>
+      <button type="button" class="link-btn" id="copy">Copy links</button>
+    </div>
+    <div id="results"></div>
+    <button type="button" class="btn btn-outline btn-small" id="more" hidden>Show more</button>
+  </section>
+
+  <section class="card" aria-labelledby="runs-h">
+    <div class="eyebrow">Runs</div>
+    <h2 id="runs-h">Every 6 hours, all Apple countries</h2>
+    <div class="runs-wrap"><table class="runs" id="runs"></table></div>
+  </section>
+
+</main>
+
+<script src="../site-watch/watch.js"></script>
+</body>
+</html>
