@@ -1,21 +1,21 @@
 {
  "summary": {
   "site": "apple",
-  "run": 1,
-  "started_at": "2026-12-09T23:50:44+00:00",
-  "finished_at": "2026-12-09T23:57:19+00:00",
-  "baseline": true,
+  "run": 2,
+  "started_at": "2026-12-10T01:32:37+00:00",
+  "finished_at": "2026-12-10T01:35:24+00:00",
+  "baseline": false,
   "countries": 108,
-  "pages_in_sitemaps": 474691,
-  "pages_opened": 104,
-  "requests": 2714,
-  "megabytes": 10311.1,
+  "pages_in_sitemaps": 474692,
+  "pages_opened": 105,
+  "requests": 1009,
+  "megabytes": 3448.4,
   "failed_requests": 1,
   "counts": {
-   "new_pages": 0,
+   "new_pages": 1,
    "changed_pages": 0,
    "removed_pages": 0,
-   "new_images": 0
+   "new_images": 12
   },
   "by_country": {
    "ae": {
@@ -24,7 +24,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 62490,
+    "sitemap_images": 20830,
     "new_sitemap_images": 0
    },
    "ae-ar": {
@@ -33,7 +33,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 29607,
+    "sitemap_images": 9869,
     "new_sitemap_images": 0
    },
    "am": {
@@ -42,7 +42,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 12936,
+    "sitemap_images": 4312,
     "new_sitemap_images": 0
    },
    "at": {
@@ -51,7 +51,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 68508,
+    "sitemap_images": 22836,
     "new_sitemap_images": 0
    },
    "au": {
@@ -60,7 +60,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 78564,
+    "sitemap_images": 26188,
     "new_sitemap_images": 0
    },
    "az": {
@@ -69,7 +69,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14958,
+    "sitemap_images": 4986,
     "new_sitemap_images": 0
    },
    "befr": {
@@ -78,7 +78,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 71553,
+    "sitemap_images": 23851,
     "new_sitemap_images": 0
    },
    "benl": {
@@ -87,7 +87,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 73134,
+    "sitemap_images": 24378,
     "new_sitemap_images": 0
    },
    "bg": {
@@ -96,7 +96,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14211,
+    "sitemap_images": 4737,
     "new_sitemap_images": 0
    },
    "bh": {
@@ -105,7 +105,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14757,
+    "sitemap_images": 4919,
     "new_sitemap_images": 0
    },
    "bh-ar": {
@@ -114,7 +114,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 18171,
+    "sitemap_images": 6057,
     "new_sitemap_images": 0
    },
    "br": {
@@ -123,7 +123,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 67452,
+    "sitemap_images": 22484,
     "new_sitemap_images": 0
    },
    "bw": {
@@ -132,7 +132,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 6183,
+    "sitemap_images": 2061,
     "new_sitemap_images": 0
    },
    "ca": {
@@ -141,7 +141,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 82699,
+    "sitemap_images": 27569,
     "new_sitemap_images": 0
    },
    "cf": {
@@ -150,7 +150,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7452,
+    "sitemap_images": 2484,
     "new_sitemap_images": 0
    },
    "chde": {
@@ -159,7 +159,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 74895,
+    "sitemap_images": 24965,
     "new_sitemap_images": 0
    },
    "chfr": {
@@ -168,7 +168,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 74910,
+    "sitemap_images": 24970,
     "new_sitemap_images": 0
    },
    "ci": {
@@ -177,7 +177,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "cl": {
@@ -186,7 +186,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 70374,
+    "sitemap_images": 23458,
     "new_sitemap_images": 0
    },
    "cm": {
@@ -195,7 +195,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "co": {
@@ -204,7 +204,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 38043,
+    "sitemap_images": 12681,
     "new_sitemap_images": 0
    },
    "cz": {
@@ -213,7 +213,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 59946,
+    "sitemap_images": 19982,
     "new_sitemap_images": 0
    },
    "de": {
@@ -222,7 +222,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 85707,
+    "sitemap_images": 28569,
     "new_sitemap_images": 0
    },
    "dk": {
@@ -231,7 +231,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 63495,
+    "sitemap_images": 21165,
     "new_sitemap_images": 0
    },
    "ee": {
@@ -240,7 +240,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14349,
+    "sitemap_images": 4783,
     "new_sitemap_images": 0
    },
    "eg": {
@@ -249,7 +249,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 16107,
+    "sitemap_images": 5369,
     "new_sitemap_images": 0
    },
    "eg-ar": {
@@ -258,7 +258,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 21138,
+    "sitemap_images": 7046,
     "new_sitemap_images": 0
    },
    "es": {
@@ -267,7 +267,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 82950,
+    "sitemap_images": 27650,
     "new_sitemap_images": 0
    },
    "fi": {
@@ -276,7 +276,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 58377,
+    "sitemap_images": 19459,
     "new_sitemap_images": 0
    },
    "fr": {
@@ -285,7 +285,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 83379,
+    "sitemap_images": 27793,
     "new_sitemap_images": 0
    },
    "ge": {
@@ -294,7 +294,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14958,
+    "sitemap_images": 4986,
     "new_sitemap_images": 0
    },
    "gn": {
@@ -303,7 +303,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8517,
+    "sitemap_images": 2839,
     "new_sitemap_images": 0
    },
    "gq": {
@@ -312,7 +312,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8517,
+    "sitemap_images": 2839,
     "new_sitemap_images": 0
    },
    "gr": {
@@ -321,7 +321,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 15411,
+    "sitemap_images": 5137,
     "new_sitemap_images": 0
    },
    "gw": {
@@ -330,7 +330,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7482,
+    "sitemap_images": 2494,
     "new_sitemap_images": 0
    },
    "hk": {
@@ -339,7 +339,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 78660,
+    "sitemap_images": 26220,
     "new_sitemap_images": 0
    },
    "hk-zh": {
@@ -348,7 +348,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 33948,
+    "sitemap_images": 11316,
     "new_sitemap_images": 0
    },
    "hr": {
@@ -357,7 +357,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 15186,
+    "sitemap_images": 5062,
     "new_sitemap_images": 0
    },
    "hu": {
@@ -366,7 +366,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 59691,
+    "sitemap_images": 19897,
     "new_sitemap_images": 0
    },
    "id": {
@@ -375,7 +375,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 36123,
+    "sitemap_images": 12041,
     "new_sitemap_images": 0
    },
    "ie": {
@@ -384,7 +384,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 70140,
+    "sitemap_images": 23380,
     "new_sitemap_images": 0
    },
    "il": {
@@ -393,7 +393,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8376,
+    "sitemap_images": 2792,
     "new_sitemap_images": 0
    },
    "in": {
@@ -402,7 +402,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 60849,
+    "sitemap_images": 20283,
     "new_sitemap_images": 0
    },
    "it": {
@@ -411,7 +411,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 82512,
+    "sitemap_images": 27504,
     "new_sitemap_images": 0
    },
    "jo": {
@@ -420,7 +420,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 16443,
+    "sitemap_images": 5481,
     "new_sitemap_images": 0
    },
    "jo-ar": {
@@ -429,7 +429,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 21438,
+    "sitemap_images": 7146,
     "new_sitemap_images": 0
    },
    "jp": {
@@ -438,7 +438,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 83166,
+    "sitemap_images": 27722,
     "new_sitemap_images": 0
    },
    "ke": {
@@ -447,7 +447,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7482,
+    "sitemap_images": 2494,
     "new_sitemap_images": 0
    },
    "kg": {
@@ -456,7 +456,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14742,
+    "sitemap_images": 4914,
     "new_sitemap_images": 0
    },
    "kr": {
@@ -465,7 +465,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 72948,
+    "sitemap_images": 24316,
     "new_sitemap_images": 0
    },
    "kw": {
@@ -474,7 +474,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 16329,
+    "sitemap_images": 5443,
     "new_sitemap_images": 0
    },
    "kw-ar": {
@@ -483,7 +483,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 21363,
+    "sitemap_images": 7121,
     "new_sitemap_images": 0
    },
    "kz": {
@@ -492,7 +492,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14958,
+    "sitemap_images": 4986,
     "new_sitemap_images": 0
    },
    "la": {
@@ -501,7 +501,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 39105,
+    "sitemap_images": 13035,
     "new_sitemap_images": 0
    },
    "lae": {
@@ -510,7 +510,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 35682,
+    "sitemap_images": 11894,
     "new_sitemap_images": 0
    },
    "li": {
@@ -519,7 +519,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8238,
+    "sitemap_images": 2746,
     "new_sitemap_images": 0
    },
    "lt": {
@@ -528,7 +528,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14298,
+    "sitemap_images": 4766,
     "new_sitemap_images": 0
    },
    "lu": {
@@ -537,7 +537,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 58098,
+    "sitemap_images": 19366,
     "new_sitemap_images": 0
    },
    "lv": {
@@ -546,7 +546,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14226,
+    "sitemap_images": 4742,
     "new_sitemap_images": 0
    },
    "ma": {
@@ -555,7 +555,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "md": {
@@ -564,7 +564,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14742,
+    "sitemap_images": 4914,
     "new_sitemap_images": 0
    },
    "me": {
@@ -573,7 +573,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7905,
+    "sitemap_images": 2635,
     "new_sitemap_images": 0
    },
    "mg": {
@@ -582,7 +582,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "mk": {
@@ -591,7 +591,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7482,
+    "sitemap_images": 2494,
     "new_sitemap_images": 0
    },
    "ml": {
@@ -600,7 +600,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "mo": {
@@ -609,7 +609,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 27984,
+    "sitemap_images": 9328,
     "new_sitemap_images": 0
    },
    "mt": {
@@ -618,7 +618,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7983,
+    "sitemap_images": 2661,
     "new_sitemap_images": 0
    },
    "mu": {
@@ -627,7 +627,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "mx": {
@@ -636,8 +636,8 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 70857,
-    "new_sitemap_images": 0
+    "sitemap_images": 23619,
+    "new_sitemap_images": 1
    },
    "my": {
     "pages": 9487,
@@ -645,7 +645,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 68256,
+    "sitemap_images": 22752,
     "new_sitemap_images": 0
    },
    "mz": {
@@ -654,7 +654,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7482,
+    "sitemap_images": 2494,
     "new_sitemap_images": 0
    },
    "ne": {
@@ -663,7 +663,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "ng": {
@@ -672,7 +672,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7131,
+    "sitemap_images": 2377,
     "new_sitemap_images": 0
    },
    "nl": {
@@ -681,7 +681,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 71763,
+    "sitemap_images": 23921,
     "new_sitemap_images": 0
    },
    "no": {
@@ -690,7 +690,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 69033,
+    "sitemap_images": 23011,
     "new_sitemap_images": 0
    },
    "nz": {
@@ -699,7 +699,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 75981,
+    "sitemap_images": 25327,
     "new_sitemap_images": 0
    },
    "om": {
@@ -708,7 +708,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 16278,
+    "sitemap_images": 5426,
     "new_sitemap_images": 0
    },
    "om-ar": {
@@ -717,7 +717,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 21336,
+    "sitemap_images": 7112,
     "new_sitemap_images": 0
    },
    "ph": {
@@ -726,7 +726,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 62280,
+    "sitemap_images": 20760,
     "new_sitemap_images": 0
    },
    "pl": {
@@ -735,7 +735,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 62931,
+    "sitemap_images": 20977,
     "new_sitemap_images": 0
    },
    "pt": {
@@ -744,7 +744,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 63615,
+    "sitemap_images": 21205,
     "new_sitemap_images": 0
    },
    "qa": {
@@ -753,7 +753,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 16452,
+    "sitemap_images": 5484,
     "new_sitemap_images": 0
    },
    "qa-ar": {
@@ -762,7 +762,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 21510,
+    "sitemap_images": 7170,
     "new_sitemap_images": 0
    },
    "ro": {
@@ -771,7 +771,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 15084,
+    "sitemap_images": 5028,
     "new_sitemap_images": 0
    },
    "ru": {
@@ -787,7 +787,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 68625,
+    "sitemap_images": 22875,
     "new_sitemap_images": 0
    },
    "sa-ar": {
@@ -796,7 +796,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 72402,
+    "sitemap_images": 24134,
     "new_sitemap_images": 0
    },
    "se": {
@@ -805,7 +805,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 70077,
+    "sitemap_images": 23359,
     "new_sitemap_images": 0
    },
    "sg": {
@@ -814,8 +814,8 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 77985,
-    "new_sitemap_images": 0
+    "sitemap_images": 25995,
+    "new_sitemap_images": 1
    },
    "si": {
     "pages": 129,
@@ -823,7 +823,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14136,
+    "sitemap_images": 4712,
     "new_sitemap_images": 0
    },
    "sk": {
@@ -832,7 +832,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 15069,
+    "sitemap_images": 5023,
     "new_sitemap_images": 0
    },
    "sn": {
@@ -841,7 +841,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "th": {
@@ -850,7 +850,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 68493,
+    "sitemap_images": 22831,
     "new_sitemap_images": 0
    },
    "th-en": {
@@ -859,7 +859,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 28722,
+    "sitemap_images": 9574,
     "new_sitemap_images": 0
    },
    "tj": {
@@ -868,7 +868,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14739,
+    "sitemap_images": 4913,
     "new_sitemap_images": 0
    },
    "tm": {
@@ -877,7 +877,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14742,
+    "sitemap_images": 4914,
     "new_sitemap_images": 0
    },
    "tn": {
@@ -886,7 +886,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 8520,
+    "sitemap_images": 2840,
     "new_sitemap_images": 0
    },
    "tr": {
@@ -895,7 +895,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 61857,
+    "sitemap_images": 20619,
     "new_sitemap_images": 0
    },
    "tw": {
@@ -904,7 +904,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 74427,
+    "sitemap_images": 24809,
     "new_sitemap_images": 0
    },
    "ua": {
@@ -913,7 +913,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 15135,
+    "sitemap_images": 5045,
     "new_sitemap_images": 0
    },
    "ug": {
@@ -922,7 +922,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 7482,
+    "sitemap_images": 2494,
     "new_sitemap_images": 0
    },
    "uk": {
@@ -931,8 +931,8 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 89262,
-    "new_sitemap_images": 0
+    "sitemap_images": 29754,
+    "new_sitemap_images": 2
    },
    "us": {
     "pages": 15993,
@@ -940,7 +940,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 115407,
+    "sitemap_images": 38469,
     "new_sitemap_images": 0
    },
    "us-es": {
@@ -949,7 +949,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 40251,
+    "sitemap_images": 13417,
     "new_sitemap_images": 0
    },
    "uz": {
@@ -958,7 +958,7 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 14742,
+    "sitemap_images": 4914,
     "new_sitemap_images": 0
    },
    "vn": {
@@ -967,16 +967,16 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 56286,
+    "sitemap_images": 18762,
     "new_sitemap_images": 0
    },
    "xf": {
-    "pages": 11373,
-    "new": 0,
+    "pages": 11374,
+    "new": 1,
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 36594,
+    "sitemap_images": 12202,
     "new_sitemap_images": 0
    },
    "za": {
@@ -985,13 +985,81 @@
     "changed": 0,
     "removed": 0,
     "complete": true,
-    "sitemap_images": 15303,
+    "sitemap_images": 5101,
     "new_sitemap_images": 0
    }
   }
  },
- "new_pages": [],
+ "new_pages": [
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune",
+   "country": "xf",
+   "section": "shop",
+   "lastmod": null
+  }
+ ],
  "changed_pages": [],
  "removed_pages": [],
- "new_images": []
+ "new_images": [
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-midnight-cell-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_MX",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/shop/buy-watch/apple-watch-se/44mm-cellular-color-medianoche-aluminio-black-correa-uniloop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-midnight-nc-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_SG",
+   "country": "sg",
+   "page": "https://www.apple.com/sg/shop/buy-watch/apple-watch-se/44mm-gps-midnight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-nc-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-se/44mm-gps-starlight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_SR_SE_VW_34FR+watch-case-44-aluminum-midnight-cell-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-se/44mm-cellular-midnight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/APPLECARE-plus-201508",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-blue-202502_SW_COLOR",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-green-202502_SW_COLOR",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-orange-202502_SW_COLOR",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-pink-202502_SW_COLOR",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-purple-202502_SW_COLOR",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-silver-202502_SW_COLOR",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-imac-yellow-202502_SW_COLOR",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune"
+  }
+ ]
 }
