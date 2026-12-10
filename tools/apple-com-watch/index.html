@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="../site-watch/watch.css">
 </head>
-<body data-branch="apple-com-watch-data" data-base="https://www.apple.com" data-main="site">
+<body data-workflow="apple-com-watch.yml" data-duration="about 3 minutes" data-branch="apple-com-watch-data" data-base="https://www.apple.com" data-main="site">
 
 <header class="masthead">
   <img src="../assets/ah-logo-white.png" alt="Android Headlines" class="masthead-logo">
@@ -35,6 +35,29 @@
 </header>
 
 <main class="watch">
+
+  <section class="card check-bar" aria-label="Check on demand">
+    <p class="check-text" id="check-status" aria-live="polite">Checks run every 6 hours.</p>
+    <button type="button" class="btn btn-solid btn-small" id="check-btn">Check whole site now</button>
+  </section>
+
+  <dialog class="check-dialog" id="check-dialog" aria-labelledby="check-title">
+    <form method="dialog">
+      <h2 id="check-title">Check the whole site now</h2>
+      <p>A full check takes about 3 minutes. Starting one needs permission to run this repository's GitHub Actions, so there are two ways:</p>
+      <p><strong>On GitHub.</strong> Sign in, then press <em>Run workflow</em>.</p>
+      <p><a class="btn btn-outline btn-small" id="check-github" target="_blank" rel="noopener">Open on GitHub</a></p>
+      <p><strong>One click from here.</strong> Save a GitHub token in this browser once. <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a fine-grained token</a> with access to <em>only</em> the alexmaxham/Claude repository and the permission <em>Actions: Read and write</em>. The token stays in this browser and works on all three watchers.</p>
+      <label class="field">GitHub token
+        <input type="password" id="check-token" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+      </label>
+      <p class="check-error" id="check-error" hidden></p>
+      <div class="check-actions">
+        <button type="submit" class="btn btn-outline btn-small" value="cancel">Cancel</button>
+        <button type="button" class="btn btn-solid btn-small" id="check-save">Save and start check</button>
+      </div>
+    </form>
+  </dialog>
 
   <section class="stats" aria-label="Totals for the period shown">
     <button type="button" class="stat" data-tab="new_pages" aria-pressed="true">
