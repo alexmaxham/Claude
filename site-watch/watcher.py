@@ -221,6 +221,7 @@ CREATE TABLE IF NOT EXISTS pages (
     removed_run INTEGER,
     scanned_run INTEGER,
     missing_count INTEGER NOT NULL DEFAULT 0,
+    pending INTEGER NOT NULL DEFAULT 0,
     PRIMARY KEY (country, url)
 ) WITHOUT ROWID;
 CREATE TABLE IF NOT EXISTS sitemaps (
@@ -257,10 +258,13 @@ def open_db(path: str) -> sqlite3.Connection:
     db.execute("PRAGMA journal_mode=WAL")
     db.execute("PRAGMA synchronous=NORMAL")
     db.executescript(SCHEMA)
-    try:  # state files from before removals needed confirming
-        db.execute("ALTER TABLE pages ADD COLUMN missing_count INTEGER NOT NULL DEFAULT 0")
-    except sqlite3.OperationalError:
-        pass
+    # Columns added after the first state files were made: missing_count (removals need
+    # confirming) and pending (a new page whose images haven't been checked yet).
+    for column in ("missing_count", "pending"):
+        try:
+            db.execute(f"ALTER TABLE pages ADD COLUMN {column} INTEGER NOT NULL DEFAULT 0")
+        except sqlite3.OperationalError:
+            pass
     return db
 
 
@@ -461,6 +465,7 @@ def google_section(url: str) -> str:
 
 # Runs in a row a page must be missing from its sitemap before it is reported as removed.
 CONFIRM_MISSING = 2
+PENDING_TRIES = 3  # runs a new page may fail to load before its images are given up on
 
 
 # ------------------------------------------------------------------- sites --
@@ -697,7 +702,7 @@ def run(args) -> dict:
             home = SITE.home(country, pages)
             if home:
                 scan.append((0, home))
-            rows_new, rows_update = [], []
+            rows_new, rows_update, returned = [], [], []
             for url, (lastmod, sitemap_url) in pages.items():
                 sitemap = sitemap_ids[sitemap_url]
                 page_country = country
@@ -705,7 +710,8 @@ def run(args) -> dict:
                 old = known.get(url)
                 support = section in SITE.low_sections
                 if old is None:
-                    rows_new.append((page_country, short(url), section, lastmod, sitemap, run_id, run_id))
+                    rows_new.append((page_country, short(url), section, lastmod, sitemap, run_id, run_id,
+                                     0 if quiet else 1))
                     if not quiet:
                         n_new += 1
                         new_pages.append({"url": url, "country": page_country, "section": section, "lastmod": lastmod})
@@ -718,6 +724,7 @@ def run(args) -> dict:
                     new_pages.append({"url": url, "country": page_country, "section": section,
                                       "lastmod": lastmod, "returned": True})
                     scan.append((1, url))
+                    returned.append((country, short(url)))
                 elif lastmod and old_lastmod and lastmod != old_lastmod and not quiet:
                     n_changed += 1
                     changed_pages.append({"url": url, "country": page_country, "section": section,
@@ -725,8 +732,8 @@ def run(args) -> dict:
                     scan.append((4 if support else 2, url))
             with db_lock:
                 db.executemany(
-                    "INSERT OR IGNORE INTO pages(country, url, section, lastmod, sitemap, first_run, last_seen_run)"
-                    " VALUES (?, ?, ?, ?, ?, ?, ?)",
+                    "INSERT OR IGNORE INTO pages(country, url, section, lastmod, sitemap, first_run, last_seen_run, pending)"
+                    " VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
                     rows_new,
                 )
                 db.executemany(
@@ -734,6 +741,7 @@ def run(args) -> dict:
                     " WHERE country = ? AND url = ?",
                     rows_update,
                 )
+                db.executemany("UPDATE pages SET pending = 1 WHERE country = ? AND url = ?", returned)
                 n_removed = 0
                 # A page is removed when the sitemap it was listed in was read in full and no
                 # longer lists it, on two runs in a row. A sitemap that shrank by more than 30% is assumed to be a bad
@@ -790,6 +798,15 @@ def run(args) -> dict:
                             item["caption"] = caption
                         new_images.append(item)
             db.commit()
+            # New pages from earlier runs that didn't fit in the pages opened then (or failed to
+            # load) come first, so every new page's images are checked within a run or two.
+            # A page that fails to load on 3 runs is given up on.
+            carried = db.execute(
+                "SELECT url FROM pages WHERE country = ? AND pending BETWEEN 1 AND ? AND removed_run IS NULL"
+                " AND first_run < ? AND url LIKE '/%'",
+                (country, PENDING_TRIES, run_id),
+            ).fetchall()
+            scan.extend((1, full(u)) for (u,) in carried)
             # Backfill: pages never opened, to grow the image baseline a little every run.
             # Consumer pages first; support pages are mostly manuals and spec sheets.
             low = ",".join("?" * len(SITE.low_sections)) or "''"
@@ -810,7 +827,7 @@ def run(args) -> dict:
                 + ("" if ok else "  (sitemap incomplete)"))
 
     # ------------------------------------------------------------ images --
-    targets: list[tuple[str, str]] = []
+    ranked: list[tuple[int, str, str]] = []
     for country, scan in to_scan.items():
         seen_urls = set()
         picked = []
@@ -818,12 +835,13 @@ def run(args) -> dict:
             if url in seen_urls or not url.startswith(SITE.base + "/") or not robots.allowed(url):
                 continue
             seen_urls.add(url)
-            picked.append((country, url))
+            picked.append((prio, country, url))
             if len(picked) >= args.max_pages_per_country:
                 break
-        targets.extend(picked)
-    if len(targets) > args.max_pages:
-        targets = targets[: args.max_pages]
+        ranked.extend(picked)
+    # Over the overall limit, drop backfill before new pages, whichever country they're in.
+    ranked.sort(key=lambda t: t[0])
+    targets = [(country, url) for _, country, url in ranked[: args.max_pages]]
     new_urls = {p["url"] for p in new_pages}
     log(f"Opening {len(targets)} pages for images")
 
@@ -836,13 +854,16 @@ def run(args) -> dict:
 
     with cf.ThreadPoolExecutor(max_workers=args.workers) as pool:
         for country, url, images in pool.map(do_page, targets):
+            row = db.execute("SELECT scanned_run, pending FROM pages WHERE country = ? AND url = ?",
+                             (country, short(url))).fetchone()
             if images is None:
+                if row and row[1]:  # try again next run, up to PENDING_TRIES times
+                    db.execute("UPDATE pages SET pending = pending + 1 WHERE country = ? AND url = ?",
+                               (country, short(url)))
                 continue
             scanned += 1
-            row = db.execute("SELECT scanned_run FROM pages WHERE country = ? AND url = ?",
-                             (country, short(url))).fetchone()
             opened_before = bool(row and row[0])
-            report = not baseline and (opened_before or url in new_urls)
+            report = not baseline and (opened_before or url in new_urls or bool(row and row[1]))
             fresh = []
             for img in sorted(images):
                 cur = db.execute(
@@ -854,7 +875,7 @@ def run(args) -> dict:
             for img in fresh:
                 new_images.append({"url": img, "country": country, "page": url})
             if row is not None:
-                db.execute("UPDATE pages SET scanned_run = ? WHERE country = ? AND url = ?",
+                db.execute("UPDATE pages SET scanned_run = ?, pending = 0 WHERE country = ? AND url = ?",
                            (run_id, country, short(url)))
             else:  # home pages aren't always in the sitemap
                 db.execute(

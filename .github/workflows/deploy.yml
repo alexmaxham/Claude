@@ -31,7 +31,7 @@ jobs:
         run: |
           mkdir -p _site/image-resizer
           cd tools
-          cp -r index.html styles.css app.js zip.js meta.js alt-text.js assets.js assets screenshot-framer photo-compare site-watch samsung-watch google-store-watch apple-com-watch ../_site/
+          cp -r index.html styles.css app.js zip.js meta.js alt-text.js assets.js nav.js assets screenshot-framer photo-compare site-watch samsung-watch google-store-watch apple-com-watch ../_site/
           # The resizer first lived at /Claude/image-resizer/; send that old link to the new home.
           cp moved.html ../_site/image-resizer/index.html
       - if: github.event_name != 'pull_request'

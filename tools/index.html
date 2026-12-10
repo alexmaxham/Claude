@@ -21,9 +21,14 @@
     <a href="./" aria-current="page">Image Resizer</a>
     <a href="screenshot-framer/">Screenshot Framer</a>
     <a href="photo-compare/">Photo Compare</a>
-    <a href="samsung-watch/">Samsung Watch</a>
-    <a href="google-store-watch/">Google Store Watch</a>
-    <a href="apple-com-watch/">Apple.com Watch</a>
+    <details class="nav-menu">
+      <summary>Scraper</summary>
+      <div class="nav-menu-list">
+        <a href="samsung-watch/">Samsung</a>
+        <a href="google-store-watch/">Google</a>
+        <a href="apple-com-watch/">Apple</a>
+      </div>
+    </details>
   </nav>
   <p class="masthead-note">Your images stay on this computer. Nothing is uploaded.</p>
 </header>
@@ -205,6 +210,7 @@
   <button type="button" class="btn btn-solid" id="dl-all" disabled>Download all (ZIP)</button>
 </footer>
 
+<script src="nav.js"></script>
 <script src="assets.js"></script>
 <script src="zip.js"></script>
 <script src="meta.js"></script>

@@ -75,6 +75,16 @@ input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color:
 .masthead-nav a { color: #CBCBD0; text-decoration: none; padding: 12px 0; }
 .masthead-nav a:hover { color: #FFFFFF; text-decoration: underline; }
 .masthead-nav a[aria-current="page"] { color: #FFFFFF; font-weight: 700; }
+.nav-menu { position: relative; }
+.nav-menu summary { list-style: none; cursor: pointer; color: #CBCBD0; padding: 12px 0; display: flex; align-items: center; gap: 6px; }
+.nav-menu summary::-webkit-details-marker { display: none; }
+.nav-menu summary::after { content: ""; width: 6px; height: 6px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: translateY(-2px) rotate(45deg); transition: transform .15s; }
+.nav-menu[open] summary::after { transform: translateY(1px) rotate(-135deg); }
+.nav-menu summary:hover, .nav-menu[open] summary { color: #FFFFFF; }
+.nav-menu summary.is-current { color: #FFFFFF; font-weight: 700; }
+.nav-menu-list { position: absolute; top: 100%; left: -12px; z-index: 20; min-width: 160px; background: var(--ink); border: 1px solid #454549; border-radius: 8px; padding: 6px; box-shadow: 0 8px 24px rgba(0,0,0,.3); display: flex; flex-direction: column; }
+.masthead-nav .nav-menu-list a { padding: 9px 10px; border-radius: 5px; }
+.masthead-nav .nav-menu-list a:hover { background: #2C2C30; text-decoration: none; }
 .masthead-note { margin-left: auto; font-size: 13px; color: #CBCBD0; }
 
 .layout {
