@@ -1,0 +1,3419 @@
+{
+ "summary": {
+  "site": "apple",
+  "run": 4,
+  "started_at": "2026-12-10T14:54:03+00:00",
+  "finished_at": "2026-12-10T14:57:57+00:00",
+  "baseline": false,
+  "countries": 108,
+  "pages_in_sitemaps": 474897,
+  "pages_opened": 163,
+  "requests": 1208,
+  "megabytes": 6042.4,
+  "failed_requests": 1,
+  "counts": {
+   "new_pages": 0,
+   "changed_pages": 0,
+   "removed_pages": 473,
+   "new_images": 11
+  },
+  "by_country": {
+   "ae": {
+    "pages": 8344,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20830,
+    "new_sitemap_images": 0
+   },
+   "ae-ar": {
+    "pages": 235,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9869,
+    "new_sitemap_images": 0
+   },
+   "am": {
+    "pages": 150,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4312,
+    "new_sitemap_images": 0
+   },
+   "at": {
+    "pages": 11437,
+    "new": 0,
+    "changed": 0,
+    "removed": 26,
+    "complete": true,
+    "sitemap_images": 26662,
+    "new_sitemap_images": 0
+   },
+   "au": {
+    "pages": 11312,
+    "new": 0,
+    "changed": 0,
+    "removed": 11,
+    "complete": true,
+    "sitemap_images": 28631,
+    "new_sitemap_images": 0
+   },
+   "az": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "befr": {
+    "pages": 11278,
+    "new": 0,
+    "changed": 0,
+    "removed": 17,
+    "complete": true,
+    "sitemap_images": 26633,
+    "new_sitemap_images": 0
+   },
+   "benl": {
+    "pages": 11281,
+    "new": 0,
+    "changed": 0,
+    "removed": 14,
+    "complete": true,
+    "sitemap_images": 27160,
+    "new_sitemap_images": 0
+   },
+   "bg": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4737,
+    "new_sitemap_images": 0
+   },
+   "bh": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4919,
+    "new_sitemap_images": 0
+   },
+   "bh-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 6057,
+    "new_sitemap_images": 0
+   },
+   "br": {
+    "pages": 7537,
+    "new": 0,
+    "changed": 0,
+    "removed": 5,
+    "complete": true,
+    "sitemap_images": 22496,
+    "new_sitemap_images": 0
+   },
+   "bw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2061,
+    "new_sitemap_images": 0
+   },
+   "ca": {
+    "pages": 11834,
+    "new": 0,
+    "changed": 0,
+    "removed": 37,
+    "complete": true,
+    "sitemap_images": 31166,
+    "new_sitemap_images": 0
+   },
+   "cf": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2484,
+    "new_sitemap_images": 0
+   },
+   "chde": {
+    "pages": 11638,
+    "new": 0,
+    "changed": 0,
+    "removed": 13,
+    "complete": true,
+    "sitemap_images": 29048,
+    "new_sitemap_images": 0
+   },
+   "chfr": {
+    "pages": 11640,
+    "new": 0,
+    "changed": 0,
+    "removed": 14,
+    "complete": true,
+    "sitemap_images": 29053,
+    "new_sitemap_images": 0
+   },
+   "ci": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "cl": {
+    "pages": 8606,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true,
+    "sitemap_images": 23458,
+    "new_sitemap_images": 1
+   },
+   "cm": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "co": {
+    "pages": 351,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12681,
+    "new_sitemap_images": 0
+   },
+   "cz": {
+    "pages": 9863,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19982,
+    "new_sitemap_images": 0
+   },
+   "de": {
+    "pages": 11847,
+    "new": 0,
+    "changed": 0,
+    "removed": 26,
+    "complete": true,
+    "sitemap_images": 32395,
+    "new_sitemap_images": 1
+   },
+   "dk": {
+    "pages": 10258,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 21165,
+    "new_sitemap_images": 0
+   },
+   "ee": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4783,
+    "new_sitemap_images": 0
+   },
+   "eg": {
+    "pages": 135,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5369,
+    "new_sitemap_images": 0
+   },
+   "eg-ar": {
+    "pages": 109,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7046,
+    "new_sitemap_images": 0
+   },
+   "es": {
+    "pages": 11568,
+    "new": 0,
+    "changed": 0,
+    "removed": 9,
+    "complete": true,
+    "sitemap_images": 30124,
+    "new_sitemap_images": 1
+   },
+   "fi": {
+    "pages": 10235,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19459,
+    "new_sitemap_images": 0
+   },
+   "fr": {
+    "pages": 11537,
+    "new": 0,
+    "changed": 0,
+    "removed": 28,
+    "complete": true,
+    "sitemap_images": 30289,
+    "new_sitemap_images": 0
+   },
+   "ge": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "gn": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2839,
+    "new_sitemap_images": 0
+   },
+   "gq": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2839,
+    "new_sitemap_images": 0
+   },
+   "gr": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5137,
+    "new_sitemap_images": 0
+   },
+   "gw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "hk": {
+    "pages": 11171,
+    "new": 0,
+    "changed": 0,
+    "removed": 23,
+    "complete": true,
+    "sitemap_images": 27760,
+    "new_sitemap_images": 0
+   },
+   "hk-zh": {
+    "pages": 10733,
+    "new": 0,
+    "changed": 0,
+    "removed": 24,
+    "complete": true,
+    "sitemap_images": 12856,
+    "new_sitemap_images": 0
+   },
+   "hr": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5062,
+    "new_sitemap_images": 0
+   },
+   "hu": {
+    "pages": 9778,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true,
+    "sitemap_images": 19897,
+    "new_sitemap_images": 0
+   },
+   "id": {
+    "pages": 362,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12041,
+    "new_sitemap_images": 0
+   },
+   "ie": {
+    "pages": 10975,
+    "new": 0,
+    "changed": 0,
+    "removed": 10,
+    "complete": true,
+    "sitemap_images": 26339,
+    "new_sitemap_images": 0
+   },
+   "il": {
+    "pages": 87,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2792,
+    "new_sitemap_images": 0
+   },
+   "in": {
+    "pages": 6626,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20283,
+    "new_sitemap_images": 0
+   },
+   "it": {
+    "pages": 11548,
+    "new": 0,
+    "changed": 0,
+    "removed": 17,
+    "complete": true,
+    "sitemap_images": 29758,
+    "new_sitemap_images": 0
+   },
+   "jo": {
+    "pages": 132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5481,
+    "new_sitemap_images": 0
+   },
+   "jo-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7146,
+    "new_sitemap_images": 0
+   },
+   "jp": {
+    "pages": 11424,
+    "new": 0,
+    "changed": 0,
+    "removed": 16,
+    "complete": true,
+    "sitemap_images": 30787,
+    "new_sitemap_images": 1
+   },
+   "ke": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "kg": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "kr": {
+    "pages": 10710,
+    "new": 0,
+    "changed": 0,
+    "removed": 4,
+    "complete": true,
+    "sitemap_images": 24316,
+    "new_sitemap_images": 1
+   },
+   "kw": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5443,
+    "new_sitemap_images": 0
+   },
+   "kw-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7121,
+    "new_sitemap_images": 0
+   },
+   "kz": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "la": {
+    "pages": 372,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13035,
+    "new_sitemap_images": 0
+   },
+   "lae": {
+    "pages": 339,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11894,
+    "new_sitemap_images": 0
+   },
+   "li": {
+    "pages": 75,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2746,
+    "new_sitemap_images": 0
+   },
+   "lt": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4766,
+    "new_sitemap_images": 0
+   },
+   "lu": {
+    "pages": 8984,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true,
+    "sitemap_images": 19366,
+    "new_sitemap_images": 0
+   },
+   "lv": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4742,
+    "new_sitemap_images": 0
+   },
+   "ma": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "md": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "me": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2635,
+    "new_sitemap_images": 0
+   },
+   "mg": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "mk": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ml": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "mo": {
+    "pages": 292,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9328,
+    "new_sitemap_images": 0
+   },
+   "mt": {
+    "pages": 82,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2661,
+    "new_sitemap_images": 0
+   },
+   "mu": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "mx": {
+    "pages": 9276,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true,
+    "sitemap_images": 23632,
+    "new_sitemap_images": 1
+   },
+   "my": {
+    "pages": 9487,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22752,
+    "new_sitemap_images": 1
+   },
+   "mz": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ne": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "ng": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2377,
+    "new_sitemap_images": 0
+   },
+   "nl": {
+    "pages": 11244,
+    "new": 0,
+    "changed": 0,
+    "removed": 21,
+    "complete": true,
+    "sitemap_images": 26445,
+    "new_sitemap_images": 0
+   },
+   "no": {
+    "pages": 10246,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23011,
+    "new_sitemap_images": 0
+   },
+   "nz": {
+    "pages": 10974,
+    "new": 0,
+    "changed": 0,
+    "removed": 11,
+    "complete": true,
+    "sitemap_images": 27353,
+    "new_sitemap_images": 0
+   },
+   "om": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5426,
+    "new_sitemap_images": 0
+   },
+   "om-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7112,
+    "new_sitemap_images": 0
+   },
+   "ph": {
+    "pages": 8156,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20760,
+    "new_sitemap_images": 0
+   },
+   "pl": {
+    "pages": 10403,
+    "new": 0,
+    "changed": 0,
+    "removed": 5,
+    "complete": true,
+    "sitemap_images": 22232,
+    "new_sitemap_images": 0
+   },
+   "pt": {
+    "pages": 10192,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true,
+    "sitemap_images": 21205,
+    "new_sitemap_images": 0
+   },
+   "qa": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5484,
+    "new_sitemap_images": 0
+   },
+   "qa-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7170,
+    "new_sitemap_images": 0
+   },
+   "ro": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5028,
+    "new_sitemap_images": 0
+   },
+   "ru": {
+    "pages": 0,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sa": {
+    "pages": 8700,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22875,
+    "new_sitemap_images": 0
+   },
+   "sa-ar": {
+    "pages": 8650,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24134,
+    "new_sitemap_images": 0
+   },
+   "se": {
+    "pages": 10682,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true,
+    "sitemap_images": 23359,
+    "new_sitemap_images": 0
+   },
+   "sg": {
+    "pages": 11450,
+    "new": 0,
+    "changed": 0,
+    "removed": 19,
+    "complete": true,
+    "sitemap_images": 30664,
+    "new_sitemap_images": 0
+   },
+   "si": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4712,
+    "new_sitemap_images": 0
+   },
+   "sk": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5023,
+    "new_sitemap_images": 0
+   },
+   "sn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "th": {
+    "pages": 9587,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22831,
+    "new_sitemap_images": 0
+   },
+   "th-en": {
+    "pages": 9139,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9574,
+    "new_sitemap_images": 0
+   },
+   "tj": {
+    "pages": 147,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4913,
+    "new_sitemap_images": 0
+   },
+   "tm": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "tn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2840,
+    "new_sitemap_images": 0
+   },
+   "tr": {
+    "pages": 7622,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20619,
+    "new_sitemap_images": 0
+   },
+   "tw": {
+    "pages": 10497,
+    "new": 0,
+    "changed": 0,
+    "removed": 14,
+    "complete": true,
+    "sitemap_images": 25709,
+    "new_sitemap_images": 0
+   },
+   "ua": {
+    "pages": 115,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5045,
+    "new_sitemap_images": 0
+   },
+   "ug": {
+    "pages": 51,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "uk": {
+    "pages": 12169,
+    "new": 0,
+    "changed": 0,
+    "removed": 19,
+    "complete": true,
+    "sitemap_images": 34419,
+    "new_sitemap_images": 1
+   },
+   "us": {
+    "pages": 15990,
+    "new": 0,
+    "changed": 0,
+    "removed": 41,
+    "complete": true,
+    "sitemap_images": 44602,
+    "new_sitemap_images": 0
+   },
+   "us-es": {
+    "pages": 402,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13417,
+    "new_sitemap_images": 0
+   },
+   "uz": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "vn": {
+    "pages": 8487,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18762,
+    "new_sitemap_images": 0
+   },
+   "xf": {
+    "pages": 11375,
+    "new": 0,
+    "changed": 0,
+    "removed": 37,
+    "complete": true,
+    "sitemap_images": 15799,
+    "new_sitemap_images": 0
+   },
+   "za": {
+    "pages": 284,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5101,
+    "new_sitemap_images": 0
+   }
+  }
+ },
+ "new_pages": [],
+ "changed_pages": [],
+ "removed_pages": [
+  {
+   "url": "https://www.apple.com/at/shop/ipad/accessories/headphones-speakers/funktechnologie",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/mac/accessories/headphones-speakers/funktechnologie",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdvn4d/a",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdvq4d/a",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fep64zr/a/Refurbished-Apple-Watch-SE-3-GPSCellular-40-mm-Aluminiumgeh%C3%A4use-Polarstern-S-M-Sportarmband-Polarstern",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/feu04zr/a/refurbished-apple-watch-series-11-gps-42-mm-aluminiumgeh%C3%A4use-ros%C3%A9gold-s-m-sportarmband-blassrosa",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/ffew4fd/a/Refurbished-Studio-Display-Standardglas-neigungs-und-h%C3%B6henverstellbarer-Standfu%C3%9F",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fhfj4d/a/13-macbook-neo-rosa",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fwuu3d/a/refurbished-24-zoll-imac-apple-m4-chip-mit-10-core-cpu-und-10-core-gpu-gigabit-ethernet-silber",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1cf9d/a/Refurbished-Mac-mini-Apple-M4-Chip-mit-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Gigabit-Ethernet",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1e21d/a/Refurbished-24-Zoll-iMac-mit-Apple-M4-Chip-8%E2%80%91Core-CPU-und-8%E2%80%91Core-GPU-Silber",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1l61d/a",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1ml4d/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Pro-chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Space-Schwarz",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1mx0d/a/Refurbished-16-MacBook-Pro-mit-Apple-M5-Max-chip-18%E2%80%91Core-CPU-und-32%E2%80%91Core-GPU-Display-mit-Nanotextur-Silber",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1n01d/a/Refurbished-16-MacBook-Pro-mit-Apple-M5-Pro-chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Space-Schwarz",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1n08d/a/Refurbished-16-MacBook-Pro-mit-Apple-M5-Pro-chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Display-mit-Nanotextur-Space-Schwarz",
+   "country": "at",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/accessories/2026",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/accessories/2026-display",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/accessories/ipad",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/ipad/accessories",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/2026-27-zoll",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/2026-display",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/512-gb-altrose",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/mac-mini-24-gb",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/watch/40-mm-gps-cellular",
+   "country": "at",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/ipad/accessories/chargers-adapters/purple",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/ipad/accessories/headphones-speakers/bluetooth",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/mac/accessories/headphones-speakers/bluetooth",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/mac/accessories/mice-keyboards/bluetooth",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/product/fcj54x/a/Refurbished-13-inch-iPad-Air-M3-Wi-Fi-Cellular-256GB-Space-Grey",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/product/fdhk4x/a",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/product/fep64x/a/Refurbished-Apple-Watch-SE-3-GPSCellular-40-mm-Starlight-Aluminium-Case-with-S-M-Starlight-Sport-Band",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/product/fwy03zp/a/refurbished-apple-watch-series-10-gps-mobile-data-46mm-silver-aluminium-case-with-s-m-denim-sport-strap",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/product/g1mj2x/a/refurbished-14-inch-macbook-pro-apple-m5-pro-chip-with-18%E2%80%91core-cpu-and-20%E2%80%91core-gpu-silver",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/refurbished/mac/sky-blue-24gb",
+   "country": "au",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/au/shop/watch/accessories/chargers-adapters/green",
+   "country": "au",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/ipad/accessories/chargers-adapters/violet",
+   "country": "befr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/ipad/accessories/headphones-speakers/sans-fil",
+   "country": "befr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/mac/accessories/headphones-speakers/sans-fil",
+   "country": "befr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fep64zr/a/Apple-Watch-SE-3-GPS-Cellular-reconditionn%C3%A9e-Bo%C3%AEtier-en-aluminium-lumi%C3%A8re-stellaire-de-40-mm-Bracelet-Sport-lumi%C3%A8re-stellaire-S-M",
+   "country": "befr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/feu04zr/a/apple-watch-series-11-gps-reconditionn%C3%A9e-bo%C3%AEtier-en-aluminium-or-rose-42-mm-bracelet-sport-rose-tendre-s-m",
+   "country": "befr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/ffew4fd/a/Studio-Display-reconditionn%C3%A9-Verre-standard-Support-%C3%A0-inclinaison-et-hauteur-r%C3%A9glables",
+   "country": "befr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fx2d3zm/a/apple-pencil-pro-reconditionn%C3%A9",
+   "country": "befr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/g1l23fn/a",
+   "country": "befr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/accessories/2026",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/accessories/2026-%C3%A9cran",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/accessories/ipad",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/ipad/accessories",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/mac/2-to-13-pouces",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/mac/2-to-macbook-air",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/mac/2026-%C3%A9cran",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/mac/2026-27-pouces",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/watch/40-mm-gps-cellular",
+   "country": "befr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fep64zr/a/Refurbished-Apple-Watch-SE-3-GPS-Cellular-%E2%80%A2-40%E2%80%90mm-kast-van-Sterrenlicht-aluminium-%E2%80%A2-Sterrenlicht-sportbandje-S-M",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/feu04zr/a/refurbished-apple-watch-series-11-gps-42%E2%80%91mm-kast-van-ros%C3%A9goudkleurig-aluminium-ros%C3%A9-sportbandje-s-m",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/ffew4fd/a/Refurbished-Studio-Display-Standaardglas-In-hoek-en-hoogte-verstelbare-standaard",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/g1l23fn/a",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/accessories/2026",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/accessories/2026-display",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/accessories/ipad",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/ipad/accessories",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/mac/2-tb-13-inch",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/mac/2-tb-macbook-air",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/mac/2026-27-inch",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/mac/2026-display",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/watch/40-mm-gps-cellular",
+   "country": "benl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/br/shop/ipad/accessories/headphones-speakers/cancelamento-de-ru%C3%ADdos",
+   "country": "br",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/br/shop/ipad/accessories/headphones-speakers/funciona-sem-baterias",
+   "country": "br",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/br/shop/ipad/accessories/headphones-speakers/microfone-no-cabo-com-controle-de-faixa",
+   "country": "br",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/br/shop/ipad/accessories/headphones-speakers/redu%C3%A7%C3%A3o-de-ru%C3%ADdos-de-vento",
+   "country": "br",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/br/shop/mac/accessories/headphones-speakers/microfone-no-cabo-com-controle-de-faixa",
+   "country": "br",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fdh74ll/a",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fdvc4ll/a",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fdvu4ll/a",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fgec4ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fhfd4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-citrus",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fhfh4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-blush",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1e30ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Gigabit-Ethernet-Yellow",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1e34ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Yellow",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1e41ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Green",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1e51ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Blue",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1e65ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Pink",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1jv1ll/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-Gigabit-Ethernet-",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1l40ll/a",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1l80ll/a",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1l84ll/a",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1mh7ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1mlell/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1mm7ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1mn0ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1mn4ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1my2ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1mz3ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1n10ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1n20ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1n22ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1n25ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ca",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/16-inch-24gb",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/16-inch-64gb",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/1tb-16-inch",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/1tb-mac-mini",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/256gb-blush",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/256gb-citrus",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/2tb-13-inch",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/2tb-starlight",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/4tb-16-inch",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/4tb-midnight",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/mac-mini-48gb",
+   "country": "ca",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/ipad/accessories/headphones-speakers/funktechnologie",
+   "country": "chde",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/mac/accessories/headphones-speakers/funktechnologie",
+   "country": "chde",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fep64zr/a/Refurbished-Apple-Watch-SE-3-GPSCellular-40-mm-Aluminiumgeh%C3%A4use-Polarstern-S-M-Sportarmband-Polarstern",
+   "country": "chde",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/feu04zr/a/refurbished-apple-watch-series-11-gps-42-mm-aluminiumgeh%C3%A4use-ros%C3%A9gold-s-m-sportarmband-blassrosa",
+   "country": "chde",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fu9d3sm/a/Refurbished-Mac-mini-Apple-M4-Chip-mit-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Gigabit-Ethernet",
+   "country": "chde",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "chde",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/g1lv3sm/a",
+   "country": "chde",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/refurbished/accessories/ipad",
+   "country": "chde",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/refurbished/ipad/accessories",
+   "country": "chde",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/refurbished/mac/2-tb-polarstern",
+   "country": "chde",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/refurbished/mac/256-gb-mac-mini",
+   "country": "chde",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/refurbished/mac/mac-mini-16-gb",
+   "country": "chde",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/refurbished/watch/40-mm-gps-cellular",
+   "country": "chde",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/ipad/accessories/chargers-adapters/violet",
+   "country": "chfr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/ipad/accessories/headphones-speakers/sans-fil",
+   "country": "chfr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/mac/accessories/headphones-speakers/sans-fil",
+   "country": "chfr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fep64zr/a/Apple-Watch-SE-3-GPS-Cellular-reconditionn%C3%A9e-Bo%C3%AEtier-en-aluminium-lumi%C3%A8re-stellaire-de-40-mm-Bracelet-Sport-lumi%C3%A8re-stellaire-S-M",
+   "country": "chfr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/feu04zr/a/apple-watch-series-11-gps-reconditionn%C3%A9e-bo%C3%AEtier-en-aluminium-or-rose-42-mm-bracelet-sport-rose-tendre-s-m",
+   "country": "chfr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fu9d3sm/a/Mac-mini-reconditionn%C3%A9-avec-puce-Apple-M4-CPU-10-c%C5%93urs-GPU-10-c%C5%93urs-et-Gigabit-Ethernet",
+   "country": "chfr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fx2d3zm/a/apple-pencil-pro-reconditionn%C3%A9",
+   "country": "chfr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/g1lv3sm/a",
+   "country": "chfr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/refurbished/accessories/ipad",
+   "country": "chfr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/refurbished/ipad/accessories",
+   "country": "chfr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/refurbished/mac/2-to-lumi%C3%A8re-stellaire",
+   "country": "chfr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/refurbished/mac/256-go-mac-mini",
+   "country": "chfr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/refurbished/mac/mac-mini-16-go",
+   "country": "chfr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/refurbished/watch/40-mm-gps-cellular",
+   "country": "chfr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/cl/shop/ipad/accessories/headphones-speakers/redes-inal%C3%A1mbricas",
+   "country": "cl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/cl/shop/mac/accessories/headphones-speakers/redes-inal%C3%A1mbricas",
+   "country": "cl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/ipad/accessories/headphones-speakers/funktechnologie",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/mac/accessories/headphones-speakers/funktechnologie",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdvn4d/a",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdvq4d/a",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fep64zr/a/Refurbished-Apple-Watch-SE-3-GPSCellular-40-mm-Aluminiumgeh%C3%A4use-Polarstern-S-M-Sportarmband-Polarstern",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/feu04zr/a/refurbished-apple-watch-series-11-gps-42-mm-aluminiumgeh%C3%A4use-ros%C3%A9gold-s-m-sportarmband-blassrosa",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/ffew4fd/a/Refurbished-Studio-Display-Standardglas-neigungs-und-h%C3%B6henverstellbarer-Standfu%C3%9F",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fhfj4d/a/13-macbook-neo-rosa",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fwuu3d/a/refurbished-24-zoll-imac-apple-m4-chip-mit-10-core-cpu-und-10-core-gpu-gigabit-ethernet-silber",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1cf9d/a/Refurbished-Mac-mini-Apple-M4-Chip-mit-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Gigabit-Ethernet",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1e21d/a/Refurbished-24-Zoll-iMac-mit-Apple-M4-Chip-8%E2%80%91Core-CPU-und-8%E2%80%91Core-GPU-Silber",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1l61d/a",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1ml4d/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Pro-chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Space-Schwarz",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1mx0d/a/Refurbished-16-MacBook-Pro-mit-Apple-M5-Max-chip-18%E2%80%91Core-CPU-und-32%E2%80%91Core-GPU-Display-mit-Nanotextur-Silber",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1n01d/a/Refurbished-16-MacBook-Pro-mit-Apple-M5-Pro-chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Space-Schwarz",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1n08d/a/Refurbished-16-MacBook-Pro-mit-Apple-M5-Pro-chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Display-mit-Nanotextur-Space-Schwarz",
+   "country": "de",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/accessories/2026",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/accessories/2026-display",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/accessories/ipad",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/ipad/accessories",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/2026-27-zoll",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/2026-display",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/512-gb-altrose",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/mac-mini-24-gb",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/watch/40-mm-gps-cellular",
+   "country": "de",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/ipad/accessories/chargers-adapters/p%C3%BArpura",
+   "country": "es",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/ipad/accessories/headphones-speakers/redes-inal%C3%A1mbricas",
+   "country": "es",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/mac/accessories/headphones-speakers/redes-inal%C3%A1mbricas",
+   "country": "es",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/product/fcr24y/a/imac-reacondicionado-de-24-pulgadas-con-chip-m4-de-Apple-cpu-de-10%C2%A0n%C3%BAcleos-gpu-de-10-n%C3%BAcleos-y-gigabit-ethernet-plata",
+   "country": "es",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/product/fgea4y/a/MacBook-Pro-reacondicionado-de-16-pulgadas-con-chip-M5-Pro-de-Apple-CPU-de-18-n%C3%BAcleos-y-GPU-de-20-n%C3%BAcleos-Negro-espacial",
+   "country": "es",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/product/fx2d3zm/a/apple-pencil-pro-reacondicionado",
+   "country": "es",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/product/g1lz0y/a",
+   "country": "es",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/refurbished/accessories/ipad",
+   "country": "es",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/es/shop/refurbished/ipad/accessories",
+   "country": "es",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/ipad/accessories/headphones-speakers/sans-fil",
+   "country": "fr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/mac/accessories/headphones-speakers/sans-fil",
+   "country": "fr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/product/fcnh4f/a/iPad-Air-13-pouces-M3-Wi-Fi-128-Go-reconditionn%C3%A9-Gris-sid%C3%A9ral",
+   "country": "fr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/product/fdvc4f/a",
+   "country": "fr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/product/fdvn4f/a",
+   "country": "fr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/product/g1lq0f/a",
+   "country": "fr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/product/g1lt0f/a",
+   "country": "fr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/product/g1mlaf/a/MacBook-Pro-14-pouces-reconditionn%C3%A9-avec-puce-Apple-M5-Pro-CPU-15-c%C5%93urs-et-GPU-16-c%C5%93urs-Noir-sid%C3%A9ral",
+   "country": "fr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/128-go",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/128-go-13-pouces",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/128-go-2025",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/128-go-gris-sid%C3%A9ral",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/128-go-ipad-air-13%E2%80%B3",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/128-go-wi-fi",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/13-pouces",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/13-pouces-ipad-air-13%E2%80%B3",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/13-pouces-wi-fi",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/2025",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/2025-13-pouces",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/2025-ipad-air-13%E2%80%B3",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/2025-wi-fi",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/gris-sid%C3%A9ral",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/gris-sid%C3%A9ral-13-pouces",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/gris-sid%C3%A9ral-2025",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/gris-sid%C3%A9ral-ipad-air-13%E2%80%B3",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/gris-sid%C3%A9ral-wi-fi",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/ipad-air-13%E2%80%B3",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/fr/shop/refurbished/ipad/wi-fi-ipad-air-13%E2%80%B3",
+   "country": "fr",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/product/fde64zp/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver",
+   "country": "hk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/product/fdv94zp/a/Refurbished-15-inch-MacBook-Air-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver",
+   "country": "hk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/product/fxnd3zp/a/Refurbished-iPad-mini-A17-Pro-Wi-Fi-256GB-Starlight",
+   "country": "hk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/2024-8-3-inch",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/2024-ipad-mini",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/256gb-8-3-inch",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/256gb-ipad-mini",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/256gb-starlight",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/8-3-inch",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/8-3-inch-ipad-mini",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/8-3-inch-wi-fi",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/ipad-mini",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/starlight",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/starlight-2024",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/starlight-8-3-inch",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/starlight-ipad-mini",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/starlight-wi-fi",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/ipad/wi-fi-ipad-mini",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/mac/1tb-24gb",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/mac/2025-24gb",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/mac/silver-15-inch",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/refurbished/mac/silver-macbook-air",
+   "country": "hk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk/shop/watch/accessories/chargers-adapters/green",
+   "country": "hk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/ipad/accessories/headphones-speakers/%E7%84%A1%E7%B7%9A%E5%8A%9F%E8%83%BD",
+   "country": "hk-zh",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/mac/accessories/headphones-speakers/%E7%84%A1%E7%B7%9A%E5%8A%9F%E8%83%BD",
+   "country": "hk-zh",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/product/fde64zp/a/%E7%BF%BB%E6%96%B0%E7%94%A2%E5%93%81-14-%E5%90%8B-MacBook-Pro-Apple-M5-%E6%99%B6%E7%89%87-%E9%85%8D%E5%82%99-10-%E6%A0%B8%E5%BF%83-CPU-%E5%8F%8A-10-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2",
+   "country": "hk-zh",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/product/fdv94zp/a",
+   "country": "hk-zh",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/product/fxnd3zp/a/%E7%BF%BB%E6%96%B0%E7%94%A2%E5%93%81-iPad-mini-A17-Pro-Wi-Fi-256GB-%E6%98%9F%E5%85%89%E8%89%B2",
+   "country": "hk-zh",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/%E6%98%9F%E5%85%89%E8%89%B2",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/%E6%98%9F%E5%85%89%E8%89%B2-2024",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/%E6%98%9F%E5%85%89%E8%89%B2-8-3-%E5%90%8B",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/%E6%98%9F%E5%85%89%E8%89%B2-ipad-mini",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/%E6%98%9F%E5%85%89%E8%89%B2-wi-fi",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/2024-8-3-%E5%90%8B",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/2024-ipad-mini",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/256gb-%E6%98%9F%E5%85%89%E8%89%B2",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/256gb-8-3-%E5%90%8B",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/256gb-ipad-mini",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/8-3-%E5%90%8B",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/8-3-%E5%90%8B-ipad-mini",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/8-3-%E5%90%8B-wi-fi",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/ipad-mini",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/ipad/wi-fi-ipad-mini",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/mac/%E9%8A%80%E8%89%B2-15-%E5%90%8B",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/mac/%E9%8A%80%E8%89%B2-macbook-air",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/mac/1tb-24gb",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/refurbished/mac/2025-24gb",
+   "country": "hk-zh",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/ipad/accessories/headphones-speakers/vezet%C3%A9k-n%C3%A9lk%C3%BCli",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/mac/accessories/headphones-speakers/vezet%C3%A9k-n%C3%A9lk%C3%BCli",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/product/fhfj4b/a/13%E2%80%91inch-macbook-neo-blush",
+   "country": "ie",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/product/g1ft4b/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ie",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/product/g1jv7b/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-Gigabit-Ethernet-",
+   "country": "ie",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/product/g1k10b/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver",
+   "country": "ie",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/product/g1lq1b/a",
+   "country": "ie",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/product/g1lz0b/a",
+   "country": "ie",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/product/g1mkfb/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver",
+   "country": "ie",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/product/g1mlbb/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "ie",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/refurbished/mac/14-inch-48gb",
+   "country": "ie",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/ie/shop/refurbished/mac/512gb-blush",
+   "country": "ie",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/product/fhfe4t/a/macbook-neo-ricondizionato-chip-apple-a18-pro-con-touch-id-giallo-agrume",
+   "country": "it",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/product/fn893t/a/apple-tv-4k-128gb-terza-generazione-wi-fiethernet-ricondizionata",
+   "country": "it",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/product/fx2d3zm/a/apple-pencil-pro-ricondizionata",
+   "country": "it",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/product/g1k30t/a/imac-24-pollici-ricondizionato-con-chip-apple-m4-cpu-10%E2%80%91core-e-gpu-10%E2%80%91core-gigabit-ethernet-verde",
+   "country": "it",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/accessories/ipad",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/appletv/apple-tv-4k",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/ipad/accessories",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/1tb-verde",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/512gb-8gb",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/512gb-giallo-agrume",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/512gb-macbook-neo",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/giallo-agrume",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/giallo-agrume-13",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/giallo-agrume-2026",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/giallo-agrume-8gb",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/giallo-agrume-macbook-neo",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/verde-24gb",
+   "country": "it",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/accessories/all/chargers-adapters/%E3%83%91%E3%83%BC%E3%83%97%E3%83%AB",
+   "country": "jp",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/iphone/accessories/chargers-adapters/%E3%83%91%E3%83%BC%E3%83%97%E3%83%AB",
+   "country": "jp",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/product/fhfd4j/a/macbook-neo-%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81-apple-a18-pro-%E3%83%81%E3%83%83%E3%83%97-%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9",
+   "country": "jp",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/product/fnxh3j/a/11%E3%82%A4%E3%83%B3%E3%83%81iPad-Pro-Wi-Fi-512GB-%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%82%B0%E3%83%AC%E3%82%A4%E7%AC%AC4%E4%B8%96%E4%BB%A3%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81",
+   "country": "jp",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/product/fu0u3j/a/iphone-15-plus-512gb-%E3%83%94%E3%83%B3%E3%82%AF-SIM%E3%83%95%E3%83%AA%E3%83%BC-%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81",
+   "country": "jp",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/product/g15x3j/a/refurbished-13-inch-macbook-air-apple-m2-chip-with-8%E2%80%91core-cpu-and-10%E2%80%91core-gpu-silver",
+   "country": "jp",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/product/g1n2cj/a/16%E3%82%A4%E3%83%B3%E3%83%81MacBook-Pro-%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81-18%E3%82%B3%E3%82%A2CPU%E3%81%A840%E3%82%B3%E3%82%A2GPU%E3%82%92%E6%90%AD%E8%BC%89%E3%81%97%E3%81%9FApple-M5-Max%E3%83%81%E3%83%83%E3%83%97-%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF",
+   "country": "jp",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/iphone/%E3%83%94%E3%83%B3%E3%82%AF-iphone-15-plus",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/iphone/512gb-%E3%83%94%E3%83%B3%E3%82%AF",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/mac/%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/mac/%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9-13%E3%82%A4%E3%83%B3%E3%83%81",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/mac/%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9-2026",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/mac/%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9-8gb",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/mac/%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9-macbook-neo",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/mac/%E3%82%B7%E3%83%AB%E3%83%90%E3%83%BC-2022",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/refurbished/mac/256gb-%E3%82%B7%E3%83%88%E3%83%A9%E3%82%B9",
+   "country": "jp",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/kr/shop/accessories/all/chargers-adapters/%ED%8D%BC%ED%94%8C",
+   "country": "kr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/kr/shop/ipad/accessories/headphones-speakers/%EB%AC%B4%EC%84%A0-%ED%86%B5%EC%8B%A0",
+   "country": "kr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/kr/shop/iphone/accessories/chargers-adapters/%ED%8D%BC%ED%94%8C",
+   "country": "kr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/kr/shop/mac/accessories/headphones-speakers/%EB%AC%B4%EC%84%A0-%ED%86%B5%EC%8B%A0",
+   "country": "kr",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/lu/shop/ipad/accessories/headphones-speakers/sans-fil",
+   "country": "lu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/lu/shop/mac/accessories/headphones-speakers/sans-fil",
+   "country": "lu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/mx/shop/ipad/accessories/headphones-speakers/inal%C3%A1mbricos",
+   "country": "mx",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/mx/shop/mac/accessories/headphones-speakers/inal%C3%A1mbricos",
+   "country": "mx",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/ipad/accessories/chargers-adapters/paars",
+   "country": "nl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fep64zr/a/Refurbished-Apple-Watch-SE-3-GPS-Cellular-%E2%80%A2-40%E2%80%90mm-kast-van-Sterrenlicht-aluminium-%E2%80%A2-Sterrenlicht-sportbandje-S-M",
+   "country": "nl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/feu04zr/a/refurbished-apple-watch-series-11-gps-42%E2%80%91mm-kast-van-ros%C3%A9goudkleurig-aluminium-ros%C3%A9-sportbandje-s-m",
+   "country": "nl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/ffew4fd/a/Refurbished-Studio-Display-Standaardglas-In-hoek-en-hoogte-verstelbare-standaard",
+   "country": "nl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fhff4n/a/refurbished-macbook-neo-apple-a18-pro-chip-indigo",
+   "country": "nl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "nl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/g1ls2n/a",
+   "country": "nl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/accessories/2026",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/accessories/2026-display",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/accessories/ipad",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/ipad/accessories",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/1-tb-32-gb",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/2026-27-inch",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/2026-display",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-13-inch",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-2026",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-8-gb",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-indigo",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-macbook-neo",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/zilver-32-gb",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/watch/40-mm-gps-cellular",
+   "country": "nl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/accessories/all/headphones-speakers/purple",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/airpods/accessories/airpods-essentials/purple",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/ipad/accessories/headphones-speakers/bluetooth",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/mac/accessories/headphones-speakers/bluetooth",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/mac/accessories/mice-keyboards/bluetooth",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/product/fcj54x/a/Refurbished-13-inch-iPad-Air-M3-Wi-Fi-Cellular-256GB-Space-Grey",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/product/fdhk4x/a",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/product/fep64x/a/Refurbished-Apple-Watch-SE-3-GPSCellular-40-mm-Starlight-Aluminium-Case-with-S-M-Starlight-Sport-Band",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/product/fwy03zp/a/refurbished-apple-watch-series-10-gps-mobile-data-46mm-silver-aluminium-case-with-s-m-denim-sport-strap",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/product/g1mj2x/a/refurbished-14-inch-macbook-pro-apple-m5-pro-chip-with-18%E2%80%91core-cpu-and-20%E2%80%91core-gpu-silver",
+   "country": "nz",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/refurbished/mac/sky-blue-24gb",
+   "country": "nz",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/ipad/accessories/headphones-speakers/bezprzewodowe",
+   "country": "pl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/mac/accessories/headphones-speakers/bezprzewodowe",
+   "country": "pl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/product/fx2d3zm/a/odnowiony-apple-pencil-pro",
+   "country": "pl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/refurbished/accessories/ipad",
+   "country": "pl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/refurbished/ipad/accessories",
+   "country": "pl",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/ipad/accessories/headphones-speakers/comunica%C3%A7%C3%B5es-sem-fios",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/mac/accessories/headphones-speakers/comunica%C3%A7%C3%B5es-sem-fios",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/se/shop/ipad/accessories/headphones-speakers/tr%C3%A5dl%C3%B6s",
+   "country": "se",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/se/shop/mac/accessories/headphones-speakers/tr%C3%A5dl%C3%B6s",
+   "country": "se",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/accessories/all/chargers-adapters/purple",
+   "country": "sg",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/iphone/accessories/chargers-adapters/purple",
+   "country": "sg",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/product/fxnd3zp/a/Refurbished-iPad-mini-A17-Pro-Wi-Fi-256GB-Starlight",
+   "country": "sg",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/product/g1hf2zp/a/Refurbished-15-inch-MacBook-Air-Apple-M4-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Sky-Blue",
+   "country": "sg",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/2024-8-3-inch",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/2024-ipad-mini",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/256gb-8-3-inch",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/256gb-ipad-mini",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/256gb-starlight",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/8-3-inch",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/8-3-inch-ipad-mini",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/8-3-inch-wi-fi",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/ipad-mini",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/starlight",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/starlight-2024",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/starlight-8-3-inch",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/starlight-ipad-mini",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/starlight-wi-fi",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/sg/shop/refurbished/ipad/wi-fi-ipad-mini",
+   "country": "sg",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/airpods/accessories/airpods-essentials/%E6%A9%99%E8%89%B2",
+   "country": "tw",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/ipad/accessories/headphones-speakers/bluetooth",
+   "country": "tw",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/mac/accessories/headphones-speakers/bluetooth",
+   "country": "tw",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/product/fge64ta/a/16-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+   "country": "tw",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/product/g1l62ta/a",
+   "country": "tw",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/product/g1ls0ta/a",
+   "country": "tw",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/product/g1mj0ta/a/14-%E5%90%8B-MacBook-Pro-Apple-M5-Pro-%E6%99%B6%E7%89%87%E9%85%8D%E5%82%99-18-%E6%A0%B8%E5%BF%83-CPU-%E8%88%87-20-%E6%A0%B8%E5%BF%83-GPU%E5%A5%88%E7%B1%B3%E7%B4%8B%E7%90%86%E9%A1%AF%E7%A4%BA%E5%99%A8-%E9%8A%80%E8%89%B2-%E6%95%B4%E4%BF%AE%E5%93%81",
+   "country": "tw",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/refurbished/mac/%E9%8A%80%E8%89%B2-15-%E5%90%8B",
+   "country": "tw",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/refurbished/mac/15-%E5%90%8B-24gb",
+   "country": "tw",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/refurbished/mac/2026-14-%E5%90%8B",
+   "country": "tw",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/refurbished/mac/2026-15-%E5%90%8B",
+   "country": "tw",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/refurbished/mac/2tb-15-%E5%90%8B",
+   "country": "tw",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/refurbished/mac/2tb-24gb",
+   "country": "tw",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/tw/shop/refurbished/mac/2tb-macbook-air",
+   "country": "tw",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/fhfj4b/a/13%E2%80%91inch-macbook-neo-blush",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/fk493b/a/refurbished-ipad-wi-fi-cellular-64gb-silver-9th-generation",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/g1ft4b/a/Refurbished-16-inch-MacBook-Pro-Apple-M4-Pro-Chip-with-14%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/g1jv7b/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-Gigabit-Ethernet-",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/g1k10b/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/g1lq1b/a",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/g1lz0b/a",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/g1mkfb/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/product/g1mlbb/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "uk",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/ipad/10-2-inch-wi-fi-cellular",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/ipad/2021-wi-fi-cellular",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/ipad/64gb-silver",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/ipad/64gb-wi-fi-cellular",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/ipad/silver-10-2-inch",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/ipad/silver-2021",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/ipad/silver-ipad",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/ipad/wi-fi-cellular-ipad",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/mac/14-inch-48gb",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/refurbished/mac/512gb-blush",
+   "country": "uk",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fdh74ll/a/Refurbished-13-inch-MacBook-Air-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-8%E2%80%91Core-GPU-Silver",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fdvc4ll/a/Refurbished-15-inch-MacBook-Air-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Silver",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fdvu4ll/a/Refurbished-15-inch-MacBook-Air-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Sky-Blue",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fgec4ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fhfd4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-citrus",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fhfh4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-blush",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/ftxy3ll/a/refurbished-iphone-15-plus-256gb-pink-unlocked",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fyay3ll/a/refurbished-iphone-16-256gb-white-unlocked",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1e30ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Gigabit-Ethernet-Yellow",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1e41ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Green",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1e51ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Blue",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1e65ll/a/Refurbished-24-inch-iMac-Apple-M4-Chip-with-8-Core-CPU-and-8-Core-GPU-Pink",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1jv1ll/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-12-Core-CPU-and-16-Core-GPU-Gigabit-Ethernet-",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1l40ll/a/Refurbished-13-inch-MacBook-Air-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Starlight",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1l80ll/a/Refurbished-13-inch-MacBook-Air-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Midnight",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1l84ll/a/Refurbished-13-inch-MacBook-Air-Apple-M5-chip-with-10%E2%80%91Core-CPU-and-10%E2%80%91Core-GPU-Midnight",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1mh7ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Silver",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1mlell/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-15%E2%80%91Core-CPU-and-16%E2%80%91Core-GPU-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1mm7ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1mn0ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1mn4ll/a/Refurbished-14-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1my2ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Silver",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1mz3ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Pro-chip-with-18%E2%80%91Core-CPU-and-20%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1n10ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-32%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1n20ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1n22ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1n25ll/a/Refurbished-16-inch-MacBook-Pro-Apple-M5-Max-chip-with-18%E2%80%91Core-CPU-and-40%E2%80%91Core-GPU-Nano-texture-display-Space-Black",
+   "country": "us",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/iphone/256gb-pink",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/iphone/256gb-white",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/iphone/white-iphone-16",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/16-inch-24gb",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/16-inch-64gb",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/1tb-16-inch",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/1tb-mac-mini",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/256gb-blush",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/256gb-citrus",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/2tb-13-inch",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/2tb-starlight",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/4tb-16-inch",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/4tb-midnight",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/mac-mini-48gb",
+   "country": "us",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fdh74ll/a",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fdvc4ll/a",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fdvu4ll/a",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fgec4ll/a/MacBook-Pro-16-po-remis-%C3%A0-neuf-avec-puce-M5-Pro-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-20-c%C5%93urs-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fhfd4ll/a/macbook-neo-remis-%C3%A0-neuf-%C3%A0-puce-a18-pro-d&apos;apple-agrume",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fhfh4ll/a/macbook-neo-remis-%C3%A0-neuf-%C3%A0-puce-a18-pro-d&apos;apple-rose-pastel",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1e30ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-Ethernet-Gigabit-jaune",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1e34ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-jaune",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1e41ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-vert",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1e51ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-bleu",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1e65ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-8-c%C5%93urs-processeur-graphique-8-c%C5%93urs-rose",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1jv1ll/a/Mac-mini-remis-%C3%A0-neuf-avec-puce-M4-Pro-d%E2%80%99Apple-%C3%A0-processeur-central-12-c%C5%93urs-et-processeur-graphique-16-c%C5%93urs-Ethernet-Gigabit",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1l40ll/a",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1l80ll/a",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1l84ll/a",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1mh7ll/a/MacBook-Pro-14-po-remis-%C3%A0-neuf-avec-puce-M5-Pro-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-20-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Argent",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1mlell/a/MacBook-Pro-14-po-remis-%C3%A0-neuf-avec-puce-M5-Pro-d%E2%80%99Apple-%C3%A0-processeur-central-15-c%C5%93urs-et-processeur-graphique-16-c%C5%93urs-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1mm7ll/a/MacBook-Pro-14-po-remis-%C3%A0-neuf-avec-puce-M5-Pro-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-20-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1mn0ll/a/MacBook-Pro-14-po-remis-%C3%A0-neuf-avec-puce-M5-Max-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-32-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1mn4ll/a/MacBook-Pro-14-po-remis-%C3%A0-neuf-avec-puce-M5-Max-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-40-c%C5%93urs-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1my2ll/a/MacBook-Pro-16-po-remis-%C3%A0-neuf-avec-puce-M5-Max-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-40-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Argent",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1mz3ll/a/MacBook-Pro-16-po-remis-%C3%A0-neuf-avec-puce-M5-Pro-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-20-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1n10ll/a/MacBook-Pro-16-po-remis-%C3%A0-neuf-avec-puce-M5-Max-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-32-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1n20ll/a/MacBook-Pro-16-po-remis-%C3%A0-neuf-avec-puce-M5-Max-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-40-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1n22ll/a/MacBook-Pro-16-po-remis-%C3%A0-neuf-avec-puce-M5-Max-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-40-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1n25ll/a/MacBook-Pro-16-po-remis-%C3%A0-neuf-avec-puce-M5-Max-d%E2%80%99Apple-%C3%A0-processeur-central-18-c%C5%93urs-et-processeur-graphique-40-c%C5%93urs-%C3%A9cran-nanotextur%C3%A9-Noir-infini",
+   "country": "xf",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/1-to-16-po",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/1-to-mac-mini",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/16-po-24-go",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/16-po-64-go",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/2-to-13-po",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/2-to-com%C3%A8te",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/256-go-agrume",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/256-go-gris-p%C3%A2le-ros%C3%A9",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/4-to-16-po",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/4-to-minuit",
+   "country": "xf",
+   "section": "refurbished"
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/mac-mini-48-go",
+   "country": "xf",
+   "section": "refurbished"
+  }
+ ],
+ "new_images": [
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MDF44_FV98_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/40-mm-gps-midnight-aluminium-black-unity-%E2%80%94-unity-rhythm-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-40-aluminum-midnight-nc-se3_VW_PF",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/40-mm-gps-midnight-aluminium-after-dark-black-nike-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_SR_SE_VW_34FR+watch-case-44-aluminum-starlight-nc-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_CL",
+   "country": "cl",
+   "page": "https://www.apple.com/cl/shop/buy-watch/apple-watch-se/44mm-gps-blanco-estelar-aluminio-black-correa-uniloop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_SR_SE_VW_34FR+watch-case-44-aluminum-starlight-cell-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_DE",
+   "country": "de",
+   "page": "https://www.apple.com/de/shop/buy-watch/apple-watch-se/44mm-cellular-polarstern-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_SR_SE_VW_34FR+watch-case-44-aluminum-midnight-cell-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_ES",
+   "country": "es",
+   "page": "https://www.apple.com/es/shop/buy-watch/apple-watch-se/44mm-cellular-medianoche-aluminio-black-correa-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-cell-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_JP",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/shop/buy-watch/apple-watch-se/44mm-cellular%E3%83%A2%E3%83%87%E3%83%AB-%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88-%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A6%E3%83%A0-black-%E3%82%BD%E3%83%AD%E3%83%AB%E3%83%BC%E3%83%97-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-nc-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_KR",
+   "country": "kr",
+   "page": "https://www.apple.com/kr/shop/buy-watch/apple-watch-se/44mm-gps-%EC%8A%A4%ED%83%80%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-black-%EC%86%94%EB%A1%9C-%EB%A3%A8%ED%94%84-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-cell-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_MX",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/shop/buy-watch/apple-watch-se/44mm-cellular-blanco-estelar-aluminio-black-correa-uniloop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-nc-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_MY",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-se/44mm-gps-starlight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-midnight-nc-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-se/44mm-gps-midnight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://www.apple.com/v/homepage/images/apple-homeview/a/promo_apple_homeview_animated_preorder__ekx0z2j7deeu_large.jpg",
+   "country": "us-es",
+   "page": "https://www.apple.com/us-es/"
+  }
+ ]
+}
