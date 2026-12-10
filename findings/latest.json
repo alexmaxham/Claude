@@ -1,19 +1,19 @@
 {
  "summary": {
   "site": "google-store",
-  "run": 4,
-  "started_at": "2026-12-10T14:51:09+00:00",
-  "finished_at": "2026-12-10T14:52:13+00:00",
+  "run": 5,
+  "started_at": "2026-12-10T16:44:16+00:00",
+  "finished_at": "2026-12-10T16:45:02+00:00",
   "baseline": false,
   "countries": 35,
   "pages_in_sitemaps": 9779,
-  "pages_opened": 380,
-  "requests": 417,
-  "megabytes": 877.9,
+  "pages_opened": 297,
+  "requests": 334,
+  "megabytes": 698.3,
   "failed_requests": 0,
   "counts": {
    "new_pages": 0,
-   "changed_pages": 136,
+   "changed_pages": 22,
    "removed_pages": 0,
    "new_images": 0
   },
@@ -21,245 +21,245 @@
    "at": {
     "pages": 296,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "au": {
     "pages": 437,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "be": {
     "pages": 554,
     "new": 0,
-    "changed": 8,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "ca": {
     "pages": 852,
     "new": 0,
-    "changed": 10,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "ch": {
     "pages": 588,
     "new": 0,
-    "changed": 8,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "cz": {
     "pages": 158,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "de": {
     "pages": 445,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "dk": {
     "pages": 312,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "ee": {
     "pages": 45,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "es": {
     "pages": 315,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "fi": {
     "pages": 250,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "fr": {
     "pages": 399,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "gb": {
     "pages": 525,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "hu": {
     "pages": 46,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "ie": {
     "pages": 318,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "in": {
     "pages": 157,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "it": {
     "pages": 313,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "jp": {
     "pages": 620,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "lt": {
     "pages": 45,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "lv": {
     "pages": 45,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "mx": {
     "pages": 57,
     "new": 0,
-    "changed": 3,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "my": {
     "pages": 53,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "nl": {
     "pages": 314,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "no": {
     "pages": 310,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "nz": {
     "pages": 64,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "pl": {
     "pages": 159,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "pr": {
     "pages": 9,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "pt": {
     "pages": 197,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "ro": {
     "pages": 45,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "se": {
     "pages": 312,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "sg": {
     "pages": 311,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "si": {
     "pages": 46,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "sk": {
     "pages": 45,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "tw": {
     "pages": 325,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "us": {
     "pages": 812,
     "new": 0,
-    "changed": 6,
+    "changed": 1,
     "removed": 0,
     "complete": true
    }
@@ -268,956 +268,158 @@
  "new_pages": [],
  "changed_pages": [
   {
-   "url": "https://store.google.com/at/?hl=de",
+   "url": "https://store.google.com/at/magazine/compare_cameras?hl=de",
    "country": "at",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/at/category/connected_home?hl=de",
-   "country": "at",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/at/category/phones?hl=de",
-   "country": "at",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/at/category/watches_trackers?hl=de",
-   "country": "at",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/au/?hl=en-GB",
+   "url": "https://store.google.com/au/magazine/compare_cameras?hl=en-GB",
    "country": "au",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/au/category/connected_home?hl=en-GB",
-   "country": "au",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/au/category/phones?hl=en-GB",
-   "country": "au",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/au/category/watches_trackers?hl=en-GB",
-   "country": "au",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/be/?hl=fr",
+   "url": "https://store.google.com/be/magazine/compare_cameras?hl=fr",
    "country": "be",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/be/?hl=nl",
+   "url": "https://store.google.com/be/magazine/compare_cameras?hl=nl",
    "country": "be",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/be/category/connected_home?hl=fr",
-   "country": "be",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/be/category/connected_home?hl=nl",
-   "country": "be",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/be/category/phones?hl=fr",
-   "country": "be",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/be/category/phones?hl=nl",
-   "country": "be",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/be/category/watches_trackers?hl=fr",
-   "country": "be",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/be/category/watches_trackers?hl=nl",
-   "country": "be",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ca/?hl=en-GB",
+   "url": "https://store.google.com/ca/magazine/compare_cameras?hl=en-GB",
    "country": "ca",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/ca/?hl=fr-CA",
+   "url": "https://store.google.com/ca/magazine/compare_cameras?hl=fr-CA",
    "country": "ca",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/ca/category/connected_home?hl=en-GB",
-   "country": "ca",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ca/category/connected_home?hl=fr-CA",
-   "country": "ca",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ca/category/nest_doorbells?hl=en-GB",
-   "country": "ca",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-10-30"
-  },
-  {
-   "url": "https://store.google.com/ca/category/nest_doorbells?hl=fr-CA",
-   "country": "ca",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-10-30"
-  },
-  {
-   "url": "https://store.google.com/ca/category/phones?hl=en-GB",
-   "country": "ca",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ca/category/phones?hl=fr-CA",
-   "country": "ca",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ca/category/watches_trackers?hl=en-GB",
-   "country": "ca",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ca/category/watches_trackers?hl=fr-CA",
-   "country": "ca",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ch/?hl=de",
+   "url": "https://store.google.com/ch/magazine/compare_cameras?hl=de",
    "country": "ch",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/ch/?hl=fr",
+   "url": "https://store.google.com/ch/magazine/compare_cameras?hl=fr",
    "country": "ch",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/ch/category/connected_home?hl=de",
-   "country": "ch",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ch/category/connected_home?hl=fr",
-   "country": "ch",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ch/category/phones?hl=de",
-   "country": "ch",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ch/category/phones?hl=fr",
-   "country": "ch",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ch/category/watches_trackers?hl=de",
-   "country": "ch",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ch/category/watches_trackers?hl=fr",
-   "country": "ch",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/cz/?hl=cs",
-   "country": "cz",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/cz/category/phones?hl=cs",
-   "country": "cz",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/cz/category/watches_trackers?hl=cs",
-   "country": "cz",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/de/?hl=de",
+   "url": "https://store.google.com/de/magazine/compare_cameras?hl=de",
    "country": "de",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/de/category/connected_home?hl=de",
-   "country": "de",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/de/category/phones?hl=de",
-   "country": "de",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/de/category/watches_trackers?hl=de",
-   "country": "de",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/dk/?hl=da",
+   "url": "https://store.google.com/dk/magazine/compare_cameras?hl=da",
    "country": "dk",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/dk/category/connected_home?hl=da",
-   "country": "dk",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/dk/category/phones?hl=da",
-   "country": "dk",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/dk/category/watches_trackers?hl=da",
-   "country": "dk",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ee/?hl=et",
-   "country": "ee",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/ee/category/phones?hl=et",
-   "country": "ee",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ee/category/watches_trackers?hl=et",
-   "country": "ee",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/es/?hl=es",
+   "url": "https://store.google.com/es/magazine/compare_cameras?hl=es",
    "country": "es",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/es/category/connected_home?hl=es",
-   "country": "es",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/es/category/phones?hl=es",
-   "country": "es",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/es/category/watches_trackers?hl=es",
-   "country": "es",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/fi/?hl=fi",
+   "url": "https://store.google.com/fi/magazine/compare_cameras?hl=fi",
    "country": "fi",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/fi/category/connected_home?hl=fi",
-   "country": "fi",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/fi/category/phones?hl=fi",
-   "country": "fi",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/fi/category/watches_trackers?hl=fi",
-   "country": "fi",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/fr/?hl=fr",
+   "url": "https://store.google.com/fr/magazine/compare_cameras?hl=fr",
    "country": "fr",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/fr/category/connected_home?hl=fr",
-   "country": "fr",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/fr/category/phones?hl=fr",
-   "country": "fr",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/fr/category/watches_trackers?hl=fr",
-   "country": "fr",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/gb/?hl=en-GB",
+   "url": "https://store.google.com/gb/magazine/compare_cameras?hl=en-GB",
    "country": "gb",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/gb/category/connected_home?hl=en-GB",
-   "country": "gb",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/gb/category/phones?hl=en-GB",
-   "country": "gb",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/gb/category/watches_trackers?hl=en-GB",
-   "country": "gb",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/hu/?hl=hu",
-   "country": "hu",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/hu/category/phones?hl=hu",
-   "country": "hu",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/hu/category/watches_trackers?hl=hu",
-   "country": "hu",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ie/?hl=en-GB",
+   "url": "https://store.google.com/ie/magazine/compare_cameras?hl=en-GB",
    "country": "ie",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/ie/category/connected_home?hl=en-GB",
-   "country": "ie",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ie/category/phones?hl=en-GB",
-   "country": "ie",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ie/category/watches_trackers?hl=en-GB",
-   "country": "ie",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/in/?hl=en-IN",
-   "country": "in",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/in/category/phones?hl=en-IN",
-   "country": "in",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/in/category/watches_trackers?hl=en-IN",
-   "country": "in",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/it/?hl=it",
+   "url": "https://store.google.com/it/magazine/compare_cameras?hl=it",
    "country": "it",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/it/category/connected_home?hl=it",
-   "country": "it",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/it/category/phones?hl=it",
-   "country": "it",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/it/category/watches_trackers?hl=it",
-   "country": "it",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/jp/?hl=ja",
+   "url": "https://store.google.com/jp/magazine/compare_cameras?hl=ja",
    "country": "jp",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/jp/category/connected_home?hl=ja",
-   "country": "jp",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/jp/category/phones?hl=ja",
-   "country": "jp",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/jp/category/watches_trackers?hl=ja",
-   "country": "jp",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/lt/?hl=lt",
-   "country": "lt",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/lt/category/phones?hl=lt",
-   "country": "lt",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/lt/category/watches_trackers?hl=lt",
-   "country": "lt",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/lv/?hl=lv",
-   "country": "lv",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/lv/category/phones?hl=lv",
-   "country": "lv",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/lv/category/watches_trackers?hl=lv",
-   "country": "lv",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/mx/?hl=es-419",
+   "url": "https://store.google.com/mx/magazine/compare_cameras?hl=es-419",
    "country": "mx",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/mx/category/phones?hl=es-419",
-   "country": "mx",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/mx/category/watches_trackers?hl=es-419",
-   "country": "mx",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/my/?hl=en-GB",
-   "country": "my",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/my/category/phones?hl=en-GB",
-   "country": "my",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/my/category/watches_trackers?hl=en-GB",
-   "country": "my",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/nl/?hl=nl",
+   "url": "https://store.google.com/nl/magazine/compare_cameras?hl=nl",
    "country": "nl",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/nl/category/connected_home?hl=nl",
-   "country": "nl",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/nl/category/phones?hl=nl",
-   "country": "nl",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/nl/category/watches_trackers?hl=nl",
-   "country": "nl",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/no/?hl=no",
+   "url": "https://store.google.com/no/magazine/compare_cameras?hl=no",
    "country": "no",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/no/category/connected_home?hl=no",
-   "country": "no",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/no/category/phones?hl=no",
-   "country": "no",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/no/category/watches_trackers?hl=no",
-   "country": "no",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/nz/?hl=en-GB",
-   "country": "nz",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/pl/?hl=pl",
-   "country": "pl",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/pl/category/phones?hl=pl",
-   "country": "pl",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/pl/category/watches_trackers?hl=pl",
-   "country": "pl",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/pr/?hl=es-419",
-   "country": "pr",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/pt/?hl=pt-PT",
-   "country": "pt",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/pt/category/phones?hl=pt-PT",
-   "country": "pt",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/pt/category/watches_trackers?hl=pt-PT",
-   "country": "pt",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ro/?hl=ro",
-   "country": "ro",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/ro/category/phones?hl=ro",
-   "country": "ro",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/ro/category/watches_trackers?hl=ro",
-   "country": "ro",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/se/?hl=sv",
+   "url": "https://store.google.com/se/magazine/compare_cameras?hl=sv",
    "country": "se",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
+   "previous": "2026-01-16"
   },
   {
-   "url": "https://store.google.com/se/category/connected_home?hl=sv",
-   "country": "se",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/se/category/phones?hl=sv",
-   "country": "se",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/se/category/watches_trackers?hl=sv",
-   "country": "se",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/sg/?hl=en-GB",
-   "country": "sg",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/sg/category/phones?hl=en-GB",
-   "country": "sg",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/sg/category/watches_trackers?hl=en-GB",
-   "country": "sg",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/si/?hl=sl",
-   "country": "si",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/si/category/phones?hl=sl",
-   "country": "si",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/si/category/watches_trackers?hl=sl",
-   "country": "si",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/sk/?hl=sk",
-   "country": "sk",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/sk/category/phones?hl=sk",
-   "country": "sk",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/sk/category/watches_trackers?hl=sk",
-   "country": "sk",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/tw/?hl=zh-TW",
-   "country": "tw",
-   "section": "store",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/tw/category/connected_home?hl=zh-TW",
-   "country": "tw",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/tw/category/phones?hl=zh-TW",
-   "country": "tw",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/tw/category/watches_trackers?hl=zh-TW",
-   "country": "tw",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/us/?hl=en-US",
+   "url": "https://store.google.com/us/magazine/compare_cameras?hl=en-US",
    "country": "us",
-   "section": "store",
+   "section": "magazine",
    "lastmod": "2026-12-10",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/us/category/connected_home?hl=en-US",
-   "country": "us",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/us/category/laptops?hl=en-US",
-   "country": "us",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/us/category/nest_doorbells?hl=en-US",
-   "country": "us",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-10-30"
-  },
-  {
-   "url": "https://store.google.com/us/category/phones?hl=en-US",
-   "country": "us",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
-  },
-  {
-   "url": "https://store.google.com/us/category/watches_trackers?hl=en-US",
-   "country": "us",
-   "section": "category",
-   "lastmod": "2026-12-10",
-   "previous": "2026-12-07"
+   "previous": "2026-01-16"
   }
  ],
  "removed_pages": [],

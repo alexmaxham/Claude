@@ -1,0 +1,427 @@
+{
+ "summary": {
+  "site": "google-store",
+  "run": 5,
+  "started_at": "2026-12-10T16:44:16+00:00",
+  "finished_at": "2026-12-10T16:45:02+00:00",
+  "baseline": false,
+  "countries": 35,
+  "pages_in_sitemaps": 9779,
+  "pages_opened": 297,
+  "requests": 334,
+  "megabytes": 698.3,
+  "failed_requests": 0,
+  "counts": {
+   "new_pages": 0,
+   "changed_pages": 22,
+   "removed_pages": 0,
+   "new_images": 0
+  },
+  "by_country": {
+   "at": {
+    "pages": 296,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "au": {
+    "pages": 437,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "be": {
+    "pages": 554,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "ca": {
+    "pages": 852,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "ch": {
+    "pages": 588,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "cz": {
+    "pages": 158,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "de": {
+    "pages": 445,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "dk": {
+    "pages": 312,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "ee": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "es": {
+    "pages": 315,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "fi": {
+    "pages": 250,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "fr": {
+    "pages": 399,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "gb": {
+    "pages": 525,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "hu": {
+    "pages": 46,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ie": {
+    "pages": 318,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "in": {
+    "pages": 157,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "it": {
+    "pages": 313,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "jp": {
+    "pages": 620,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "lt": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "lv": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "mx": {
+    "pages": 57,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "my": {
+    "pages": 53,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "nl": {
+    "pages": 314,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "no": {
+    "pages": 310,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "nz": {
+    "pages": 64,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pl": {
+    "pages": 159,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pr": {
+    "pages": 9,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pt": {
+    "pages": 197,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ro": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "se": {
+    "pages": 312,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "sg": {
+    "pages": 311,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "si": {
+    "pages": 46,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sk": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "tw": {
+    "pages": 325,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "us": {
+    "pages": 812,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   }
+  }
+ },
+ "new_pages": [],
+ "changed_pages": [
+  {
+   "url": "https://store.google.com/at/magazine/compare_cameras?hl=de",
+   "country": "at",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/au/magazine/compare_cameras?hl=en-GB",
+   "country": "au",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/be/magazine/compare_cameras?hl=fr",
+   "country": "be",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/be/magazine/compare_cameras?hl=nl",
+   "country": "be",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/ca/magazine/compare_cameras?hl=en-GB",
+   "country": "ca",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/ca/magazine/compare_cameras?hl=fr-CA",
+   "country": "ca",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/ch/magazine/compare_cameras?hl=de",
+   "country": "ch",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/ch/magazine/compare_cameras?hl=fr",
+   "country": "ch",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/de/magazine/compare_cameras?hl=de",
+   "country": "de",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/dk/magazine/compare_cameras?hl=da",
+   "country": "dk",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/es/magazine/compare_cameras?hl=es",
+   "country": "es",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/fi/magazine/compare_cameras?hl=fi",
+   "country": "fi",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/fr/magazine/compare_cameras?hl=fr",
+   "country": "fr",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/gb/magazine/compare_cameras?hl=en-GB",
+   "country": "gb",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/ie/magazine/compare_cameras?hl=en-GB",
+   "country": "ie",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/it/magazine/compare_cameras?hl=it",
+   "country": "it",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/jp/magazine/compare_cameras?hl=ja",
+   "country": "jp",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/mx/magazine/compare_cameras?hl=es-419",
+   "country": "mx",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/nl/magazine/compare_cameras?hl=nl",
+   "country": "nl",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/no/magazine/compare_cameras?hl=no",
+   "country": "no",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/se/magazine/compare_cameras?hl=sv",
+   "country": "se",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  },
+  {
+   "url": "https://store.google.com/us/magazine/compare_cameras?hl=en-US",
+   "country": "us",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-01-16"
+  }
+ ],
+ "removed_pages": [],
+ "new_images": []
+}
