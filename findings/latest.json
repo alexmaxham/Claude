@@ -1,21 +1,21 @@
 {
  "summary": {
   "site": "apple",
-  "run": 5,
-  "started_at": "2026-12-10T16:01:40+00:00",
-  "finished_at": "2026-12-10T16:06:14+00:00",
+  "run": 6,
+  "started_at": "2026-12-10T16:06:30+00:00",
+  "finished_at": "2026-12-10T16:09:27+00:00",
   "baseline": false,
   "countries": 108,
   "pages_in_sitemaps": 474897,
   "pages_opened": 163,
   "requests": 1068,
-  "megabytes": 3520.4,
+  "megabytes": 3520.5,
   "failed_requests": 1,
   "counts": {
    "new_pages": 0,
    "changed_pages": 0,
    "removed_pages": 0,
-   "new_images": 7
+   "new_images": 44
   },
   "by_country": {
    "ae": {
@@ -286,7 +286,7 @@
     "removed": 0,
     "complete": true,
     "sitemap_images": 27844,
-    "new_sitemap_images": 2
+    "new_sitemap_images": 0
    },
    "ge": {
     "pages": 149,
@@ -700,7 +700,7 @@
     "removed": 0,
     "complete": true,
     "sitemap_images": 25316,
-    "new_sitemap_images": 2
+    "new_sitemap_images": 0
    },
    "om": {
     "pages": 133,
@@ -851,7 +851,7 @@
     "removed": 0,
     "complete": true,
     "sitemap_images": 22831,
-    "new_sitemap_images": 1
+    "new_sitemap_images": 0
    },
    "th-en": {
     "pages": 9139,
@@ -995,39 +995,224 @@
  "removed_pages": [],
  "new_images": [
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-40-aluminum-starlight-nc-se3_VW_PF",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/44-aluminum-midnight-case",
    "country": "au",
-   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/40-mm-gps-starlight-aluminium-after-dark-black-nike-sport-band-se"
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-after-dark-black-nike-sport-band-se"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-og-image-202609",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MDF54_FV9",
    "country": "au",
-   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/40-mm-gps-midnight-aluminium-essential-white-nike-sport-band-se"
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-unity-%E2%80%94-unity-rhythm-sport-loop-se"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-midnight-nc-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_FR",
-   "country": "fr",
-   "page": "https://www.apple.com/fr/shop/buy-watch/apple-watch-se/44mm-gps-minuit-aluminium-black-bracelet-boucle-unique-se"
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MDF54_FV98_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-unity-%E2%80%94-unity-rhythm-sport-loop-se"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-nc-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_FR",
-   "country": "fr",
-   "page": "https://www.apple.com/fr/shop/buy-watch/apple-watch-se/44mm-gps-lumi%C3%A8re-stellaire-aluminium-black-bracelet-boucle-unique-se"
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MDF54_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-unity-%E2%80%94-unity-rhythm-sport-loop-se"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-nc-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_NZ",
-   "country": "nz",
-   "page": "https://www.apple.com/nz/shop/buy-watch/apple-watch-se/44-mm-gps-starlight-aluminium-black-solo-loop-se"
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MHV44ref_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-unity-%E2%80%94-unity-connection-braided-solo-loop-se"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_SR_SE_VW_34FR+watch-case-44-aluminum-midnight-cell-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_NZ",
-   "country": "nz",
-   "page": "https://www.apple.com/nz/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-solo-loop-se"
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MHV44ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-unity-%E2%80%94-unity-connection-braided-solo-loop-se"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_SR_SE_VW_34FR+watch-case-44-aluminum-midnight-cell-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_TH_LANG_TH",
-   "country": "th",
-   "page": "https://www.apple.com/th/shop/buy-watch/apple-watch-se/44%E0%B8%A1%E0%B8%A1.-%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99-cellular-%E0%B8%A1%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C-%E0%B8%AD%E0%B8%B0%E0%B8%A5%E0%B8%B9%E0%B8%A1%E0%B8%B4%E0%B9%80%E0%B8%99%E0%B8%B5%E0%B8%A2%E0%B8%A1-black-%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%9A%E0%B8%9A-solo-loop-se"
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJNM4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-dark-bronze-milanese-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJNR4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-natural-milanese-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJQ14_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-natural-link-bracelet-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJVH4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-burgundy-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJVP4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-magenta-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJVT4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-navy-blue-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJVV4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK874_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-burgundy-plaid-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK894_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-light-umber-plaid-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8A4_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-limestone-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8C4_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8E4_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-chambray-blue-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8F4_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-burgundy-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKM84ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-olive-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKMQ4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-burgundy-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKNN4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-navy-blue-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKRM4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-burgundy-magneticlink-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKRT4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-camel-magneticlink-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKRX4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-midnight-magneticlink-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTN4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-after-dark-black-nike-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTQ4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-essential-white-nike-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTV4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-chalk-calm-nike-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTX4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-green-spark-nike-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKUW4_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-after-dark-black-nike-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKUX4_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-chalk-calm-nike-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKV14_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-essential-white-nike-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKV34_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-green-spark-nike-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKXL4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-olive-braided-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKY14ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-magenta-braided-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ML104ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-burgundy-braided-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ML1Q4ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-navy-blue-braided-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ML284ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-braided-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_SR_SE_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/sololoop-black-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/sport-band-navy-blue-silver-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-navy-blue-sport-band-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-44-aluminum-midnight-cell-se3_VW_PF",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-midnight-aluminium-after-dark-black-nike-sport-band-se"
   }
  ]
 }
