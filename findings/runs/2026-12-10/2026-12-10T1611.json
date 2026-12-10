@@ -1,0 +1,1001 @@
+{
+ "summary": {
+  "site": "samsung",
+  "run": 6,
+  "started_at": "2026-12-10T16:11:45+00:00",
+  "finished_at": "2026-12-10T16:22:20+00:00",
+  "baseline": false,
+  "countries": 91,
+  "pages_in_sitemaps": 3118402,
+  "pages_opened": 3667,
+  "requests": 4779,
+  "megabytes": 4194.7,
+  "failed_requests": 65,
+  "counts": {
+   "new_pages": 0,
+   "changed_pages": 0,
+   "removed_pages": 59,
+   "new_images": 8
+  },
+  "by_country": {
+   "ae": {
+    "pages": 73435,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "ae_ar": {
+    "pages": 68208,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "africa_en": {
+    "pages": 44383,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "africa_fr": {
+    "pages": 46822,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "africa_pt": {
+    "pages": 34297,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "al": {
+    "pages": 16250,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ar": {
+    "pages": 24082,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "at": {
+    "pages": 41118,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "au": {
+    "pages": 26216,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true
+   },
+   "az": {
+    "pages": 11854,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "ba": {
+    "pages": 19119,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "bd": {
+    "pages": 26039,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "be": {
+    "pages": 63879,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "be_fr": {
+    "pages": 65041,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "bg": {
+    "pages": 19848,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "br": {
+    "pages": 21397,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ca": {
+    "pages": 22402,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "ca_fr": {
+    "pages": 21041,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true
+   },
+   "ch": {
+    "pages": 22489,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true
+   },
+   "ch_fr": {
+    "pages": 22410,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "cl": {
+    "pages": 24880,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "co": {
+    "pages": 27488,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "cz": {
+    "pages": 55901,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "de": {
+    "pages": 43811,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "dk": {
+    "pages": 31179,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ee": {
+    "pages": 22572,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "eg": {
+    "pages": 46809,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "es": {
+    "pages": 37098,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "fi": {
+    "pages": 30893,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "fr": {
+    "pages": 36717,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "global": {
+    "pages": 1289,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "gr": {
+    "pages": 21494,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "hk": {
+    "pages": 30675,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "hk_en": {
+    "pages": 29637,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "hr": {
+    "pages": 21292,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "hu": {
+    "pages": 65141,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "id": {
+    "pages": 24550,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true
+   },
+   "ie": {
+    "pages": 57604,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "il": {
+    "pages": 15741,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "in": {
+    "pages": 43807,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "iq_ar": {
+    "pages": 65574,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "iq_ku": {
+    "pages": 64993,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "iran": {
+    "pages": 11451,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "it": {
+    "pages": 53289,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "jp": {
+    "pages": 3552,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "kz_kz": {
+    "pages": 37329,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "kz_ru": {
+    "pages": 39206,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "latin": {
+    "pages": 59477,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "latin_en": {
+    "pages": 57137,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "lb": {
+    "pages": 10233,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "levant": {
+    "pages": 49334,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "levant_ar": {
+    "pages": 70192,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "lt": {
+    "pages": 23148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "lv": {
+    "pages": 24885,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "mk": {
+    "pages": 17850,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "mm": {
+    "pages": 5561,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "mn": {
+    "pages": 31359,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "mx": {
+    "pages": 25863,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "my": {
+    "pages": 23646,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "n_africa": {
+    "pages": 50944,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "nl": {
+    "pages": 77696,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "no": {
+    "pages": 31046,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "nz": {
+    "pages": 24078,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "pe": {
+    "pages": 16932,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "ph": {
+    "pages": 29535,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "pk": {
+    "pages": 47279,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "pl": {
+    "pages": 38161,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "ps": {
+    "pages": 3130,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "pt": {
+    "pages": 27942,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "py": {
+    "pages": 23350,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "ro": {
+    "pages": 26787,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "rs": {
+    "pages": 19153,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ru": {
+    "pages": 41856,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "sa": {
+    "pages": 50461,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sa_en": {
+    "pages": 43344,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "se": {
+    "pages": 34384,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sec": {
+    "pages": 47274,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sg": {
+    "pages": 35716,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "si": {
+    "pages": 19543,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sk": {
+    "pages": 54300,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "th": {
+    "pages": 26697,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "tr": {
+    "pages": 22281,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "tw": {
+    "pages": 22159,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "ua": {
+    "pages": 26806,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "uk": {
+    "pages": 74504,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "us": {
+    "pages": 7578,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "uy": {
+    "pages": 22873,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "uz_ru": {
+    "pages": 33048,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "uz_uz": {
+    "pages": 32398,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "vn": {
+    "pages": 22688,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "za": {
+    "pages": 51472,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   }
+  }
+ },
+ "new_pages": [],
+ "changed_pages": [],
+ "removed_pages": [
+  {
+   "url": "https://www.samsung.com/ae/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "ae",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ae_ar/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "ae_ar",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/africa_en/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "africa_en",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/africa_fr/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "africa_fr",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/africa_pt/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "africa_pt",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ar/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "ar",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/at/support/mobile-devices/mit-audio-radierer-auf-deinem-galaxy-unerwunschte-gerausche-aus-videos-entfernen/",
+   "country": "at",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/au/support/mobile-devices/how-to-shoot-videos-with-galaxy-supersteady-mode/",
+   "country": "au",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/au/support/mobile-devices/tips-and-techniques-for-using-dbuckle-sport-band-for-galaxy-watch-series/",
+   "country": "au",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/az/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "az",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/bd/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "bd",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/be/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "be",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/be_fr/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "be_fr",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/bg/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "bg",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ca/support/mobile-devices/i-dropped-my-device-in-water/",
+   "country": "ca",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ca_fr/support/apps-services/comment-utiliser-l-otp-samsung-pass/",
+   "country": "ca_fr",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ca_fr/support/apps-services/comment-utiliser-samsung-pass-sur-un-galaxy-book/",
+   "country": "ca_fr",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ch/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "ch",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ch/support/mobile-devices/s-pen-uber-bluetooth-mit-samsung-galaxy-verbinden/",
+   "country": "ch",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ch_fr/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "ch_fr",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/cl/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "cl",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/co/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "co",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/eg/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "eg",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/es/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "es",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/gr/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "gr",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/hk/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "hk",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/hk_en/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "hk_en",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/id/support/eco-conscious-service/",
+   "country": "id",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/id/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "id",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/it/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "it",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/kz_kz/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "kz_kz",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/kz_ru/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "kz_ru",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/latin/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "latin",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/latin_en/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "latin_en",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/mm/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "mm",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/mn/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "mn",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/my/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "my",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/nl/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "nl",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/nz/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "nz",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/pe/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "pe",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ph/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "ph",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/pk/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "pk",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/pl/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "pl",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ps/support/screen-replacement-pricing/",
+   "country": "ps",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/pt/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "pt",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/py/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "py",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ro/support/cum-pot-gasi-numarul-de-model-imei-si-numarul-de-serie-pentru-dispozitivul-samsung-galaxy/",
+   "country": "ro",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ru/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "ru",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/sa_en/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "sa_en",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/sg/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "sg",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/th/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "th",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/tr/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "tr",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/tw/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "tw",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ua/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "ua",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/uy/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "uy",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/uz_ru/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "uz_ru",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/uz_uz/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "uz_uz",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/vn/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "vn",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/za/support/mobile-devices/how-to-remove-unwanted-sound-from-videos-using-audio-eraser-on-your-galaxy/",
+   "country": "za",
+   "section": "support"
+  }
+ ],
+ "new_images": [
+  {
+   "url": "https://images.samsung.com/is/image/samsung/assets/ee/home/2026-12/26_Holiday_f01_hd08_hero-kv_pc_1920x1080_notxt-1.jpg",
+   "country": "ee",
+   "page": "https://www.samsung.com/ee/"
+  },
+  {
+   "url": "https://images.samsung.com/is/image/samsung/assets/ee/home/2026-12/26_Holiday_f01_hd_08_hero-kv_mo_720x1248_notxt-1.jpg",
+   "country": "ee",
+   "page": "https://www.samsung.com/ee/"
+  },
+  {
+   "url": "https://images.samsung.com/is/image/samsung/assets/lv/home/12-2026/26_Holiday_f01_hd08_hero-kv_pc_1920x1080_notxt-1.jpg",
+   "country": "lv",
+   "page": "https://www.samsung.com/lv/"
+  },
+  {
+   "url": "https://images.samsung.com/is/image/samsung/assets/lv/home/12-2026/26_Holiday_f01_hd_08_hero-kv_mo_720x1248_notxt-1.jpg",
+   "country": "lv",
+   "page": "https://www.samsung.com/lv/"
+  },
+  {
+   "url": "https://images.samsung.com/kdp/cms_contents/627216/a8bc6b27-ca99-467f-b318-91d4a43d6572.mp4",
+   "country": "sec",
+   "page": "https://www.samsung.com/sec/"
+  },
+  {
+   "url": "https://images.samsung.com/kdp/cms_contents/627216/af63028e-66f0-4ff9-85bb-e6a952a5e64c.jpg",
+   "country": "sec",
+   "page": "https://www.samsung.com/sec/"
+  },
+  {
+   "url": "https://images.samsung.com/kdp/cms_contents/627216/c77d7708-61eb-472c-94cb-6e5728cf15e6.jpg",
+   "country": "sec",
+   "page": "https://www.samsung.com/sec/"
+  },
+  {
+   "url": "https://images.samsung.com/kdp/cms_contents/627216/cb840355-a860-4520-9953-c604b2d9a52f.mp4",
+   "country": "sec",
+   "page": "https://www.samsung.com/sec/"
+  }
+ ]
+}
