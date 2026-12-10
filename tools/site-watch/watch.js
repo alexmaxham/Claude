@@ -11,6 +11,7 @@ const SITE = document.body.dataset;
 const DATA = new URLSearchParams(location.search).get('data') ||
   `https://raw.githubusercontent.com/alexmaxham/Claude/${SITE.branch}/findings`;
 const PAGE_SIZE = 300;
+let CACHE_BUST = '';
 
 const TABS = {
   new_pages: { label: 'New pages', noun: 'new page' },
@@ -42,6 +43,7 @@ function when(iso) {
 
 function ago(iso) {
   const mins = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (mins < 1) return 'just now';
   if (mins < 60) return `${mins} min ago`;
   const h = Math.round(mins / 60);
   return h < 48 ? `${h} h ago` : `${Math.round(h / 24)} days ago`;
@@ -53,7 +55,7 @@ function status(text) {
 }
 
 async function getJSON(path) {
-  const res = await fetch(`${DATA}/${path}`, { cache: 'no-cache' });
+  const res = await fetch(`${DATA}/${path}${CACHE_BUST}`, { cache: 'no-cache' });
   if (!res.ok) throw new Error(`${res.status} for ${path}`);
   return res.json();
 }
@@ -243,3 +245,158 @@ $('copy').addEventListener('click', async () => {
 });
 
 loadIndex().then((ok) => ok && refresh());
+
+// ---------------------------------------------------------------- check now --
+// "Check whole site now" starts this watcher's GitHub Actions workflow. Starting one needs a
+// GitHub token with Actions write access, saved in this browser (shared by all three watchers);
+// without one the button opens the workflow on GitHub, where "Run workflow" does the same.
+// Anyone can see whether a check is running: the repository is public.
+const REPO = 'alexmaxham/Claude';
+const REF = 'claude/gamified-todo-app-wc0pod'; // the repository's default branch
+const TOKEN_KEY = 'ah-watch-github-token';
+const API = `https://api.github.com/repos/${REPO}/actions/workflows/${SITE.workflow}`;
+const WORKFLOW_PAGE = `https://github.com/${REPO}/actions/workflows/${SITE.workflow}`;
+const check = { run: null, timer: null, startedAt: 0, lastDone: null };
+
+const token = () => localStorage.getItem(TOKEN_KEY) || '';
+
+async function github(path, options = {}) {
+  const headers = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+  if (token()) headers.Authorization = `Bearer ${token()}`;
+  return fetch(`${API}${path}`, { ...options, headers: { ...headers, ...(options.headers || {}) } });
+}
+
+function checkText(...parts) {
+  const box = $('check-status');
+  box.replaceChildren(...parts.map((p) => (typeof p === 'string' ? document.createTextNode(p) : p)));
+  if (token()) {
+    const forget = el('button', { type: 'button', class: 'forget', text: 'Forget saved token' });
+    forget.addEventListener('click', () => {
+      localStorage.removeItem(TOKEN_KEY);
+      checkText('Saved token removed from this browser.');
+    });
+    box.append(' ', forget);
+  }
+}
+
+const runLink = (run, text) => el('a', { href: run.html_url, target: '_blank', rel: 'noopener', text });
+
+async function latestRun() {
+  const res = await github('/runs?per_page=1');
+  if (!res.ok) return null;
+  const data = await res.json();
+  return data.workflow_runs[0] || null;
+}
+
+function showRun(run) {
+  const busy = run && run.status !== 'completed';
+  $('check-btn').disabled = !!busy;
+  $('check-btn').textContent = busy ? 'Checking…' : 'Check whole site now';
+  if (busy) {
+    const how = run.event === 'schedule' ? 'The scheduled check' : 'A check';
+    checkText(`${how} started ${ago(run.created_at)} and is still running (it takes ${SITE.duration}). `,
+      runLink(run, 'Follow it on GitHub'), '. New findings appear here when it finishes.');
+  } else if (run && run.conclusion && run.conclusion !== 'success' && run.conclusion !== 'cancelled') {
+    checkText(`The last check, ${ago(run.updated_at)}, failed. `, runLink(run, 'See what went wrong'), '.');
+  } else {
+    checkText(`Checks run every 6 hours. A full check takes ${SITE.duration}.`);
+  }
+}
+
+async function pollRun() {
+  clearTimeout(check.timer);
+  let run = null;
+  try { run = await latestRun(); } catch (e) { /* offline or rate limited: try again later */ }
+  // Right after starting a check, GitHub may still list the previous run for a few seconds.
+  if (run && check.startedAt && new Date(run.created_at) < check.startedAt - 60000
+      && Date.now() - check.startedAt < 120000) run = null;
+  if (run) {
+    const wasBusy = check.run && check.run.status !== 'completed';
+    check.run = run;
+    showRun(run);
+    if (wasBusy && run.status === 'completed' && run.conclusion === 'success') {
+      // Fresh results: GitHub's file server caches for a few minutes, so ask for a new copy.
+      checkText(`Check finished ${ago(run.updated_at)}. Loading the new findings…`);
+      setTimeout(reloadFindings, 20000);
+    }
+  }
+  const busy = !check.run || check.run.status !== 'completed';
+  const waiting = Date.now() - check.startedAt < 120000; // the new run can take a moment to appear
+  if (busy || waiting) {
+    // Without a token GitHub allows 60 requests an hour, so poll gently.
+    check.timer = setTimeout(pollRun, token() ? 20000 : 90000);
+  }
+}
+
+async function reloadFindings() {
+  state.runs.clear();
+  const select = $('country');
+  const chosen = select.value;
+  select.replaceChildren(select.options[0]);
+  CACHE_BUST = `?t=${Date.now()}`;
+  if (await loadIndex()) {
+    select.value = chosen;
+    refresh();
+  }
+  showRun(check.run);
+}
+
+async function startCheck() {
+  const res = await github('/dispatches', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ ref: REF }),
+  });
+  if (res.status === 204) {
+    check.startedAt = Date.now();
+    check.run = { status: 'queued', created_at: new Date().toISOString(), html_url: WORKFLOW_PAGE, event: 'workflow_dispatch' };
+    showRun(check.run);
+    setTimeout(pollRun, 5000);
+    return null;
+  }
+  if (res.status === 401) return 'GitHub did not accept that token. It may have expired or been mistyped.';
+  if (res.status === 403 || res.status === 404) {
+    return 'That token can\'t start checks. Give it access to the alexmaxham/Claude repository with "Actions: Read and write".';
+  }
+  return `GitHub answered ${res.status}. Try again in a minute, or start the check on GitHub.`;
+}
+
+$('check-github').href = WORKFLOW_PAGE;
+showRun(null);
+$('check-btn').addEventListener('click', async () => {
+  if (!token()) {
+    $('check-error').hidden = true;
+    $('check-dialog').showModal();
+    return;
+  }
+  $('check-btn').disabled = true;
+  const problem = await startCheck();
+  if (problem) {
+    $('check-btn').disabled = false;
+    $('check-error').textContent = problem;
+    $('check-error').hidden = false;
+    $('check-dialog').showModal();
+  }
+});
+$('check-save').addEventListener('click', async () => {
+  const value = $('check-token').value.trim();
+  if (!value) {
+    $('check-error').textContent = 'Paste a token first, or use "Open on GitHub".';
+    $('check-error').hidden = false;
+    return;
+  }
+  localStorage.setItem(TOKEN_KEY, value);
+  $('check-save').disabled = true;
+  const problem = await startCheck();
+  $('check-save').disabled = false;
+  if (problem) {
+    localStorage.removeItem(TOKEN_KEY);
+    $('check-error').textContent = problem;
+    $('check-error').hidden = false;
+    return;
+  }
+  $('check-token').value = '';
+  $('check-dialog').close();
+});
+
+pollRun();

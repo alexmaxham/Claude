@@ -41,6 +41,15 @@ Checks manufacturers' sites in every country every 6 hours and lists the **new p
 
    The dashboard reads those files.
 
+## Checking on demand
+
+Each dashboard has a **Check whole site now** button that starts a full check of every country, the same as a scheduled one. Starting a GitHub Actions run needs permission, so the first time you press it the dashboard offers two ways:
+
+- **Open on GitHub**, sign in and press *Run workflow*.
+- **Save a token** for one-click checks: a [fine-grained token](https://github.com/settings/personal-access-tokens/new) with access to only this repository and the permission *Actions: Read and write*. It is kept in that browser only (`localStorage`), works for all three watchers, and can be removed with *Forget saved token*.
+
+While a check runs, scheduled or on demand, every visitor sees it on the dashboard with a link to follow it on GitHub, and the new findings load by themselves when it finishes. Only one check per site runs at a time.
+
 Pages opened per country per run:
 
 | | Most per run | Never-opened pages per run | On the first run |
