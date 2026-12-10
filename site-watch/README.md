@@ -51,6 +51,8 @@ Pages opened per country per run:
 
 Google Store pages are about 5 MB each, so it opens fewer of them.
 
+A new page that doesn't fit under the limit isn't skipped: it waits for the next run, where it is opened ahead of everything except that run's own new pages, and its pictures are reported as new. A new page that fails to load is tried on 3 runs before it is given up on. When a run would open more than 12,000 pages in all, the never-opened backlog is dropped first.
+
 The first run only records what's already there (the baseline) and reports nothing. Findings start with the second run, 6 hours later. A country that appears later (a new country site) is recorded quietly the first time too, so it doesn't fill the report with thousands of "new" pages.
 
 The list of everything seen so far (a SQLite file) is kept in the GitHub Actions cache between runs. If the cache is ever lost (GitHub drops cache entries unused for 7 days), the next run quietly builds a new baseline.
