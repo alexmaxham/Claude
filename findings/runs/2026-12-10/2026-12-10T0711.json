@@ -1,0 +1,358 @@
+{
+ "summary": {
+  "site": "google-store",
+  "run": 3,
+  "started_at": "2026-12-10T07:11:01+00:00",
+  "finished_at": "2026-12-10T07:11:47+00:00",
+  "baseline": false,
+  "countries": 35,
+  "pages_in_sitemaps": 9779,
+  "pages_opened": 302,
+  "requests": 339,
+  "megabytes": 714.5,
+  "failed_requests": 0,
+  "counts": {
+   "new_pages": 1,
+   "changed_pages": 6,
+   "removed_pages": 0,
+   "new_images": 7
+  },
+  "by_country": {
+   "at": {
+    "pages": 296,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "au": {
+    "pages": 437,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "be": {
+    "pages": 554,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ca": {
+    "pages": 852,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ch": {
+    "pages": 588,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "cz": {
+    "pages": 158,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "de": {
+    "pages": 445,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "dk": {
+    "pages": 312,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ee": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "es": {
+    "pages": 315,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "fi": {
+    "pages": 250,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "fr": {
+    "pages": 399,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "gb": {
+    "pages": 525,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "hu": {
+    "pages": 46,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ie": {
+    "pages": 318,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "in": {
+    "pages": 157,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "it": {
+    "pages": 313,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "jp": {
+    "pages": 620,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "lt": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "lv": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "mx": {
+    "pages": 57,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "my": {
+    "pages": 53,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "nl": {
+    "pages": 314,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "no": {
+    "pages": 310,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "nz": {
+    "pages": 64,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pl": {
+    "pages": 159,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pr": {
+    "pages": 9,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pt": {
+    "pages": 197,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ro": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "se": {
+    "pages": 312,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sg": {
+    "pages": 311,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "si": {
+    "pages": 46,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sk": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "tw": {
+    "pages": 325,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "us": {
+    "pages": 812,
+    "new": 1,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://store.google.com/us/magazine/holiday-deals?hl=en-US",
+   "country": "us",
+   "section": "magazine",
+   "lastmod": "2026-12-09"
+  }
+ ],
+ "changed_pages": [
+  {
+   "url": "https://store.google.com/de/magazine/camera-coach?hl=de",
+   "country": "de",
+   "section": "magazine",
+   "lastmod": "2026-12-09",
+   "previous": "2026-04-15"
+  },
+  {
+   "url": "https://store.google.com/fr/magazine/camera-coach?hl=fr",
+   "country": "fr",
+   "section": "magazine",
+   "lastmod": "2026-12-09",
+   "previous": "2026-04-15"
+  },
+  {
+   "url": "https://store.google.com/gb/magazine/camera-coach?hl=en-GB",
+   "country": "gb",
+   "section": "magazine",
+   "lastmod": "2026-12-09",
+   "previous": "2026-04-15"
+  },
+  {
+   "url": "https://store.google.com/jp/magazine/camera-coach?hl=ja",
+   "country": "jp",
+   "section": "magazine",
+   "lastmod": "2026-12-09",
+   "previous": "2026-04-15"
+  },
+  {
+   "url": "https://store.google.com/tw/magazine/camera-coach?hl=zh-TW",
+   "country": "tw",
+   "section": "magazine",
+   "lastmod": "2026-12-09",
+   "previous": "2026-04-15"
+  },
+  {
+   "url": "https://store.google.com/us/magazine/camera-coach?hl=en-US",
+   "country": "us",
+   "section": "magazine",
+   "lastmod": "2026-12-09",
+   "previous": "2026-04-15"
+  }
+ ],
+ "removed_pages": [],
+ "new_images": [
+  {
+   "url": "https://lh3.googleusercontent.com/30R4B-B-ueHM3D_KLgnWzAeAQhrtWOm3EFHYcMekeUFBA823X2GuVP7MMFQXAL-zPPJIkF72DW59vPJSbJlcg75T9KpuQRDGmhI",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/Gy4qxT3NetvdzMfwwk0siuxxRa9DBGQmnulSQEgIHiYPYKDKH12U2VIv3qGzmQj1BMA2PuawcWSTXuRaGCH90rv0qn2d9TyBzMs",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/IW0FD04yZXyfl-uphMKs7nDdVZw-_vfM3ba0b7zTvw5ONIfg1-HQ9E0vF9MPUMg4BDJyCWp8uYzYlBgPzQk3RDNcasQHFZPNdIU",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/LjvhofOD4AOpR4QarIo8EZA9s7P6YmpdVSN5yguRwqhfRWnpb7ii5Bq_Lst_sHEXjqwdLUTPdvWHzo5w7wXI3rqsOIsvOE09_jk",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/M-Bhjhj66LwhNRnwMNFc8oAgyLn_XQIdNY_uf91dJkLBitGAS6f46uKnBMJ3HRkHSkIeq4y_hCCIN8ledwPFDYKyF5xSHkpuiecu",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/em0JfJTFMY_Bffs5LFyPYAfO0MARARaycowbvzbfKU4BEdqeTrbDeSG_1i5IQPz_IUw75xvVVARLNlZs8O1N2Vn3CkARs4XzyXxT",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/p4WZlBJj2eHAW-4UUAJ62gCKQon61IXUkjqgVC3MN0UUZxhHyQ4c3Hbne4WasXT1fCCuq4sGUjHPRII3k7AdTgRO-veeuUPudHk",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  }
+ ]
+}

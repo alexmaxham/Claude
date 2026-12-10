@@ -1,55 +1,55 @@
 {
  "summary": {
   "site": "google-store",
-  "run": 2,
-  "started_at": "2026-12-10T01:32:42+00:00",
-  "finished_at": "2026-12-10T01:33:45+00:00",
+  "run": 3,
+  "started_at": "2026-12-10T07:11:01+00:00",
+  "finished_at": "2026-12-10T07:11:47+00:00",
   "baseline": false,
   "countries": 35,
-  "pages_in_sitemaps": 9778,
-  "pages_opened": 442,
-  "requests": 479,
-  "megabytes": 1077.4,
+  "pages_in_sitemaps": 9779,
+  "pages_opened": 302,
+  "requests": 339,
+  "megabytes": 714.5,
   "failed_requests": 0,
   "counts": {
-   "new_pages": 0,
-   "changed_pages": 100,
+   "new_pages": 1,
+   "changed_pages": 6,
    "removed_pages": 0,
-   "new_images": 0
+   "new_images": 7
   },
   "by_country": {
    "at": {
     "pages": 296,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "au": {
     "pages": 437,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "be": {
     "pages": 554,
     "new": 0,
-    "changed": 8,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "ca": {
     "pages": 852,
     "new": 0,
-    "changed": 8,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "ch": {
     "pages": 588,
     "new": 0,
-    "changed": 8,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -63,14 +63,14 @@
    "de": {
     "pages": 445,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "dk": {
     "pages": 312,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -84,28 +84,28 @@
    "es": {
     "pages": 315,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "fi": {
     "pages": 250,
     "new": 0,
-    "changed": 3,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "fr": {
     "pages": 399,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "gb": {
     "pages": 525,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -119,28 +119,28 @@
    "ie": {
     "pages": 318,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "in": {
     "pages": 157,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "it": {
     "pages": 313,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "jp": {
     "pages": 620,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -175,21 +175,21 @@
    "nl": {
     "pages": 314,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "no": {
     "pages": 310,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "nz": {
     "pages": 64,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -210,7 +210,7 @@
    "pt": {
     "pages": 197,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -224,14 +224,14 @@
    "se": {
     "pages": 312,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "sg": {
     "pages": 311,
     "new": 0,
-    "changed": 4,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -252,722 +252,107 @@
    "tw": {
     "pages": 325,
     "new": 0,
-    "changed": 4,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "us": {
-    "pages": 811,
-    "new": 0,
-    "changed": 4,
+    "pages": 812,
+    "new": 1,
+    "changed": 1,
     "removed": 0,
     "complete": true
    }
   }
  },
- "new_pages": [],
+ "new_pages": [
+  {
+   "url": "https://store.google.com/us/magazine/holiday-deals?hl=en-US",
+   "country": "us",
+   "section": "magazine",
+   "lastmod": "2026-12-09"
+  }
+ ],
  "changed_pages": [
   {
-   "url": "https://store.google.com/at/product/fitbit_charge_6?hl=de",
-   "country": "at",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/at/product/fitbit_inspire_3?hl=de",
-   "country": "at",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/at/product/fitbit_sense_2?hl=de",
-   "country": "at",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/at/product/fitbit_versa_4?hl=de",
-   "country": "at",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/au/product/fitbit_charge_6?hl=en-GB",
-   "country": "au",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/au/product/fitbit_inspire_3?hl=en-GB",
-   "country": "au",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/au/product/fitbit_sense_2?hl=en-GB",
-   "country": "au",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/au/product/fitbit_versa_4?hl=en-GB",
-   "country": "au",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/be/product/fitbit_charge_6?hl=fr",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/be/product/fitbit_charge_6?hl=nl",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/be/product/fitbit_inspire_3?hl=fr",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/be/product/fitbit_inspire_3?hl=nl",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/be/product/fitbit_sense_2?hl=fr",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/be/product/fitbit_sense_2?hl=nl",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/be/product/fitbit_versa_4?hl=fr",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/be/product/fitbit_versa_4?hl=nl",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ca/product/fitbit_charge_6?hl=en-GB",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ca/product/fitbit_charge_6?hl=fr-CA",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ca/product/fitbit_inspire_3?hl=en-GB",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ca/product/fitbit_inspire_3?hl=fr-CA",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ca/product/fitbit_sense_2?hl=en-GB",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ca/product/fitbit_sense_2?hl=fr-CA",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ca/product/fitbit_versa_4?hl=en-GB",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ca/product/fitbit_versa_4?hl=fr-CA",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ch/product/fitbit_charge_6?hl=de",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ch/product/fitbit_charge_6?hl=fr",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ch/product/fitbit_inspire_3?hl=de",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ch/product/fitbit_inspire_3?hl=fr",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ch/product/fitbit_sense_2?hl=de",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ch/product/fitbit_sense_2?hl=fr",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ch/product/fitbit_versa_4?hl=de",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ch/product/fitbit_versa_4?hl=fr",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/de/product/fitbit_charge_6?hl=de",
+   "url": "https://store.google.com/de/magazine/camera-coach?hl=de",
    "country": "de",
-   "section": "product",
+   "section": "magazine",
    "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
+   "previous": "2026-04-15"
   },
   {
-   "url": "https://store.google.com/de/product/fitbit_inspire_3?hl=de",
-   "country": "de",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/de/product/fitbit_sense_2?hl=de",
-   "country": "de",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/de/product/fitbit_versa_4?hl=de",
-   "country": "de",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/dk/product/fitbit_charge_6?hl=da",
-   "country": "dk",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/dk/product/fitbit_inspire_3?hl=da",
-   "country": "dk",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/dk/product/fitbit_sense_2?hl=da",
-   "country": "dk",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/dk/product/fitbit_versa_4?hl=da",
-   "country": "dk",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/es/product/fitbit_charge_6?hl=es",
-   "country": "es",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/es/product/fitbit_inspire_3?hl=es",
-   "country": "es",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/es/product/fitbit_sense_2?hl=es",
-   "country": "es",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/es/product/fitbit_versa_4?hl=es",
-   "country": "es",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/fi/product/fitbit_inspire_3?hl=fi",
-   "country": "fi",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/fi/product/fitbit_sense_2?hl=fi",
-   "country": "fi",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/fi/product/fitbit_versa_4?hl=fi",
-   "country": "fi",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/fr/product/fitbit_charge_6?hl=fr",
+   "url": "https://store.google.com/fr/magazine/camera-coach?hl=fr",
    "country": "fr",
-   "section": "product",
+   "section": "magazine",
    "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
+   "previous": "2026-04-15"
   },
   {
-   "url": "https://store.google.com/fr/product/fitbit_inspire_3?hl=fr",
-   "country": "fr",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/fr/product/fitbit_sense_2?hl=fr",
-   "country": "fr",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/fr/product/fitbit_versa_4?hl=fr",
-   "country": "fr",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/gb/product/fitbit_charge_6?hl=en-GB",
+   "url": "https://store.google.com/gb/magazine/camera-coach?hl=en-GB",
    "country": "gb",
-   "section": "product",
+   "section": "magazine",
    "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
+   "previous": "2026-04-15"
   },
   {
-   "url": "https://store.google.com/gb/product/fitbit_inspire_3?hl=en-GB",
-   "country": "gb",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/gb/product/fitbit_sense_2?hl=en-GB",
-   "country": "gb",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/gb/product/fitbit_versa_4?hl=en-GB",
-   "country": "gb",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ie/product/fitbit_charge_6?hl=en-GB",
-   "country": "ie",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ie/product/fitbit_inspire_3?hl=en-GB",
-   "country": "ie",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/ie/product/fitbit_sense_2?hl=en-GB",
-   "country": "ie",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/ie/product/fitbit_versa_4?hl=en-GB",
-   "country": "ie",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/in/product/fitbit_charge_6?hl=en-IN",
-   "country": "in",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/in/product/fitbit_inspire_3?hl=en-IN",
-   "country": "in",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/in/product/fitbit_sense_2?hl=en-IN",
-   "country": "in",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/in/product/fitbit_versa_4?hl=en-IN",
-   "country": "in",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/it/product/fitbit_charge_6?hl=it",
-   "country": "it",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/it/product/fitbit_inspire_3?hl=it",
-   "country": "it",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/it/product/fitbit_sense_2?hl=it",
-   "country": "it",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/it/product/fitbit_versa_4?hl=it",
-   "country": "it",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/jp/product/fitbit_charge_6?hl=ja",
+   "url": "https://store.google.com/jp/magazine/camera-coach?hl=ja",
    "country": "jp",
-   "section": "product",
+   "section": "magazine",
    "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
+   "previous": "2026-04-15"
   },
   {
-   "url": "https://store.google.com/jp/product/fitbit_inspire_3?hl=ja",
-   "country": "jp",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/jp/product/fitbit_sense_2?hl=ja",
-   "country": "jp",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/jp/product/fitbit_versa_4?hl=ja",
-   "country": "jp",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/nl/product/fitbit_charge_6?hl=nl",
-   "country": "nl",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/nl/product/fitbit_inspire_3?hl=nl",
-   "country": "nl",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/nl/product/fitbit_sense_2?hl=nl",
-   "country": "nl",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/nl/product/fitbit_versa_4?hl=nl",
-   "country": "nl",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/no/product/fitbit_charge_6?hl=no",
-   "country": "no",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/no/product/fitbit_inspire_3?hl=no",
-   "country": "no",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/no/product/fitbit_sense_2?hl=no",
-   "country": "no",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/no/product/fitbit_versa_4?hl=no",
-   "country": "no",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/nz/product/fitbit_charge_6?hl=en-GB",
-   "country": "nz",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/nz/product/fitbit_inspire_3?hl=en-GB",
-   "country": "nz",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/nz/product/fitbit_sense_2?hl=en-GB",
-   "country": "nz",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/nz/product/fitbit_versa_4?hl=en-GB",
-   "country": "nz",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/pt/product/fitbit_charge_6?hl=pt-PT",
-   "country": "pt",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/se/product/fitbit_charge_6?hl=sv",
-   "country": "se",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/se/product/fitbit_inspire_3?hl=sv",
-   "country": "se",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/se/product/fitbit_sense_2?hl=sv",
-   "country": "se",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/se/product/fitbit_versa_4?hl=sv",
-   "country": "se",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/sg/product/fitbit_charge_6?hl=en-GB",
-   "country": "sg",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/sg/product/fitbit_inspire_3?hl=en-GB",
-   "country": "sg",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/sg/product/fitbit_sense_2?hl=en-GB",
-   "country": "sg",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/sg/product/fitbit_versa_4?hl=en-GB",
-   "country": "sg",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/tw/product/fitbit_charge_6?hl=zh-TW",
+   "url": "https://store.google.com/tw/magazine/camera-coach?hl=zh-TW",
    "country": "tw",
-   "section": "product",
+   "section": "magazine",
    "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
+   "previous": "2026-04-15"
   },
   {
-   "url": "https://store.google.com/tw/product/fitbit_inspire_3?hl=zh-TW",
-   "country": "tw",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/tw/product/fitbit_sense_2?hl=zh-TW",
-   "country": "tw",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/tw/product/fitbit_versa_4?hl=zh-TW",
-   "country": "tw",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/us/product/fitbit_charge_6?hl=en-US",
+   "url": "https://store.google.com/us/magazine/camera-coach?hl=en-US",
    "country": "us",
-   "section": "product",
+   "section": "magazine",
    "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/us/product/fitbit_inspire_3?hl=en-US",
-   "country": "us",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-12-01"
-  },
-  {
-   "url": "https://store.google.com/us/product/fitbit_sense_2?hl=en-US",
-   "country": "us",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
-  },
-  {
-   "url": "https://store.google.com/us/product/fitbit_versa_4?hl=en-US",
-   "country": "us",
-   "section": "product",
-   "lastmod": "2026-12-09",
-   "previous": "2026-06-10"
+   "previous": "2026-04-15"
   }
  ],
  "removed_pages": [],
- "new_images": []
+ "new_images": [
+  {
+   "url": "https://lh3.googleusercontent.com/30R4B-B-ueHM3D_KLgnWzAeAQhrtWOm3EFHYcMekeUFBA823X2GuVP7MMFQXAL-zPPJIkF72DW59vPJSbJlcg75T9KpuQRDGmhI",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/Gy4qxT3NetvdzMfwwk0siuxxRa9DBGQmnulSQEgIHiYPYKDKH12U2VIv3qGzmQj1BMA2PuawcWSTXuRaGCH90rv0qn2d9TyBzMs",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/IW0FD04yZXyfl-uphMKs7nDdVZw-_vfM3ba0b7zTvw5ONIfg1-HQ9E0vF9MPUMg4BDJyCWp8uYzYlBgPzQk3RDNcasQHFZPNdIU",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/LjvhofOD4AOpR4QarIo8EZA9s7P6YmpdVSN5yguRwqhfRWnpb7ii5Bq_Lst_sHEXjqwdLUTPdvWHzo5w7wXI3rqsOIsvOE09_jk",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/M-Bhjhj66LwhNRnwMNFc8oAgyLn_XQIdNY_uf91dJkLBitGAS6f46uKnBMJ3HRkHSkIeq4y_hCCIN8ledwPFDYKyF5xSHkpuiecu",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/em0JfJTFMY_Bffs5LFyPYAfO0MARARaycowbvzbfKU4BEdqeTrbDeSG_1i5IQPz_IUw75xvVVARLNlZs8O1N2Vn3CkARs4XzyXxT",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/p4WZlBJj2eHAW-4UUAJ62gCKQon61IXUkjqgVC3MN0UUZxhHyQ4c3Hbne4WasXT1fCCuq4sGUjHPRII3k7AdTgRO-veeuUPudHk",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/holiday-deals?hl=en-US"
+  }
+ ]
 }
