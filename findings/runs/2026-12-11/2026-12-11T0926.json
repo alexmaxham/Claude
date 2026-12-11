@@ -1,0 +1,1815 @@
+{
+ "summary": {
+  "site": "google-store",
+  "run": 6,
+  "started_at": "2026-12-11T09:26:48+00:00",
+  "finished_at": "2026-12-11T09:28:23+00:00",
+  "baseline": false,
+  "countries": 35,
+  "pages_in_sitemaps": 9782,
+  "pages_opened": 459,
+  "requests": 496,
+  "megabytes": 1159.3,
+  "failed_requests": 0,
+  "counts": {
+   "new_pages": 3,
+   "changed_pages": 181,
+   "removed_pages": 0,
+   "new_images": 51
+  },
+  "by_country": {
+   "at": {
+    "pages": 296,
+    "new": 0,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "au": {
+    "pages": 437,
+    "new": 0,
+    "changed": 7,
+    "removed": 0,
+    "complete": true
+   },
+   "be": {
+    "pages": 554,
+    "new": 0,
+    "changed": 12,
+    "removed": 0,
+    "complete": true
+   },
+   "ca": {
+    "pages": 852,
+    "new": 0,
+    "changed": 18,
+    "removed": 0,
+    "complete": true
+   },
+   "ch": {
+    "pages": 588,
+    "new": 0,
+    "changed": 12,
+    "removed": 0,
+    "complete": true
+   },
+   "cz": {
+    "pages": 158,
+    "new": 0,
+    "changed": 4,
+    "removed": 0,
+    "complete": true
+   },
+   "de": {
+    "pages": 445,
+    "new": 0,
+    "changed": 7,
+    "removed": 0,
+    "complete": true
+   },
+   "dk": {
+    "pages": 312,
+    "new": 0,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "ee": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "es": {
+    "pages": 315,
+    "new": 0,
+    "changed": 5,
+    "removed": 0,
+    "complete": true
+   },
+   "fi": {
+    "pages": 250,
+    "new": 0,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "fr": {
+    "pages": 399,
+    "new": 0,
+    "changed": 7,
+    "removed": 0,
+    "complete": true
+   },
+   "gb": {
+    "pages": 525,
+    "new": 0,
+    "changed": 7,
+    "removed": 0,
+    "complete": true
+   },
+   "hu": {
+    "pages": 46,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "ie": {
+    "pages": 318,
+    "new": 0,
+    "changed": 7,
+    "removed": 0,
+    "complete": true
+   },
+   "in": {
+    "pages": 157,
+    "new": 0,
+    "changed": 7,
+    "removed": 0,
+    "complete": true
+   },
+   "it": {
+    "pages": 313,
+    "new": 0,
+    "changed": 5,
+    "removed": 0,
+    "complete": true
+   },
+   "jp": {
+    "pages": 621,
+    "new": 1,
+    "changed": 7,
+    "removed": 0,
+    "complete": true
+   },
+   "lt": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "lv": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "mx": {
+    "pages": 57,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "my": {
+    "pages": 53,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "nl": {
+    "pages": 314,
+    "new": 0,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "no": {
+    "pages": 310,
+    "new": 0,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "nz": {
+    "pages": 64,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pl": {
+    "pages": 159,
+    "new": 0,
+    "changed": 4,
+    "removed": 0,
+    "complete": true
+   },
+   "pr": {
+    "pages": 9,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pt": {
+    "pages": 197,
+    "new": 0,
+    "changed": 4,
+    "removed": 0,
+    "complete": true
+   },
+   "ro": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "se": {
+    "pages": 312,
+    "new": 0,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "sg": {
+    "pages": 312,
+    "new": 1,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "si": {
+    "pages": 46,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "sk": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "tw": {
+    "pages": 325,
+    "new": 0,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "us": {
+    "pages": 813,
+    "new": 1,
+    "changed": 10,
+    "removed": 0,
+    "complete": true
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://store.google.com/jp/magazine/holiday-deals?hl=ja",
+   "country": "jp",
+   "section": "magazine",
+   "lastmod": "2026-12-09"
+  },
+  {
+   "url": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB",
+   "country": "sg",
+   "section": "magazine",
+   "lastmod": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US",
+   "country": "us",
+   "section": "magazine",
+   "lastmod": "2026-12-10"
+  }
+ ],
+ "changed_pages": [
+  {
+   "url": "https://store.google.com/at/config/pixel_10a?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/at/config/pixel_11?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/at/config/pixel_11_pro?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/at/config/pixel_11_pro_fold?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/at/product/pixel_11_pro_fold?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/at/product/pixel_watch_5?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/au/collection/offers?hl=en-GB",
+   "country": "au",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/au/config/pixel_10a?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/au/config/pixel_11?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/au/config/pixel_11_pro?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/au/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/au/product/pixel_11_pro_fold?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/au/product/pixel_watch_5?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_10a?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_10a?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11_pro?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11_pro?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11_pro_fold?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11_pro_fold?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/be/product/pixel_11_pro_fold?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/be/product/pixel_11_pro_fold?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/be/product/pixel_watch_5?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/be/product/pixel_watch_5?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/ca/category/nest_thermostats?hl=en-GB",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-10-30"
+  },
+  {
+   "url": "https://store.google.com/ca/category/nest_thermostats?hl=fr-CA",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-10-30"
+  },
+  {
+   "url": "https://store.google.com/ca/collection/offers?hl=en-GB",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/ca/collection/offers?hl=fr-CA",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_10a?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_10a?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11_pro?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11_pro?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11_pro_fold?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ca/product/nest_learning_thermostat_4th_gen?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-19"
+  },
+  {
+   "url": "https://store.google.com/ca/product/nest_learning_thermostat_4th_gen?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-19"
+  },
+  {
+   "url": "https://store.google.com/ca/product/pixel_11_pro_fold?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/ca/product/pixel_11_pro_fold?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/ca/product/pixel_watch_5?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/ca/product/pixel_watch_5?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_10a?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_10a?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11_pro?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11_pro?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11_pro_fold?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11_pro_fold?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ch/product/pixel_11_pro_fold?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/ch/product/pixel_11_pro_fold?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/ch/product/pixel_watch_5?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/ch/product/pixel_watch_5?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/cz/config/pixel_10a?hl=cs",
+   "country": "cz",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/cz/config/pixel_11?hl=cs",
+   "country": "cz",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/cz/config/pixel_11_pro?hl=cs",
+   "country": "cz",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/cz/product/pixel_watch_5?hl=cs",
+   "country": "cz",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/de/collection/offers?hl=de",
+   "country": "de",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/de/config/pixel_10a?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/de/config/pixel_11?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/de/config/pixel_11_pro?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/de/config/pixel_11_pro_fold?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/de/product/pixel_11_pro_fold?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/de/product/pixel_watch_5?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/dk/config/pixel_10a?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/dk/config/pixel_11?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/dk/config/pixel_11_pro?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/dk/config/pixel_11_pro_fold?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/dk/product/pixel_11_pro_fold?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/dk/product/pixel_watch_5?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/ee/product/pixel_watch_5?hl=et",
+   "country": "ee",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/es/collection/offers?hl=es",
+   "country": "es",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/es/config/pixel_10a?hl=es",
+   "country": "es",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/es/config/pixel_11?hl=es",
+   "country": "es",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/es/config/pixel_11_pro?hl=es",
+   "country": "es",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/es/product/pixel_watch_5?hl=es",
+   "country": "es",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/fi/config/pixel_10a?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/fi/config/pixel_11?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/fi/config/pixel_11_pro?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/fi/config/pixel_11_pro_fold?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/fi/product/pixel_11_pro_fold?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/fi/product/pixel_watch_5?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/fr/collection/offers?hl=fr",
+   "country": "fr",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/fr/config/pixel_10a?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/fr/config/pixel_11?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/fr/config/pixel_11_pro?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/fr/config/pixel_11_pro_fold?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/fr/product/pixel_11_pro_fold?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/fr/product/pixel_watch_5?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/gb/collection/offers?hl=en-GB",
+   "country": "gb",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/gb/config/pixel_10a?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/gb/config/pixel_11?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/gb/config/pixel_11_pro?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/gb/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/gb/product/pixel_11_pro_fold?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/gb/product/pixel_watch_5?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/hu/product/pixel_watch_5?hl=hu",
+   "country": "hu",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/ie/collection/offers?hl=en-GB",
+   "country": "ie",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/ie/config/pixel_10a?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ie/config/pixel_11?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ie/config/pixel_11_pro?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/ie/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/ie/product/pixel_11_pro_fold?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/ie/product/pixel_watch_5?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/in/collection/offers?hl=en-IN",
+   "country": "in",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/in/config/pixel_10a?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/in/config/pixel_11?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/in/config/pixel_11_pro?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/in/config/pixel_11_pro_fold?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/in/product/pixel_11_pro_fold?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/in/product/pixel_watch_5?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/it/collection/offers?hl=it",
+   "country": "it",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/it/config/pixel_10a?hl=it",
+   "country": "it",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/it/config/pixel_11?hl=it",
+   "country": "it",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/it/config/pixel_11_pro?hl=it",
+   "country": "it",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/it/product/pixel_watch_5?hl=it",
+   "country": "it",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/jp/collection/offers?hl=ja",
+   "country": "jp",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/jp/config/pixel_10a?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/jp/config/pixel_11?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/jp/config/pixel_11_pro?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/jp/config/pixel_11_pro_fold?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/jp/product/pixel_11_pro_fold?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/jp/product/pixel_watch_5?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/lt/product/pixel_watch_5?hl=lt",
+   "country": "lt",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/lv/product/pixel_watch_5?hl=lv",
+   "country": "lv",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/mx/product/pixel_watch_5?hl=es-419",
+   "country": "mx",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/my/product/pixel_11_pro_fold?hl=en-GB",
+   "country": "my",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/my/product/pixel_watch_5?hl=en-GB",
+   "country": "my",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/nl/config/pixel_10a?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/nl/config/pixel_11?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/nl/config/pixel_11_pro?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/nl/config/pixel_11_pro_fold?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/nl/product/pixel_11_pro_fold?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/nl/product/pixel_watch_5?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/no/config/pixel_10a?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/no/config/pixel_11?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/no/config/pixel_11_pro?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/no/config/pixel_11_pro_fold?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/no/product/pixel_11_pro_fold?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/no/product/pixel_watch_5?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/pl/config/pixel_10a?hl=pl",
+   "country": "pl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/pl/config/pixel_11?hl=pl",
+   "country": "pl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/pl/config/pixel_11_pro?hl=pl",
+   "country": "pl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/pl/product/pixel_watch_5?hl=pl",
+   "country": "pl",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/pt/config/pixel_10a?hl=pt-PT",
+   "country": "pt",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/pt/config/pixel_11?hl=pt-PT",
+   "country": "pt",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/pt/config/pixel_11_pro?hl=pt-PT",
+   "country": "pt",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/pt/product/pixel_watch_5?hl=pt-PT",
+   "country": "pt",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/ro/product/pixel_watch_5?hl=ro",
+   "country": "ro",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/se/config/pixel_10a?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/se/config/pixel_11?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/se/config/pixel_11_pro?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/se/config/pixel_11_pro_fold?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/se/product/pixel_11_pro_fold?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/se/product/pixel_watch_5?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/sg/config/pixel_10a?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/sg/config/pixel_11?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/sg/config/pixel_11_pro?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/sg/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/sg/product/pixel_11_pro_fold?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/sg/product/pixel_watch_5?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/si/product/pixel_watch_5?hl=sl",
+   "country": "si",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/sk/product/pixel_watch_5?hl=sk",
+   "country": "sk",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/tw/config/pixel_10a?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/tw/config/pixel_11?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/tw/config/pixel_11_pro?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/tw/config/pixel_11_pro_fold?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/tw/product/pixel_11_pro_fold?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/tw/product/pixel_watch_5?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  },
+  {
+   "url": "https://store.google.com/us/category/nest_thermostats?hl=en-US",
+   "country": "us",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-10-30"
+  },
+  {
+   "url": "https://store.google.com/us/collection/offers?hl=en-US",
+   "country": "us",
+   "section": "category",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-06"
+  },
+  {
+   "url": "https://store.google.com/us/config/pixel_10a?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/us/config/pixel_11?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/us/config/pixel_11_pro?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-20"
+  },
+  {
+   "url": "https://store.google.com/us/config/pixel_11_pro_fold?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-01"
+  },
+  {
+   "url": "https://store.google.com/us/magazine/nest-doorbell-holiday-ringtones?hl=en-US",
+   "country": "us",
+   "section": "magazine",
+   "lastmod": "2026-12-10",
+   "previous": "2026-10-06"
+  },
+  {
+   "url": "https://store.google.com/us/product/nest_learning_thermostat_4th_gen?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-11-19"
+  },
+  {
+   "url": "https://store.google.com/us/product/pixel_11_pro_fold?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/us/product/pixel_watch_5?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-10",
+   "previous": "2026-12-07"
+  }
+ ],
+ "removed_pages": [],
+ "new_images": [
+  {
+   "url": "https://lh3.googleusercontent.com/IvaLFCyhRTN03M8nHql98uBIeWUWyqk1b2IBIwWJNeutF4FYmw276aJENUyic9zXjxMJ1OPCd-tWpAkefiz2IGt38V1L2U91eq0",
+   "country": "ca",
+   "page": "https://store.google.com/ca/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/-EMtQVzpn-siPIEfv5pUvhjt8ogftK89qMoacjTCRo0iGNN7U-yM9Rr6425Eq5IgBvInb981iIHqn5vWjaj37AQR8qG2e448og",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/9MKbW5MRP3HtywlwBk6-VfX_5jhN-KmdT4Y5JcLL2VL1nDOmojQ0EgHM2SpJul7_jBrtDTIE_DIZM99dE-OZdh6-HIiEQnZeXw",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/BugbIECmPCdFKOKfuevyvgoMgtyt1bWAli7LeJJQ68qfRPoHvjzGwEZLGCzMSiFMtPa-3z3LtyopoICx2dbpJA2roIPHiAIc4Vw",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/DnYn-YME7IlWcIUIU-FEzcTe_o6ar7Vx6uZunIknxl0OhyfoYcjX2TX5GP2HJQg7S9XYkwMjVlWEah6Hex5a4jWcmUygyXLvdY1V",
+   "country": "jp",
+   "page": "https://store.google.com/jp/?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/ED5CUH7srXtSyyxChwHAa8YNxHb7KURo9gzm609Uy0R5P1b5mwWNHrQ4tK5EkIkQp1IraeM-HXZXQcHQmM7DMWhFMYynoeOSpc09",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/JCJbFXFwko1Nrg9IaV7f-ZbR59ndQSCj9mbQIwDMWTwS-sODmwNBekfPL7trsrvmW2XJ_AjlGxBzRuBl_EjEl3DSC5cv7mB2fl8",
+   "country": "jp",
+   "page": "https://store.google.com/jp/?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/OOdUGqbP2jdx__owMs_wJCkgLSE0G0XOIhCrdbiquxyhDQGn_rQsP8mpv3jmB7xDUcsYDQh_65LbYskD04gl4VbqHhraBlzOPuw",
+   "country": "jp",
+   "page": "https://store.google.com/jp/collection/offers?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/Wwfz30QqBw_7eoYPvAWynXCVUyalhx9hpRTJNMD3aJdoO-OdsoaqMWVrX2LzHA2CeUZyl8iTi395Lfj7gd7ee6lp-1a7YArsoQ",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/YsPthHTmYZCzhhmdkJZ3m-WSaxOKUZs_EucaWx8QqJuVQIswh9kgrSrDdNn7aQR0plaN9ycnOk26DUX7_Pylp7c5S_vEgzQl7MU",
+   "country": "jp",
+   "page": "https://store.google.com/jp/?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/_E-j7qRbV8ZrktTR-rcbGt-FQb9FO7KXtz52iqojIj3zXOwDbkpxXVbL4Lm_tNcZnQwPiH54G6_oAjEmFbt9ujQQguYSI9z2pTmH",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/hClw7kvIqCci7xAidG6TXNId59KwScMR6UvKrD32QK7hhyZKlQBBXdWhIt9yPXVniLuEA_Y1QYlEU7YW0w5o_SHB6dyz0C4Alg",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/kFGv6FvdsRWJpM3rShQCw6Bfo2c8UfLa4WMGpLQ2nGpz9QM-3Lu-jAKdZgDJ4zJ98ILcsxWqxkJmj91WorCVCVGE2hLz0Z-ITw",
+   "country": "jp",
+   "page": "https://store.google.com/jp/?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/p2mvQ45bqV25tRdl2PMkb-DLoweLqvTH1ST1CPjfhGjprr8igas8IfpSC8nm-apfqqx4EGC2t6zjFCV9GgMuv8hM6tGWzS9wVIE",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/s2vLd3usAJTW26G7ge-tsrdPBbK14tiz6fX0jvC-eS-vf3hDNf44rHTIxIRg5d5AOX8mh8OFJc9i9pkiObRw2RKMrCw56vdOodI",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/uLL-O8DfzilI6R8MS4jB7VUs7LPtReRkA1gFtoko2ikQMKbwCcMcwDzYv6zFJkKKlBdBOE_meSL5Es8d5KnMaNeVo6l98RPnR5G5",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/vebXfcarvbakee1tifdzfpwAgQjNiuBqBYzu6Wo1oVlnA7qJCf47bzqqhqzI5_ywMHjAXQJlGW_MEobh2z_GijHHDQojYSd53g",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/wnefF4fYw1UUZuYrsracVKefsZIXFZpMtbKtI7__3KORwJGaXlKEr4-gD9gr7GnUhslo2CPiiW_231n2Yo8C1JLJPdKbZwyh6Q",
+   "country": "jp",
+   "page": "https://store.google.com/jp/?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/yEFDiLtQvw1bl7mk18PKEiDNzmUIB3ZNt7vL8z8-Ct9CLCfIRgzkrPPK1ayZ9S8PB1A4bTtQMYMRgnPYfOur8WuU_GQJRsJNWWU",
+   "country": "jp",
+   "page": "https://store.google.com/jp/magazine/holiday-deals?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/zi6JeqDDU7b8WhFXRYKxgtoFX-mgyJHpx6MVOFyfO-USygy72xftuChTOG3qsxtFPPYZwzX4lYZezdN9abkKcxYmOCNIv1W8LKZ6",
+   "country": "jp",
+   "page": "https://store.google.com/jp/?hl=ja"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/4aa2e199-1e79-44fc-8d3e-751cd6159008.mp4",
+   "country": "jp",
+   "page": "https://store.google.com/jp/?hl=ja"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/AzSqW1bAyY3GdGSgTwam6k7Ow-6ULXQqmcELM_PxRq3FRwtNBUeDwogmV_OoSHz_85XiCN704SWD7wwp521fCEd3On3QnnHM8l8",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/IHFwhGnGPIXM-unwcBIoQ_1AkPFEP1DeWhzUHbHyyKOBftU7h1enDDgUfJGvTUQEvnQUEhJW-wXvPeQc3zvANRVIhfbF_t4Ua3Rr",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/J66mwqdCI00vM3J8_sO-zMr96d0XqXEjLLtXYZHNXuSe8CEkGTdg7A8KTRqCPeibzXkCqO31RV7AklslwWPDDNsWPJoqz8ndutg",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/Y35zwxzRuF-R6Oh1RLbID10KE6c5m03kOXOTdWoHMxwfDAJ6_rkpq_zFDlxKoLUhdVigwNoEILd4ug0-gPL5AVuWVrlSvr-dpwNb",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/gbDYdSRhewQoPhg9Ceb-zs34vtUPdveJ4CS1Rh1-erhBxYZ53OBP3agCe5068yEpmYnikhhhzls5TQzsYXGJRO1CzHFlIje4NS8",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/hwWY42zfr65iO9hsgLgYlQq_IWfXWhNNoOPZ38GSLRfOvF8ecDkli_mETZaSPlv8IMDuBg_DaQEsRxCozRWu_WIXE-mjGIqZKg",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/naJHN9J_AR_rZ60pxPp4tcAZC2gAw8wSvlt1ncUjcV9kI3K7k-ThgGt-7WobgKIBpcnUjBcK_V8Us8VH0XUbIWr1Q63c6eq6nEc",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/619f7708-de63-4e92-b631-a4f36918bcff.mp4",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/aefbb58f-9ccc-43e9-adb8-ebdc6c064ef0.webm",
+   "country": "sg",
+   "page": "https://store.google.com/sg/magazine/google-ngs-partnership?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/-gWlu6SpWZjhIaYsn3ZtvfscXwuVcu1dIgTEdo8O6gK7FDeUwbQNvJEupPa3hnYFXvaDf_ORrETW3zS4B3CkJWhIOc0wsEawVsA",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/4B1RwoXneAPMvpmwXujBWqn6VgPemcmgH2NnFP2in399fko6F7o5302QRYAZJtMhwgMtL4wCRtE38An3xA76yeiooyG4vBWBVW4",
+   "country": "us",
+   "page": "https://store.google.com/us/category/nest_thermostats?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/BSjQZQBsPCLvCw8BVhec_Doam-ksBATvKjGHDwoTst46kfS22X4513kDwovViPx3UjWto3lPfphNsoBmATD-Dg87OQ9r0eylHtAE",
+   "country": "us",
+   "page": "https://store.google.com/us/category/nest_thermostats?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/DV8QpbO7REtzop0RSQll-x_06-gOC9kPKKW0iS9EFD8zNP58uqXP_96A5OsdKRxaI5ydG1KvOeilPBOtVKO2pga2LeKrsvBzA2c",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/Fma5Qo6vzdcqjKwzYvtjMY2oHUR_VLBg1BNAGQnUd4i7yuLl4UsTFtCYMx3ObEoYoxwH1-6KbACtU2j9WuT5UN6AaNXFUnN85PM",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/GvL-PJrk5DqD2ROsWPK2a3vCLKiytKUJVbOd6WhgDxkTfAbcSM7AS4RJL19VdSWZsMhfukZfYRJqSPLPA_KLyETtgvEN7K709zDv",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/LTFhE2wG9APEldUA7iqkyD6Yn2WjmxbiOiCATLmrlCsLn77R4tlt4KboQOIyYlo0G2tdgsAMyEY4Jwb_umJ5dPyySKgJbrb9JAE",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/MkXLneya77FtdrT_ZIHcB3aSnVDF8U086GRlsMSl-pRbaB5kfZrx7Y0uCJLIXqCsS-Fr1rKSs4vXlJfvGsEChcAyb37CgT2ScdY",
+   "country": "us",
+   "page": "https://store.google.com/us/collection/offers?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/OUA0iclMXvn9uSKd2KM-AgcI_WDc-LKBb9DAArjaLV2Dg01zA5rb89amBlu734mr5R5PhgnnIsr_TYPcgwxd0I_Uajv5sDbu0Ps",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/RTBJDfGA6wjM08-iSWyHAVU4B3GmKAdS-DSn3SlGTj3odYP2vlIOGe74cy7C3idnxFEGQ6NT084esw81JMpxVE8f2m6gk5xaGA",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/SolIx7kLof4iMvPrml4a6GKpiR4cCACW6fz_NRc_7YBL_Uu5qBkCUDI4i4M2mDjYpiviJ3shQyVHxp0wbZPQXL0RUTRD_HjI8ks",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/YLsOLYH00Vx2QWMQ-9XgUjS2b3DRRSg9pQL2dPcN2PkuYHi8XAHBanHjrp3hmRFvnnQ5YBH3gzGN_SjUvOFpkjplJk5RJwaEBWY",
+   "country": "us",
+   "page": "https://store.google.com/us/collection/offers?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/YsAZpDk1MaWKwds5sUgMVIMLyLOU5ZHoWcsrit_zqXfW_GintsE4m1Kmn5eF-rOftat3hMfz7cJ3jikZ_IYvIKT4rTcgD10DNbQ",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/cK8mWM-bI38raiyeQOWQjJqfRnBBId7ZYK2ErzSzZxygInOteliZRyDB72559Zk0iNjUH7LCpWbrXPbvszkTazkwLbI6G5pNqXw",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/eqXiA5sCzImpdvd7mLkf_abgmuyMEry2oc-wEHFI43Y6mTs965rESnXESozKaL2UCPNMnCIMzNm52cKJ-omCzi0JGsi9V3W5RNk",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/gVj-E_TiNYVDQaucECgJl4L4mo2CNiXvzhEHpKvmsS0EqsVDy_GT3AVO3v6bkHwZ6_XXCkChCCBOfpndQihrVV5uihwxLwDNxvlxbA0pxwFyi5GE",
+   "country": "us",
+   "page": "https://store.google.com/us/category/nest_thermostats?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/iCo6ZyvT7EOLHJcIwAR41SQL3Uj6-h840BYjMODZNN_PMHWCWO1U-djZfUkKAKVEu5wQBs10jgP2sOPHQyYlWzn14jAI-PTd61gL",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/kAeEg1BveFj5ek0j8-7ut810qHBFoaHFtGi0EEML-MN-Ma7wC_PD-_yPfsCuDdLPCenrogwqe-yWihh8VCt8YPukVEu043x8NQw",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/nh4DPbRaiCY9vk4uuAxjINZt0BIuBnSgf3nZffcnWbpAncADuAmWwYReBNBTo_Jc3QwTZKpicdsi89Sud7y2Sy0QMN799K-Vww0",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/q7HWC1mp9Ut10jJ3vJCxv3tqt_OWRmIGtdiP11AWszVHceAVMC6oMVsFdfB1mefZvR1EGGPj2DjRazKKKwOWdTWbyK-e9FOz72Yis8TwBwcohRs",
+   "country": "us",
+   "page": "https://store.google.com/us/category/nest_thermostats?hl=en-US"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/84cdb996-6a88-4ec1-9801-c7541d64a96f.mp4",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  }
+ ]
+}
