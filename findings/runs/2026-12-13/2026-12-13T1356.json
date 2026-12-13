@@ -1,0 +1,2947 @@
+{
+ "summary": {
+  "site": "apple",
+  "run": 10,
+  "started_at": "2026-12-13T13:56:12+00:00",
+  "finished_at": "2026-12-13T13:59:27+00:00",
+  "baseline": false,
+  "countries": 108,
+  "pages_in_sitemaps": 401712,
+  "pages_opened": 264,
+  "requests": 1257,
+  "megabytes": 3139.6,
+  "failed_requests": 1,
+  "counts": {
+   "new_pages": 153,
+   "changed_pages": 0,
+   "removed_pages": 0,
+   "new_images": 187
+  },
+  "by_country": {
+   "ae": {
+    "pages": 8344,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20830,
+    "new_sitemap_images": 0
+   },
+   "ae-ar": {
+    "pages": 235,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9873,
+    "new_sitemap_images": 0
+   },
+   "am": {
+    "pages": 150,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4312,
+    "new_sitemap_images": 0
+   },
+   "at": {
+    "pages": 10245,
+    "new": 21,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26790,
+    "new_sitemap_images": 0
+   },
+   "au": {
+    "pages": 5434,
+    "new": 9,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28341,
+    "new_sitemap_images": 1
+   },
+   "az": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "befr": {
+    "pages": 11256,
+    "new": 3,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26453,
+    "new_sitemap_images": 0
+   },
+   "benl": {
+    "pages": 5568,
+    "new": 3,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26990,
+    "new_sitemap_images": 0
+   },
+   "bg": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4737,
+    "new_sitemap_images": 0
+   },
+   "bh": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4919,
+    "new_sitemap_images": 0
+   },
+   "bh-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5828,
+    "new_sitemap_images": 0
+   },
+   "br": {
+    "pages": 7536,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22496,
+    "new_sitemap_images": 0
+   },
+   "bw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2061,
+    "new_sitemap_images": 0
+   },
+   "ca": {
+    "pages": 11730,
+    "new": 7,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29890,
+    "new_sitemap_images": 0
+   },
+   "cf": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2817,
+    "new_sitemap_images": 0
+   },
+   "chde": {
+    "pages": 5914,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 30378,
+    "new_sitemap_images": 0
+   },
+   "chfr": {
+    "pages": 11617,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28747,
+    "new_sitemap_images": 0
+   },
+   "ci": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "cl": {
+    "pages": 4294,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23446,
+    "new_sitemap_images": 0
+   },
+   "cm": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "co": {
+    "pages": 351,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12687,
+    "new_sitemap_images": 0
+   },
+   "cz": {
+    "pages": 9863,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19982,
+    "new_sitemap_images": 0
+   },
+   "de": {
+    "pages": 11857,
+    "new": 20,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 32447,
+    "new_sitemap_images": 1
+   },
+   "dk": {
+    "pages": 10258,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 21175,
+    "new_sitemap_images": 0
+   },
+   "ee": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4741,
+    "new_sitemap_images": 0
+   },
+   "eg": {
+    "pages": 135,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5369,
+    "new_sitemap_images": 0
+   },
+   "eg-ar": {
+    "pages": 109,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7046,
+    "new_sitemap_images": 0
+   },
+   "es": {
+    "pages": 11547,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29812,
+    "new_sitemap_images": 0
+   },
+   "fi": {
+    "pages": 10235,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19459,
+    "new_sitemap_images": 0
+   },
+   "fr": {
+    "pages": 11487,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29665,
+    "new_sitemap_images": 0
+   },
+   "ge": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "gn": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gq": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gr": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5137,
+    "new_sitemap_images": 0
+   },
+   "gw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "hk": {
+    "pages": 10742,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27596,
+    "new_sitemap_images": 0
+   },
+   "hk-zh": {
+    "pages": 4879,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12692,
+    "new_sitemap_images": 0
+   },
+   "hr": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5062,
+    "new_sitemap_images": 0
+   },
+   "hu": {
+    "pages": 9778,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19897,
+    "new_sitemap_images": 0
+   },
+   "id": {
+    "pages": 362,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12014,
+    "new_sitemap_images": 0
+   },
+   "ie": {
+    "pages": 10880,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26815,
+    "new_sitemap_images": 0
+   },
+   "il": {
+    "pages": 87,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2832,
+    "new_sitemap_images": 0
+   },
+   "in": {
+    "pages": 6626,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20281,
+    "new_sitemap_images": 0
+   },
+   "it": {
+    "pages": 5756,
+    "new": 4,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29414,
+    "new_sitemap_images": 0
+   },
+   "jo": {
+    "pages": 132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5481,
+    "new_sitemap_images": 0
+   },
+   "jo-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7146,
+    "new_sitemap_images": 0
+   },
+   "jp": {
+    "pages": 11423,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 31148,
+    "new_sitemap_images": 0
+   },
+   "ke": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "kg": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "kr": {
+    "pages": 5006,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24310,
+    "new_sitemap_images": 0
+   },
+   "kw": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5443,
+    "new_sitemap_images": 0
+   },
+   "kw-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7121,
+    "new_sitemap_images": 0
+   },
+   "kz": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "la": {
+    "pages": 372,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12991,
+    "new_sitemap_images": 0
+   },
+   "lae": {
+    "pages": 339,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11900,
+    "new_sitemap_images": 0
+   },
+   "li": {
+    "pages": 75,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3076,
+    "new_sitemap_images": 0
+   },
+   "lt": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4766,
+    "new_sitemap_images": 0
+   },
+   "lu": {
+    "pages": 8984,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19366,
+    "new_sitemap_images": 0
+   },
+   "lv": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4742,
+    "new_sitemap_images": 0
+   },
+   "ma": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "md": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "me": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2635,
+    "new_sitemap_images": 0
+   },
+   "mg": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mk": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ml": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mo": {
+    "pages": 292,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9324,
+    "new_sitemap_images": 0
+   },
+   "mt": {
+    "pages": 82,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2661,
+    "new_sitemap_images": 0
+   },
+   "mu": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mx": {
+    "pages": 9276,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23632,
+    "new_sitemap_images": 0
+   },
+   "my": {
+    "pages": 4485,
+    "new": 20,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22764,
+    "new_sitemap_images": 0
+   },
+   "mz": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ne": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "ng": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2377,
+    "new_sitemap_images": 0
+   },
+   "nl": {
+    "pages": 9642,
+    "new": 29,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24707,
+    "new_sitemap_images": 0
+   },
+   "no": {
+    "pages": 10246,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23011,
+    "new_sitemap_images": 0
+   },
+   "nz": {
+    "pages": 10959,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27145,
+    "new_sitemap_images": 1
+   },
+   "om": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5426,
+    "new_sitemap_images": 0
+   },
+   "om-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7112,
+    "new_sitemap_images": 0
+   },
+   "ph": {
+    "pages": 8156,
+    "new": 4,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20786,
+    "new_sitemap_images": 0
+   },
+   "pl": {
+    "pages": 10421,
+    "new": 3,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24693,
+    "new_sitemap_images": 0
+   },
+   "pt": {
+    "pages": 10192,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 21205,
+    "new_sitemap_images": 0
+   },
+   "qa": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5484,
+    "new_sitemap_images": 0
+   },
+   "qa-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7170,
+    "new_sitemap_images": 0
+   },
+   "ro": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5028,
+    "new_sitemap_images": 0
+   },
+   "ru": {
+    "pages": 0,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sa": {
+    "pages": 8680,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27604,
+    "new_sitemap_images": 0
+   },
+   "sa-ar": {
+    "pages": 4247,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24134,
+    "new_sitemap_images": 0
+   },
+   "se": {
+    "pages": 10682,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23359,
+    "new_sitemap_images": 0
+   },
+   "sg": {
+    "pages": 11447,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 30548,
+    "new_sitemap_images": 0
+   },
+   "si": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4754,
+    "new_sitemap_images": 0
+   },
+   "sk": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5023,
+    "new_sitemap_images": 0
+   },
+   "sn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "th": {
+    "pages": 4574,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24485,
+    "new_sitemap_images": 0
+   },
+   "th-en": {
+    "pages": 4079,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9574,
+    "new_sitemap_images": 0
+   },
+   "tj": {
+    "pages": 147,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4913,
+    "new_sitemap_images": 0
+   },
+   "tm": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "tn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "tr": {
+    "pages": 2843,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20641,
+    "new_sitemap_images": 0
+   },
+   "tw": {
+    "pages": 10456,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25469,
+    "new_sitemap_images": 0
+   },
+   "ua": {
+    "pages": 115,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5005,
+    "new_sitemap_images": 0
+   },
+   "ug": {
+    "pages": 51,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "uk": {
+    "pages": 12097,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 33806,
+    "new_sitemap_images": 0
+   },
+   "us": {
+    "pages": 9804,
+    "new": 16,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 42924,
+    "new_sitemap_images": 0
+   },
+   "us-es": {
+    "pages": 404,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13440,
+    "new_sitemap_images": 0
+   },
+   "uz": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "vn": {
+    "pages": 8487,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18663,
+    "new_sitemap_images": 0
+   },
+   "xf": {
+    "pages": 11271,
+    "new": 7,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 14543,
+    "new_sitemap_images": 1
+   },
+   "za": {
+    "pages": 284,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5520,
+    "new_sitemap_images": 0
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fc6l4d/a/Refurbished-15-inch-MacBook-Air-mit-Apple-M4-Chip-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Mitternacht",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fcyt4d/a/Refurbished-Mac-mini-Apple-M4-Chip-mit-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Gigabit-Ethernet",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdey4d/a/Refurbished-HomePod-2-Generation-Wei%C3%9F",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdvc4d/a",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdvh4d/a",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fev64zr/a/refurbished-apple-watch-series-11-gps-46-mm-rose-gold-aluminum-case-with-s-m-light-blush-sport-band",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fw1l3d/a/Refurbished-15-inch-MacBook-Air-mit-Apple-M4-Chip-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Mitternacht",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fw1m3d/a/Refurbished-15-inch-MacBook-Air-mit-Apple-M4-Chip-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Mitternacht",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fyjg3d/a/Refurbished-Apple-Studio-Display-Standard%C2%ADglas-neigungs%C2%ADverstell%C2%ADbarer-Standfu%C3%9F",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1kk9d/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Chip-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Display-mit-Nanotextur-Space-Schwarz",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1mh7d/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Pro-Chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Display-mit-Nanotextur-Silber",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1mn7d/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Max-chip-18%E2%80%91Core-CPU-und-40%E2%80%91Core-GPU-Display-mit-Nanotextur-Space-Schwarz",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/accessories/homepod",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/homepod/wei%C3%9F",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/2026-128-gb",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/256-gb-15-zoll",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/256-gb-mitternacht",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/4-tb-128-gb",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/4-tb-14-zoll",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bleu-de-malte-scub%E2%80%99h-diving",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bleu-nuit-en-mer",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bordeaux-en-mer",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-gris-titane-grand-h-titane",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-gris-titane-scub%E2%80%99h-diving",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-noir-scub%E2%80%99h-diving",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-orange-en-mer",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-vert-vertigo-scub%E2%80%99h-diving",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fev64zr/a/apple-watch-series-11-gps-reconditionn%C3%A9e-bo%C3%AEtier-en-aluminium-or-rose-46-mm-bracelet-sport-rose-tendre-s-m",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fx2d3zm/a/apple-pencil-pro-reconditionn%C3%A9",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fyjg3fn/a/Studio-Display-Apple-reconditionn%C3%A9-verre-standard-support-%C3%A0-inclinaison-r%C3%A9glable",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fev64zr/a/refurbished-apple-watch-series-11-gps-46%E2%80%91mm-kast-van-ros%C3%A9goudkleurig-aluminium-ros%C3%A9-sportbandje-s-m",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fyjg3fn/a/Refurbished-Apple-Studio-Display-standaardglas-kantelbare-standaard",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fhfd4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-citrus",
+   "country": "ca",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/g1ej0ll/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver",
+   "country": "ca",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/256gb-13-inch",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/256gb-2026",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/256gb-8gb",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/256gb-citrus",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/256gb-macbook-neo",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fev64zr/a/refurbished-apple-watch-series-11-gps-46-mm-rose-gold-aluminum-case-with-s-m-light-blush-sport-band",
+   "country": "chde",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "chde",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fev64zr/a/apple-watch-series-11-gps-reconditionn%C3%A9e-bo%C3%AEtier-en-aluminium-or-rose-46-mm-bracelet-sport-rose-tendre-s-m",
+   "country": "chfr",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fx2d3zm/a/apple-pencil-pro-reconditionn%C3%A9",
+   "country": "chfr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fc6l4d/a/Refurbished-15-inch-MacBook-Air-mit-Apple-M4-Chip-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Mitternacht",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fcyt4d/a/Refurbished-Mac-mini-Apple-M4-Chip-mit-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Gigabit-Ethernet",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdey4d/a/Refurbished-HomePod-2-Generation-Wei%C3%9F",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdvc4d/a",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdvh4d/a",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fev64zr/a/refurbished-apple-watch-series-11-gps-46-mm-rose-gold-aluminum-case-with-s-m-light-blush-sport-band",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fw1l3d/a/Refurbished-15-inch-MacBook-Air-mit-Apple-M4-Chip-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Mitternacht",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fw1m3d/a/Refurbished-15-inch-MacBook-Air-mit-Apple-M4-Chip-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Mitternacht",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fyjg3d/a/Refurbished-Apple-Studio-Display-Standard%C2%ADglas-neigungs%C2%ADverstell%C2%ADbarer-Standfu%C3%9F",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1kk9d/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Chip-10%E2%80%91Core-CPU-und-10%E2%80%91Core-GPU-Display-mit-Nanotextur-Space-Schwarz",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1mh7d/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Pro-Chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Display-mit-Nanotextur-Silber",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1mn7d/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Max-chip-18%E2%80%91Core-CPU-und-40%E2%80%91Core-GPU-Display-mit-Nanotextur-Space-Schwarz",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/accessories/homepod",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/homepod/wei%C3%9F",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/2026-128-gb",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/256-gb-15-zoll",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/256-gb-mitternacht",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/4-tb-128-gb",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/4-tb-14-zoll",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/es/shop/product/fx2d3zm/a/apple-pencil-pro-reacondicionado",
+   "country": "es",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/it/shop/product/fx2d3zm/a/apple-pencil-pro-ricondizionata",
+   "country": "it",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/it/shop/product/g1k30t/a/imac-24-pollici-ricondizionato-con-chip-apple-m4-cpu-10%E2%80%91core-e-gpu-10%E2%80%91core-gigabit-ethernet-verde",
+   "country": "it",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/1tb-verde",
+   "country": "it",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/verde-24gb",
+   "country": "it",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-burgundy-alpine-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-burgundy-trail-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-olive-alpine-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-umber-trail-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-desert-alpine-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-sand-trail-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-black-ocean-band",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-kelp-ocean-band",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-burgundy-alpine-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-burgundy-trail-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-olive-alpine-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-umber-trail-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-desert-alpine-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-natural-titanium-milanese-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-sand-trail-loop",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-black-ocean-band",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-grey-ocean-band",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-kelp-ocean-band",
+   "country": "my",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fev64zr/a/refurbished-apple-watch-series-11-gps-46%E2%80%91mm-kast-van-ros%C3%A9goudkleurig-aluminium-ros%C3%A9-sportbandje-s-m",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fhfd4n/a/refurbished-macbook-neo-apple-a18-pro-chip-citrus",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fw123n/a/Refurbished-13%E2%80%91inch-MacBook-Air-Apple-M4-chip-met-10%E2%80%91core-CPU-en-8%E2%80%91core-GPU-Middernacht",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fx2d3zm/a/refurbished-apple-pencil-pro",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fyjg3fn/a/Refurbished-Apple-Studio-Display-standaardglas-kantelbare-standaard",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/13-inch-8-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/13-inch-macbook-neo",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/2025-13-inch",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/2025-16-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/2025-macbook-air",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/2026-8-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/2026-macbook-neo",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-13-inch",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-2025",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-2026",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-8-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-citrus",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-macbook-air",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-macbook-neo",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-middernacht",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/8-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/citrus",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/citrus-13-inch",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/citrus-2026",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/citrus-8-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/citrus-macbook-neo",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/macbook-neo",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/macbook-neo-8-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/middernacht-2025",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club",
+   "country": "ph",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/46mm-cellular-silver-titanium-satin%C3%A9-grand-h",
+   "country": "ph",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ph/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-black-ocean-band",
+   "country": "ph",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ph/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-olive-alpine-loop",
+   "country": "ph",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/product/fd4e4hc/a/odnowiony-ipad-a16-wi-fi-128-gb-r%C3%B3%C5%BCowy",
+   "country": "pl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/product/fx2d3zm/a/odnowiony-apple-pencil-pro",
+   "country": "pl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/refurbished/ipad/128-gb-r%C3%B3%C5%BCowy",
+   "country": "pl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band",
+   "country": "uk",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-grey-ocean-band",
+   "country": "uk",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-mulberry-modern-buckle-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-gps-midnight-aluminum-olive-sport-band-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-gps-midnight-aluminum-pride-edition-sport-loop-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-gps-starlight-aluminum-chalk-calm-nike-sport-loop-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-gps-starlight-aluminum-magenta-braided-solo-loop-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/44mm-cellular-starlight-aluminum-burgundy-plaid-sport-loop-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/44mm-gps-midnight-aluminum-black-unity-unity-connection-braided-solo-loop-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/buy-watch/apple-watch-se/44mm-gps-midnight-aluminum-light-umber-plaid-sport-loop-se",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fhfd4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-citrus",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/product/g1ej0ll/a/refurbished-24-inch-imac-apple-m4-chip-with-10-core-cpu-and-10-core-gpu-gigabit-ethernet-silver",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/256gb-13-inch",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/256gb-2026",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/256gb-8gb",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/256gb-citrus",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/256gb-macbook-neo",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fhfd4ll/a/macbook-neo-remis-%C3%A0-neuf-%C3%A0-puce-a18-pro-d&apos;apple-agrume",
+   "country": "xf",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/g1ej0ll/a/imac-24-po-remis-%C3%A0-neuf-m4-apple-processeur-central-10-c%C5%93urs-processeur-graphique-10-c%C5%93urs-gigabit-ethernet-argent",
+   "country": "xf",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/256-go-13-po",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/256-go-2026",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/256-go-8-go",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/256-go-agrume",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/256-go-macbook-neo",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  }
+ ],
+ "changed_pages": [],
+ "removed_pages": [],
+ "new_images": [
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/49-titanium-natural-case",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK0A4ref_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK0F4ref_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7P4_FV9",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7P4_VW_34FR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAQ4_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAV4_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAY4_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKF04ref_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKF34ref_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ocean-band-natural-titanium-translucent-black-band",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/tradein-icon-currency_GEO_EMEA",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-1-202609_GEO_EMEA_LANG_DE",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-2-202609_GEO_EMEA_LANG_DE",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-3-202609_GEO_EMEA_LANG_DE",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-49-titanium-black-ultra4_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-49-titanium-natural-ultra4_SW_COLOR",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-49-titanium-natural-ultra4_VW_PF",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-se-3-202609",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-series-12-202609",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-ultra-4-202609_GEO_EMEA",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-ultra-witb-charger-202609",
+   "country": "at",
+   "page": "https://www.apple.com/at/shop/buy-watch/apple-watch-ultra/49mm-cellular-natur-titan-halbtransparentes-schwarz-ocean-armband"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/49-hermes-ultra-titanium-natural-case",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJM84_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bleu-de-malte-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJM84_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJM84_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bleu-de-malte-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJM94_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-vert-vertigo-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJM94_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJM94_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-vert-vertigo-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMC4_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-noir-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMC4_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMC4_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-noir-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMD4_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-gris-titane-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMD4_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMD4_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-gris-titane-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMK4_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bordeaux-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMK4_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMK4_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bordeaux-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMN4_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMN4_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMN4_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJN34_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-gris-titane-grand-h-titane"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJN34_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJN34_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-gris-titane-grand-h-titane"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ML6J4_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-orange-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ML6J4_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ML6J4_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-orange-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MLL14_FV9",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bleu-nuit-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MLL14_SW_COLOR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MLL14_VW_34FR",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bleu-nuit-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-cell-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_AU",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-se/44-mm-cellular-starlight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-enmer-argile-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-enmer-bordeaux-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bordeaux-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-enmer-noir-bleu-nuit-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bleu-nuit-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-enmer-orange-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-orange-en-mer"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-grand-h-titane-gris-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-gris-titane-grand-h-titane"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-scubh-bleu-de-malte-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-bleu-de-malte-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-scubh-diving-noir-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-noir-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-scubh-gris-titane-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-gris-titane-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-ultra-scubh-vert-vertigo-band",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-vert-vertigo-scub%E2%80%99h-diving"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-49-titanium-natural-ultra4hermes_VW_PF",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-hermes-ultra/49-mm-cellular-natural-titanium-argile-en-mer"
+  },
+  {
+   "url": "https://store.storevideos.cdn-apple.com/v1/store.apple.com/st/1785431725857/rlv-lob-financing-de-vid1/rlv-lob-financing-de-vid1_GEO_DE_LANG_DE_1080p.m4v",
+   "country": "de",
+   "page": "https://www.apple.com/de/shop/browse/financing"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/49-titanium-black-case",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK0A4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-natural-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK0A4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-natural-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK0F4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK0F4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK794ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-olive-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK794ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-olive-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7D4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-burgundy-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7D4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-burgundy-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7G4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-desert-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7G4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-desert-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7K4_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7K4_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7M4_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-kelp-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7M4_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-kelp-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8G4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-burgundy-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8G4ref_SW_COLOR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-olive-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8G4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-burgundy-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8J4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-umber-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8J4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-umber-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8M4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-sand-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8M4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-sand-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKA74ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-burgundy-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKA74ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-burgundy-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAA4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-umber-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAA4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-umber-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAH4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-sand-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAH4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-sand-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAQ4_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAQ4_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAV4_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-kelp-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAV4_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-kelp-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAY4_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-black-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKAY4_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-black-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKDW4ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-olive-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKDW4ref_SW_COLOR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKDW4ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-olive-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKF04ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-burgundy-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKF04ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-burgundy-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKF34ref_FV9",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-desert-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKF34ref_VW_34FR",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-desert-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/alpine-loop-black-titanium-burgundy-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-burgundy-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/alpine-loop-black-titanium-dark-olive-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-olive-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/alpine-loop-black-titanium-desert-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-desert-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/alpine-loop-natural-titanium-burgundy-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-burgundy-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/alpine-loop-natural-titanium-dark-olive-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-olive-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/alpine-loop-natural-titanium-desert-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-desert-alpine-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/milanese-loop-black-titanium-black-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/milanese-loop-natural-titanium-natural-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-natural-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ocean-band-black-titanium-translucent-black-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-black-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ocean-band-black-titanium-translucent-gray-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ocean-band-black-titanium-translucent-kelp-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-kelp-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ocean-band-natural-titanium-translucent-gray-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ocean-band-natural-titanium-translucent-kelp-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-translucent-kelp-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/personal-setup-shop-shared-202511",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/tradein-icon-currency",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/trail-loop-black-titanium-burgundy-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-burgundy-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/trail-loop-black-titanium-dark-umber-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-dark-umber-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/trail-loop-black-titanium-sand-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-sand-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/trail-loop-natural-titanium-burgundy-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-burgundy-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/trail-loop-natural-titanium-dark-umber-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-dark-umber-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/trail-loop-natural-titanium-sand-band",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-natural-titanium-sand-trail-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-1-202609",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-2-202609",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-3-202609",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-49-titanium-black-ultra4_VW_PF",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-se-3-202609_GEO_MY",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-series-12-202609_GEO_MY",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-ultra-4-202609_GEO_MY",
+   "country": "my",
+   "page": "https://www.apple.com/my/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-starlight-cell-se3_VW_34FR+watch-face-44-aluminum-starlight-se3_VW_34FR_GEO_NZ",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/buy-watch/apple-watch-se/44-mm-cellular-starlight-aluminium-black-solo-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/42-hermes-titanium-silver-case",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/46-hermes-titanium-silver-case",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/46mm-cellular-silver-titanium-satin%C3%A9-grand-h"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMG4_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMH4_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMJ4_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMJ4_VW_34FR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJML4_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMR4_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMT4_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMV4_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJMW4_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJN04_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJN84_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MLA04_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MLA34ref_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MLA74ref_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MLAA4ref_VW_34FR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/46mm-cellular-silver-titanium-satin%C3%A9-grand-h"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-grandh-satin-band",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/46mm-cellular-silver-titanium-satin%C3%A9-grand-h"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-orange-sport-band",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/hermes-rocabarclub-bleunuit-vert-band",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/s12-hermes-band-unselect-gallery-1-202609",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/s12-hermes-band-unselect-gallery-2-202609",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-42-titanium-silver-cell-hermes12s_VW_PF",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-46-titanium-radiantgold-cell-hermes12s_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-46-titanium-silver-cell-hermes12s_SW_COLOR",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-46-titanium-silver-cell-hermes12s_VW_PF",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/46mm-cellular-silver-titanium-satin%C3%A9-grand-h"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-ultra-4-202609_GEO_PH",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-witb-charger-202609",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/shop/buy-watch/apple-watch-hermes/42mm-cellular-silver-titanium-bleu-nuit-vert-rocabar-club"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7K4_SW_COLOR",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7M4_SW_COLOR",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7P4_SW_COLOR",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8J4ref_SW_COLOR",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8M4ref_SW_COLOR",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/lob-financing-thumbnail_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/lob-financing-vid1_PF1_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/personal-setup-shop-shared-202511_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/tradein-icon-currency_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-1-202609_GEO_EMEA_LANG_EN",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-2-202609_GEO_EMEA_LANG_EN",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-3-202609_GEO_EMEA_LANG_EN",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-se-3-202609_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-series-12-202609_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-ultra-4-202609_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-s12-og-image-202609_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-trade-in-pre-purchase-thumbnail_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-trade-in-pre-purchase-vid1_PF1_GEO_GB",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/shop/buy-watch/apple-watch-ultra/49mm-cellular-black-titanium-translucent-grey-ocean-band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/apple-watch-connectivity-carrier-att-202504",
+   "country": "us",
+   "page": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/apple-watch-connectivity-carrier-tmobile-202504",
+   "country": "us",
+   "page": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/apple-watch-connectivity-carrier-verizon-202504",
+   "country": "us",
+   "page": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/applecard-logo-202005",
+   "country": "us",
+   "page": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/personal-setup-shop-shared-202511_GEO_US",
+   "country": "us",
+   "page": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-ultra-4-202609",
+   "country": "us",
+   "page": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-trade-in-pre-purchase-thumbnail",
+   "country": "us",
+   "page": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-trade-in-pre-purchase-vid1_PF1",
+   "country": "us",
+   "page": "https://www.apple.com/shop/buy-watch/apple-watch-se/40mm-cellular-starlight-aluminum-magenta-sport-loop-se"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MYA33ref_FV98_VW_34FR+watch-case-44-aluminum-midnight-cell-se3_VW_34FR+watch-face-44-aluminum-midnight-se3_VW_34FR_GEO_XF",
+   "country": "xf",
+   "page": "https://www.apple.com/xf/shop/buy-watch/apple-watch-se/44mm-cellulaire-minuit-aluminium-black-bracelet-solo-se"
+  }
+ ]
+}
