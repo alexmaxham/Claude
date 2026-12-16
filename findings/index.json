@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "run": 15,
+   "started_at": "2026-12-16T06:00:23+00:00",
+   "finished_at": "2026-12-16T06:18:01+00:00",
+   "baseline": false,
+   "countries": 91,
+   "pages_in_sitemaps": 3115099,
+   "pages_opened": 11844,
+   "counts": {
+    "new_pages": 172,
+    "changed_pages": 93999,
+    "removed_pages": 201,
+    "new_images": 4541
+   },
+   "file": "runs/2026-12-16/2026-12-16T0600.json"
+  },
+  {
    "run": 14,
    "started_at": "2026-12-15T10:10:42+00:00",
    "finished_at": "2026-12-15T10:45:48+00:00",
@@ -145,7 +161,7 @@
    "file": "runs/2026-12-09/2026-12-09T2107.json"
   }
  ],
- "updated_at": "2026-12-15T10:45:48+00:00",
+ "updated_at": "2026-12-16T06:18:01+00:00",
  "country_names": {
   "ae": "UAE",
   "ae_ar": "UAE (Arabic)",
