@@ -1,188 +1,188 @@
 {
  "summary": {
   "site": "google-store",
-  "run": 11,
-  "started_at": "2026-12-15T10:19:28+00:00",
-  "finished_at": "2026-12-15T10:20:54+00:00",
+  "run": 12,
+  "started_at": "2026-12-16T06:07:11+00:00",
+  "finished_at": "2026-12-16T06:08:02+00:00",
   "baseline": false,
   "countries": 35,
-  "pages_in_sitemaps": 9781,
-  "pages_opened": 404,
-  "requests": 441,
-  "megabytes": 1006.9,
+  "pages_in_sitemaps": 9696,
+  "pages_opened": 365,
+  "requests": 402,
+  "megabytes": 885.2,
   "failed_requests": 0,
   "counts": {
    "new_pages": 0,
-   "changed_pages": 129,
-   "removed_pages": 0,
-   "new_images": 2
+   "changed_pages": 90,
+   "removed_pages": 3,
+   "new_images": 13
   },
   "by_country": {
    "at": {
-    "pages": 296,
+    "pages": 293,
     "new": 0,
-    "changed": 4,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "au": {
-    "pages": 437,
+    "pages": 433,
     "new": 0,
-    "changed": 6,
+    "changed": 5,
     "removed": 0,
     "complete": true
    },
    "be": {
-    "pages": 554,
+    "pages": 548,
     "new": 0,
-    "changed": 8,
+    "changed": 4,
     "removed": 0,
     "complete": true
    },
    "ca": {
-    "pages": 850,
+    "pages": 842,
     "new": 0,
-    "changed": 12,
-    "removed": 0,
+    "changed": 14,
+    "removed": 2,
     "complete": true
    },
    "ch": {
-    "pages": 588,
+    "pages": 582,
     "new": 0,
-    "changed": 8,
+    "changed": 4,
     "removed": 0,
     "complete": true
    },
    "cz": {
-    "pages": 158,
+    "pages": 157,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "de": {
-    "pages": 445,
+    "pages": 441,
     "new": 0,
-    "changed": 6,
+    "changed": 5,
     "removed": 0,
     "complete": true
    },
    "dk": {
-    "pages": 312,
+    "pages": 308,
     "new": 0,
-    "changed": 4,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "ee": {
     "pages": 45,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "es": {
-    "pages": 315,
-    "new": 0,
-    "changed": 5,
-    "removed": 0,
-    "complete": true
-   },
-   "fi": {
-    "pages": 250,
-    "new": 0,
-    "changed": 4,
-    "removed": 0,
-    "complete": true
-   },
-   "fr": {
-    "pages": 399,
-    "new": 0,
-    "changed": 6,
-    "removed": 0,
-    "complete": true
-   },
-   "gb": {
-    "pages": 524,
-    "new": 0,
-    "changed": 6,
-    "removed": 0,
-    "complete": true
-   },
-   "hu": {
-    "pages": 46,
-    "new": 0,
-    "changed": 1,
-    "removed": 0,
-    "complete": true
-   },
-   "ie": {
-    "pages": 318,
-    "new": 0,
-    "changed": 5,
-    "removed": 0,
-    "complete": true
-   },
-   "in": {
-    "pages": 157,
-    "new": 0,
-    "changed": 5,
-    "removed": 0,
-    "complete": true
-   },
-   "it": {
     "pages": 313,
     "new": 0,
     "changed": 5,
     "removed": 0,
     "complete": true
    },
-   "jp": {
-    "pages": 623,
+   "fi": {
+    "pages": 247,
     "new": 0,
-    "changed": 6,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "fr": {
+    "pages": 395,
+    "new": 0,
+    "changed": 5,
+    "removed": 0,
+    "complete": true
+   },
+   "gb": {
+    "pages": 520,
+    "new": 0,
+    "changed": 5,
+    "removed": 1,
+    "complete": true
+   },
+   "hu": {
+    "pages": 46,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ie": {
+    "pages": 314,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "in": {
+    "pages": 157,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "it": {
+    "pages": 311,
+    "new": 0,
+    "changed": 5,
+    "removed": 0,
+    "complete": true
+   },
+   "jp": {
+    "pages": 619,
+    "new": 0,
+    "changed": 5,
     "removed": 0,
     "complete": true
    },
    "lt": {
     "pages": 45,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "lv": {
     "pages": 45,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "mx": {
     "pages": 57,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "my": {
     "pages": 53,
     "new": 0,
-    "changed": 2,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "nl": {
-    "pages": 314,
+    "pages": 310,
     "new": 0,
-    "changed": 4,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "no": {
-    "pages": 310,
+    "pages": 306,
     "new": 0,
-    "changed": 4,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
@@ -194,9 +194,9 @@
     "complete": true
    },
    "pl": {
-    "pages": 159,
+    "pages": 158,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -208,58 +208,58 @@
     "complete": true
    },
    "pt": {
-    "pages": 197,
+    "pages": 196,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "ro": {
     "pages": 45,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "se": {
-    "pages": 312,
+    "pages": 308,
     "new": 0,
-    "changed": 4,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "sg": {
-    "pages": 312,
+    "pages": 308,
     "new": 0,
-    "changed": 3,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "si": {
     "pages": 46,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "sk": {
     "pages": 45,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "tw": {
-    "pages": 325,
+    "pages": 321,
     "new": 0,
-    "changed": 3,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "us": {
-    "pages": 813,
+    "pages": 809,
     "new": 0,
-    "changed": 6,
+    "changed": 10,
     "removed": 0,
     "complete": true
    }
@@ -271,917 +271,715 @@
    "url": "https://store.google.com/at/magazine/compare_cameras?hl=de",
    "country": "at",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/at/product/google_fitbit_air?hl=de",
    "country": "at",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/at/product/pixel_11_pro_fold?hl=de",
-   "country": "at",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/at/product/pixel_watch_5?hl=de",
-   "country": "at",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "url": "https://store.google.com/au/category/nest_cams?hl=en-GB",
+   "country": "au",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
   },
   {
    "url": "https://store.google.com/au/collection/offers?hl=en-GB",
    "country": "au",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/au/magazine/compare_cameras?hl=en-GB",
    "country": "au",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/au/magazine/google_pixel_watch_compare?hl=en-GB",
    "country": "au",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/au/product/google_fitbit_air?hl=en-GB",
    "country": "au",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/au/product/pixel_11_pro_fold?hl=en-GB",
-   "country": "au",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/au/product/pixel_watch_5?hl=en-GB",
-   "country": "au",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/be/magazine/compare_cameras?hl=fr",
    "country": "be",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/be/magazine/compare_cameras?hl=nl",
    "country": "be",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/be/product/google_fitbit_air?hl=fr",
    "country": "be",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/be/product/google_fitbit_air?hl=nl",
    "country": "be",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/be/product/pixel_11_pro_fold?hl=fr",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-14",
+   "url": "https://store.google.com/ca/category/nest_cams?hl=en-GB",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
+  },
+  {
+   "url": "https://store.google.com/ca/category/nest_cams?hl=fr-CA",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
+  },
+  {
+   "url": "https://store.google.com/ca/category/nest_thermostats?hl=en-GB",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-15",
    "previous": "2026-12-10"
   },
   {
-   "url": "https://store.google.com/be/product/pixel_11_pro_fold?hl=nl",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-14",
+   "url": "https://store.google.com/ca/category/nest_thermostats?hl=fr-CA",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-15",
    "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/be/product/pixel_watch_5?hl=fr",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/be/product/pixel_watch_5?hl=nl",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
   },
   {
    "url": "https://store.google.com/ca/collection/offers?hl=en-GB",
    "country": "ca",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ca/collection/offers?hl=fr-CA",
    "country": "ca",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ca/magazine/compare_cameras?hl=en-GB",
    "country": "ca",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ca/magazine/compare_cameras?hl=fr-CA",
    "country": "ca",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ca/magazine/google_pixel_watch_compare?hl=en-GB",
    "country": "ca",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ca/magazine/google_pixel_watch_compare?hl=fr-CA",
    "country": "ca",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ca/product/google_fitbit_air?hl=en-GB",
    "country": "ca",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ca/product/google_fitbit_air?hl=fr-CA",
    "country": "ca",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/ca/product/pixel_11_pro_fold?hl=en-GB",
+   "url": "https://store.google.com/ca/product/nest_learning_thermostat_4th_gen?hl=en-GB",
    "country": "ca",
    "section": "product",
-   "lastmod": "2026-12-14",
+   "lastmod": "2026-12-15",
    "previous": "2026-12-10"
   },
   {
-   "url": "https://store.google.com/ca/product/pixel_11_pro_fold?hl=fr-CA",
+   "url": "https://store.google.com/ca/product/nest_learning_thermostat_4th_gen?hl=fr-CA",
    "country": "ca",
    "section": "product",
-   "lastmod": "2026-12-14",
+   "lastmod": "2026-12-15",
    "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/ca/product/pixel_watch_5?hl=en-GB",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/ca/product/pixel_watch_5?hl=fr-CA",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
   },
   {
    "url": "https://store.google.com/ch/magazine/compare_cameras?hl=de",
    "country": "ch",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ch/magazine/compare_cameras?hl=fr",
    "country": "ch",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ch/product/google_fitbit_air?hl=de",
    "country": "ch",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ch/product/google_fitbit_air?hl=fr",
    "country": "ch",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/ch/product/pixel_11_pro_fold?hl=de",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/ch/product/pixel_11_pro_fold?hl=fr",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/ch/product/pixel_watch_5?hl=de",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/ch/product/pixel_watch_5?hl=fr",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/cz/product/pixel_watch_5?hl=cs",
-   "country": "cz",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "url": "https://store.google.com/de/category/nest_cams?hl=de",
+   "country": "de",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
   },
   {
    "url": "https://store.google.com/de/collection/offers?hl=de",
    "country": "de",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/de/magazine/compare_cameras?hl=de",
    "country": "de",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/de/magazine/google_pixel_watch_compare?hl=de",
    "country": "de",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/de/product/google_fitbit_air?hl=de",
    "country": "de",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/de/product/pixel_11_pro_fold?hl=de",
-   "country": "de",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/de/product/pixel_watch_5?hl=de",
-   "country": "de",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/dk/magazine/compare_cameras?hl=da",
    "country": "dk",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/dk/product/google_fitbit_air?hl=da",
    "country": "dk",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/dk/product/pixel_11_pro_fold?hl=da",
-   "country": "dk",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/dk/product/pixel_watch_5?hl=da",
-   "country": "dk",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/ee/product/pixel_watch_5?hl=et",
-   "country": "ee",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "url": "https://store.google.com/es/category/nest_cams?hl=es",
+   "country": "es",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
   },
   {
    "url": "https://store.google.com/es/collection/offers?hl=es",
    "country": "es",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/es/magazine/compare_cameras?hl=es",
    "country": "es",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/es/magazine/google_pixel_watch_compare?hl=es",
    "country": "es",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/es/product/google_fitbit_air?hl=es",
    "country": "es",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/es/product/pixel_watch_5?hl=es",
-   "country": "es",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/fi/magazine/compare_cameras?hl=fi",
    "country": "fi",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/fi/product/google_fitbit_air?hl=fi",
    "country": "fi",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/fi/product/pixel_11_pro_fold?hl=fi",
-   "country": "fi",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/fi/product/pixel_watch_5?hl=fi",
-   "country": "fi",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "url": "https://store.google.com/fr/category/nest_cams?hl=fr",
+   "country": "fr",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
   },
   {
    "url": "https://store.google.com/fr/collection/offers?hl=fr",
    "country": "fr",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/fr/magazine/compare_cameras?hl=fr",
    "country": "fr",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/fr/magazine/google_pixel_watch_compare?hl=fr",
    "country": "fr",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/fr/product/google_fitbit_air?hl=fr",
    "country": "fr",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/fr/product/pixel_11_pro_fold?hl=fr",
-   "country": "fr",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/fr/product/pixel_watch_5?hl=fr",
-   "country": "fr",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "url": "https://store.google.com/gb/category/nest_cams?hl=en-GB",
+   "country": "gb",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
   },
   {
    "url": "https://store.google.com/gb/collection/offers?hl=en-GB",
    "country": "gb",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/gb/magazine/compare_cameras?hl=en-GB",
    "country": "gb",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/gb/magazine/google_pixel_watch_compare?hl=en-GB",
    "country": "gb",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/gb/product/google_fitbit_air?hl=en-GB",
    "country": "gb",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/gb/product/pixel_11_pro_fold?hl=en-GB",
-   "country": "gb",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/gb/product/pixel_watch_5?hl=en-GB",
-   "country": "gb",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/hu/product/pixel_watch_5?hl=hu",
-   "country": "hu",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ie/collection/offers?hl=en-GB",
    "country": "ie",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ie/magazine/compare_cameras?hl=en-GB",
    "country": "ie",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/ie/product/google_fitbit_air?hl=en-GB",
    "country": "ie",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/ie/product/pixel_11_pro_fold?hl=en-GB",
-   "country": "ie",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/ie/product/pixel_watch_5?hl=en-GB",
-   "country": "ie",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/in/collection/offers?hl=en-IN",
    "country": "in",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/in/magazine/google_pixel_watch_compare?hl=en-IN",
    "country": "in",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/in/product/google_fitbit_air?hl=en-IN",
    "country": "in",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/in/product/pixel_11_pro_fold?hl=en-IN",
-   "country": "in",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/in/product/pixel_watch_5?hl=en-IN",
-   "country": "in",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "url": "https://store.google.com/it/category/nest_cams?hl=it",
+   "country": "it",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
   },
   {
    "url": "https://store.google.com/it/collection/offers?hl=it",
    "country": "it",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/it/magazine/compare_cameras?hl=it",
    "country": "it",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/it/magazine/google_pixel_watch_compare?hl=it",
    "country": "it",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/it/product/google_fitbit_air?hl=it",
    "country": "it",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/it/product/pixel_watch_5?hl=it",
-   "country": "it",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "url": "https://store.google.com/jp/category/nest_cams?hl=ja",
+   "country": "jp",
+   "section": "category",
+   "lastmod": "2026-12-15",
+   "previous": "2026-10-30"
   },
   {
    "url": "https://store.google.com/jp/collection/offers?hl=ja",
    "country": "jp",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/jp/magazine/compare_cameras?hl=ja",
    "country": "jp",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/jp/magazine/google_pixel_watch_compare?hl=ja",
    "country": "jp",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/jp/product/google_fitbit_air?hl=ja",
    "country": "jp",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/jp/product/pixel_11_pro_fold?hl=ja",
-   "country": "jp",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/jp/product/pixel_watch_5?hl=ja",
-   "country": "jp",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/lt/product/pixel_watch_5?hl=lt",
-   "country": "lt",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/lv/product/pixel_watch_5?hl=lv",
-   "country": "lv",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/mx/magazine/compare_cameras?hl=es-419",
    "country": "mx",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/mx/product/pixel_watch_5?hl=es-419",
-   "country": "mx",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/my/product/pixel_11_pro_fold?hl=en-GB",
-   "country": "my",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/my/product/pixel_watch_5?hl=en-GB",
-   "country": "my",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/nl/magazine/compare_cameras?hl=nl",
    "country": "nl",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/nl/product/google_fitbit_air?hl=nl",
    "country": "nl",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/nl/product/pixel_11_pro_fold?hl=nl",
-   "country": "nl",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/nl/product/pixel_watch_5?hl=nl",
-   "country": "nl",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/no/magazine/compare_cameras?hl=no",
    "country": "no",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/no/product/google_fitbit_air?hl=no",
    "country": "no",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/no/product/pixel_11_pro_fold?hl=no",
-   "country": "no",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/no/product/pixel_watch_5?hl=no",
-   "country": "no",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/nz/product/google_fitbit_air?hl=en-GB",
    "country": "nz",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/pl/product/pixel_watch_5?hl=pl",
-   "country": "pl",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/pt/product/pixel_watch_5?hl=pt-PT",
-   "country": "pt",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/ro/product/pixel_watch_5?hl=ro",
-   "country": "ro",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/se/magazine/compare_cameras?hl=sv",
    "country": "se",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/se/product/google_fitbit_air?hl=sv",
    "country": "se",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/se/product/pixel_11_pro_fold?hl=sv",
-   "country": "se",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/se/product/pixel_watch_5?hl=sv",
-   "country": "se",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/sg/product/google_fitbit_air?hl=en-GB",
    "country": "sg",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
-  },
-  {
-   "url": "https://store.google.com/sg/product/pixel_11_pro_fold?hl=en-GB",
-   "country": "sg",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/sg/product/pixel_watch_5?hl=en-GB",
-   "country": "sg",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/si/product/pixel_watch_5?hl=sl",
-   "country": "si",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
-  },
-  {
-   "url": "https://store.google.com/sk/product/pixel_watch_5?hl=sk",
-   "country": "sk",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/tw/magazine/google_pixel_watch_compare?hl=zh-TW",
    "country": "tw",
    "section": "magazine",
-   "lastmod": "2026-12-14",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/tw/magazine/why_pixel?hl=zh-TW",
+   "country": "tw",
+   "section": "magazine",
+   "lastmod": "2026-12-15",
+   "previous": "2026-07-21"
+  },
+  {
+   "url": "https://store.google.com/us/category/nest_cams?hl=en-US",
+   "country": "us",
+   "section": "category",
+   "lastmod": "2026-12-15",
    "previous": "2026-10-30"
   },
   {
-   "url": "https://store.google.com/tw/product/pixel_11_pro_fold?hl=zh-TW",
-   "country": "tw",
-   "section": "product",
-   "lastmod": "2026-12-14",
+   "url": "https://store.google.com/us/category/nest_thermostats?hl=en-US",
+   "country": "us",
+   "section": "category",
+   "lastmod": "2026-12-15",
    "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/tw/product/pixel_watch_5?hl=zh-TW",
-   "country": "tw",
-   "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
   },
   {
    "url": "https://store.google.com/us/collection/offers?hl=en-US",
    "country": "us",
    "section": "category",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/us/magazine/compare_cameras?hl=en-US",
    "country": "us",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-10"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
    "url": "https://store.google.com/us/magazine/google_pixel_watch_compare?hl=en-US",
    "country": "us",
    "section": "magazine",
-   "lastmod": "2026-12-14",
-   "previous": "2026-10-30"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/us/product/acer_googlebook?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-03"
   },
   {
    "url": "https://store.google.com/us/product/google_fitbit_air?hl=en-US",
    "country": "us",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-13"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
   },
   {
-   "url": "https://store.google.com/us/product/pixel_11_pro_fold?hl=en-US",
+   "url": "https://store.google.com/us/product/lenovo_googlebook?hl=en-US",
    "country": "us",
    "section": "product",
-   "lastmod": "2026-12-14",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-03"
+  },
+  {
+   "url": "https://store.google.com/us/product/nest_learning_thermostat_4th_gen?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-15",
    "previous": "2026-12-10"
   },
   {
-   "url": "https://store.google.com/us/product/pixel_watch_5?hl=en-US",
+   "url": "https://store.google.com/us/product/xps_googlebook?hl=en-US",
    "country": "us",
    "section": "product",
-   "lastmod": "2026-12-14",
-   "previous": "2026-12-12"
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-03"
   }
  ],
- "removed_pages": [],
- "new_images": [
+ "removed_pages": [
   {
-   "url": "https://lh3.googleusercontent.com/IQxM-G0nxlAk6HmH3AaRmW3nm1LScHcjaXPLJDp_WAyWmp2VfI5ceE_zYLewpKuBFP6jK_PInrwJnPEztagFM_a49T6h2khr5YJl",
-   "country": "gb",
-   "page": "https://store.google.com/gb/product/pixel_watch_5?hl=en-GB"
+   "url": "https://store.google.com/ca/product/incipio_wall_mount?hl=en-GB",
+   "country": "ca",
+   "section": "product"
   },
   {
-   "url": "https://lh3.googleusercontent.com/cgceL0BT4wSZEx8X7uDGuXzRCtYzJE25oa-k6zvBO-1cVIWOO-MzSqZqRfJLrK76L4NU4q8ZLY8MYrdRk1UTiIMMdRwFilSwyg0",
+   "url": "https://store.google.com/ca/product/incipio_wall_mount?hl=fr-CA",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/gb/product/incipio_wall_mount?hl=en-GB",
    "country": "gb",
-   "page": "https://store.google.com/gb/product/pixel_watch_5?hl=en-GB"
+   "section": "product"
+  }
+ ],
+ "new_images": [
+  {
+   "url": "https://lh3.googleusercontent.com/A6bGxNqZKv8Gx-F5kY21_6H7gXiw7VUoFAbxftAbm_jKywe7HpaLwp61xf8u-duDgfEAK0iRIQom7YAMXHOfFVBl5c2C3XZ4rFfB4zDtHXjYIR_NpQ",
+   "country": "ca",
+   "page": "https://store.google.com/ca/category/nest_thermostats?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/DkhgIMC2yO-0T261h1vBV_7J8Bi9Q2QMTyFImASXeJux2QihHypqNxF6nSdVH_LF-KK5H6vzJ4feXIwCkO1Ad7m2bt4UhvkRoxrIOq3ZO4qO-V8myw",
+   "country": "ca",
+   "page": "https://store.google.com/ca/category/nest_thermostats?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/OHC7OGvDrNo_pCDlqHvqydwK6_urTWSsWfDYTg4JExACg8QHpc520esSNCtOujC1pYqFM75qLF8wrCfxa5REtRb0K9DTbonzZw",
+   "country": "ca",
+   "page": "https://store.google.com/ca/category/nest_thermostats?hl=fr-CA"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/d0W-LrRMAZj0W46VoqeCjOV9F4nIP8bMrG97fRlmn-XT8BOCvO5y6GdW3ggJvqL0OlqStyakqRHdO8BkO6KQshZVr_rfDqzP4uRGyCvsoMabedrq",
+   "country": "ca",
+   "page": "https://store.google.com/ca/category/nest_thermostats?hl=fr-CA"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/iJoFnPBoAlg_bgHd3M0KDcwKcQhYZwEQnXoVj-et1RAPDeX4HiMs0wHChHjg7xejiYtiqjD3tXi7d_TynsiXizhR8GyrH2A1n0rFD4lyKYbXGY24",
+   "country": "ca",
+   "page": "https://store.google.com/ca/category/nest_thermostats?hl=fr-CA"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/lwSyGe1j3O8XE0LTPHOs5tGKASjUQUB3t-Fwqi_l-vQQu-VSzpKSKLW1MRoRlQPL5UWrFVGCBVv7or2O1xS3WLDoirRLln4fDxH1",
+   "country": "ca",
+   "page": "https://store.google.com/ca/category/nest_thermostats?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/oB39vspe3-4HxXup2UTAWFbvt1RS9xWULMTSrHrAOMJHeYc7Fkq_zxqDo_rs4ZZYzTQMh73m_IewVyYncjbF2Dmb9UV41DKCvx8",
+   "country": "ca",
+   "page": "https://store.google.com/ca/category/nest_thermostats?hl=fr-CA"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/r9479Ue_uuRRxOLJ2N8Ccp9oM1B4hf6q3IxilG7m1nsJLqkTl58uUiBCMVi65i0PdUepn4NJuS_bHR54uizFryTLkRgigUnAJuPQ",
+   "country": "ca",
+   "page": "https://store.google.com/ca/category/nest_thermostats?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/1Db1d3usgEKYnI8iUM8qp3rvYbDmnB4Zlsx5FDwoIER8RY_h8sceeS3i9P6uCWmvsDi_GUTjRvPHbDwoHkaL5eqGjSx3pk_pqQ",
+   "country": "gb",
+   "page": "https://store.google.com/gb/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/1oFkjc3ONA-FYTQJQUAv7uzEDLsWrjleDYZcRRTCEaArWIdwjgdHNQnqF8-H4aT_tlc8OZGZPrJfg0PSXMNH2y19ezLiz2gbWNM",
+   "country": "gb",
+   "page": "https://store.google.com/gb/?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/UE0IJ66ocZLmiEqHkIOnp-jwJIep7M7xxYYlkv7sZxHLayeirxE0DAkguSecgFTmkvQGE-Wi4_T5sJyvy1neZVaAqUZbjB3oLFE4",
+   "country": "gb",
+   "page": "https://store.google.com/gb/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/9a08e0ca-ac88-42a9-9256-5919a56304ac.mp4",
+   "country": "gb",
+   "page": "https://store.google.com/gb/?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/uKjp2otfZrg-irGECUJktOOdd9VIupgER7fc03LjW0LbVjt8giIwC5wedi7hT3lmVn48tLQrlQSiGiIICSPQUHOPdnKJhEge0D4",
+   "country": "us",
+   "page": "https://store.google.com/us/collection/offers?hl=en-US"
   }
  ]
 }
