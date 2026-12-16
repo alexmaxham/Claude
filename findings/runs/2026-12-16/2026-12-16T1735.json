@@ -1,0 +1,951 @@
+{
+ "summary": {
+  "site": "google-store",
+  "run": 13,
+  "started_at": "2026-12-16T17:35:30+00:00",
+  "finished_at": "2026-12-16T17:36:20+00:00",
+  "baseline": false,
+  "countries": 35,
+  "pages_in_sitemaps": 9696,
+  "pages_opened": 302,
+  "requests": 339,
+  "megabytes": 726.7,
+  "failed_requests": 0,
+  "counts": {
+   "new_pages": 0,
+   "changed_pages": 36,
+   "removed_pages": 85,
+   "new_images": 0
+  },
+  "by_country": {
+   "at": {
+    "pages": 293,
+    "new": 0,
+    "changed": 1,
+    "removed": 3,
+    "complete": true
+   },
+   "au": {
+    "pages": 433,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "be": {
+    "pages": 548,
+    "new": 0,
+    "changed": 2,
+    "removed": 6,
+    "complete": true
+   },
+   "ca": {
+    "pages": 842,
+    "new": 0,
+    "changed": 2,
+    "removed": 8,
+    "complete": true
+   },
+   "ch": {
+    "pages": 582,
+    "new": 0,
+    "changed": 2,
+    "removed": 6,
+    "complete": true
+   },
+   "cz": {
+    "pages": 157,
+    "new": 0,
+    "changed": 1,
+    "removed": 1,
+    "complete": true
+   },
+   "de": {
+    "pages": 441,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "dk": {
+    "pages": 308,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "ee": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "es": {
+    "pages": 313,
+    "new": 0,
+    "changed": 1,
+    "removed": 2,
+    "complete": true
+   },
+   "fi": {
+    "pages": 247,
+    "new": 0,
+    "changed": 1,
+    "removed": 3,
+    "complete": true
+   },
+   "fr": {
+    "pages": 395,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "gb": {
+    "pages": 520,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "hu": {
+    "pages": 46,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "ie": {
+    "pages": 314,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "in": {
+    "pages": 157,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "it": {
+    "pages": 311,
+    "new": 0,
+    "changed": 1,
+    "removed": 2,
+    "complete": true
+   },
+   "jp": {
+    "pages": 619,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "lt": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "lv": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "mx": {
+    "pages": 57,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "my": {
+    "pages": 53,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "nl": {
+    "pages": 310,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "no": {
+    "pages": 306,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "nz": {
+    "pages": 64,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pl": {
+    "pages": 158,
+    "new": 0,
+    "changed": 1,
+    "removed": 1,
+    "complete": true
+   },
+   "pr": {
+    "pages": 9,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pt": {
+    "pages": 196,
+    "new": 0,
+    "changed": 1,
+    "removed": 1,
+    "complete": true
+   },
+   "ro": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "se": {
+    "pages": 308,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "sg": {
+    "pages": 308,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "si": {
+    "pages": 46,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "sk": {
+    "pages": 45,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "tw": {
+    "pages": 321,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   },
+   "us": {
+    "pages": 809,
+    "new": 0,
+    "changed": 1,
+    "removed": 4,
+    "complete": true
+   }
+  }
+ },
+ "new_pages": [],
+ "changed_pages": [
+  {
+   "url": "https://store.google.com/at/product/pixel_watch_5?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/au/product/pixel_watch_5?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/be/product/pixel_watch_5?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/be/product/pixel_watch_5?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/ca/product/pixel_watch_5?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/ca/product/pixel_watch_5?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/ch/product/pixel_watch_5?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/ch/product/pixel_watch_5?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/cz/product/pixel_watch_5?hl=cs",
+   "country": "cz",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/de/product/pixel_watch_5?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/dk/product/pixel_watch_5?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/ee/product/pixel_watch_5?hl=et",
+   "country": "ee",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/es/product/pixel_watch_5?hl=es",
+   "country": "es",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/fi/product/pixel_watch_5?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/fr/product/pixel_watch_5?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/gb/product/pixel_watch_5?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/hu/product/pixel_watch_5?hl=hu",
+   "country": "hu",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/ie/product/pixel_watch_5?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/in/product/pixel_watch_5?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/it/product/pixel_watch_5?hl=it",
+   "country": "it",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/jp/product/pixel_watch_5?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/lt/product/pixel_watch_5?hl=lt",
+   "country": "lt",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/lv/product/pixel_watch_5?hl=lv",
+   "country": "lv",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/mx/product/pixel_watch_5?hl=es-419",
+   "country": "mx",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/my/product/pixel_watch_5?hl=en-GB",
+   "country": "my",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/nl/product/pixel_watch_5?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/no/product/pixel_watch_5?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/pl/product/pixel_watch_5?hl=pl",
+   "country": "pl",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/pt/product/pixel_watch_5?hl=pt-PT",
+   "country": "pt",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/ro/product/pixel_watch_5?hl=ro",
+   "country": "ro",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/se/product/pixel_watch_5?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/sg/product/pixel_watch_5?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/si/product/pixel_watch_5?hl=sl",
+   "country": "si",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/sk/product/pixel_watch_5?hl=sk",
+   "country": "sk",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/tw/product/pixel_watch_5?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  },
+  {
+   "url": "https://store.google.com/us/product/pixel_watch_5?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-15",
+   "previous": "2026-12-14"
+  }
+ ],
+ "removed_pages": [
+  {
+   "url": "https://store.google.com/at/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=de",
+   "country": "at",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/at/product/casemate_tough_case_pixel_9_pro_fold?hl=de",
+   "country": "at",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/at/product/speck_presidio_grip_case_pixel_9_pro?hl=de",
+   "country": "at",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/au/product/casemate_flexishield_screen_protector_pixel_7a?hl=en-GB",
+   "country": "au",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/au/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=en-GB",
+   "country": "au",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/au/product/casemate_tough_case_pixel_9_pro_fold?hl=en-GB",
+   "country": "au",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/au/product/speck_presidio_grip_case_pixel_9_pro?hl=en-GB",
+   "country": "au",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/be/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=fr",
+   "country": "be",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/be/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=nl",
+   "country": "be",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/be/product/casemate_tough_case_pixel_9_pro_fold?hl=fr",
+   "country": "be",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/be/product/casemate_tough_case_pixel_9_pro_fold?hl=nl",
+   "country": "be",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/be/product/speck_presidio_grip_case_pixel_9_pro?hl=fr",
+   "country": "be",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/be/product/speck_presidio_grip_case_pixel_9_pro?hl=nl",
+   "country": "be",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ca/product/casemate_flexishield_screen_protector_pixel_7a?hl=en-GB",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ca/product/casemate_flexishield_screen_protector_pixel_7a?hl=fr-CA",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ca/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=en-GB",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ca/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=fr-CA",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ca/product/casemate_tough_case_pixel_9_pro_fold?hl=en-GB",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ca/product/casemate_tough_case_pixel_9_pro_fold?hl=fr-CA",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ca/product/speck_presidio_grip_case_pixel_9_pro?hl=en-GB",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ca/product/speck_presidio_grip_case_pixel_9_pro?hl=fr-CA",
+   "country": "ca",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ch/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=de",
+   "country": "ch",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ch/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=fr",
+   "country": "ch",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ch/product/casemate_tough_case_pixel_9_pro_fold?hl=de",
+   "country": "ch",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ch/product/casemate_tough_case_pixel_9_pro_fold?hl=fr",
+   "country": "ch",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ch/product/speck_presidio_grip_case_pixel_9_pro?hl=de",
+   "country": "ch",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ch/product/speck_presidio_grip_case_pixel_9_pro?hl=fr",
+   "country": "ch",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/cz/product/speck_presidio_grip_case_pixel_9_pro?hl=cs",
+   "country": "cz",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/de/product/casemate_flexishield_screen_protector_pixel_7a?hl=de",
+   "country": "de",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/de/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=de",
+   "country": "de",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/de/product/casemate_tough_case_pixel_9_pro_fold?hl=de",
+   "country": "de",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/de/product/speck_presidio_grip_case_pixel_9_pro?hl=de",
+   "country": "de",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/dk/product/casemate_flexishield_screen_protector_pixel_7a?hl=da",
+   "country": "dk",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/dk/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=da",
+   "country": "dk",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/dk/product/casemate_tough_case_pixel_9_pro_fold?hl=da",
+   "country": "dk",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/dk/product/speck_presidio_grip_case_pixel_9_pro?hl=da",
+   "country": "dk",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/es/product/casemate_flexishield_screen_protector_pixel_7a?hl=es",
+   "country": "es",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/es/product/speck_presidio_grip_case_pixel_9_pro?hl=es",
+   "country": "es",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/fi/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=fi",
+   "country": "fi",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/fi/product/casemate_tough_case_pixel_9_pro_fold?hl=fi",
+   "country": "fi",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/fi/product/speck_presidio_grip_case_pixel_9_pro?hl=fi",
+   "country": "fi",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/fr/product/casemate_flexishield_screen_protector_pixel_7a?hl=fr",
+   "country": "fr",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/fr/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=fr",
+   "country": "fr",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/fr/product/casemate_tough_case_pixel_9_pro_fold?hl=fr",
+   "country": "fr",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/fr/product/speck_presidio_grip_case_pixel_9_pro?hl=fr",
+   "country": "fr",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/gb/product/casemate_flexishield_screen_protector_pixel_7a?hl=en-GB",
+   "country": "gb",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/gb/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=en-GB",
+   "country": "gb",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/gb/product/casemate_tough_case_pixel_9_pro_fold?hl=en-GB",
+   "country": "gb",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/gb/product/speck_presidio_grip_case_pixel_9_pro?hl=en-GB",
+   "country": "gb",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ie/product/casemate_flexishield_screen_protector_pixel_7a?hl=en-GB",
+   "country": "ie",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ie/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=en-GB",
+   "country": "ie",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ie/product/casemate_tough_case_pixel_9_pro_fold?hl=en-GB",
+   "country": "ie",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/ie/product/speck_presidio_grip_case_pixel_9_pro?hl=en-GB",
+   "country": "ie",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/it/product/casemate_flexishield_screen_protector_pixel_7a?hl=it",
+   "country": "it",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/it/product/speck_presidio_grip_case_pixel_9_pro?hl=it",
+   "country": "it",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/jp/product/casemate_flexishield_screen_protector_pixel_7a?hl=ja",
+   "country": "jp",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/jp/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=ja",
+   "country": "jp",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/jp/product/casemate_tough_case_pixel_9_pro_fold?hl=ja",
+   "country": "jp",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/jp/product/speck_presidio_grip_case_pixel_9_pro?hl=ja",
+   "country": "jp",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/nl/product/casemate_flexishield_screen_protector_pixel_7a?hl=nl",
+   "country": "nl",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/nl/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=nl",
+   "country": "nl",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/nl/product/casemate_tough_case_pixel_9_pro_fold?hl=nl",
+   "country": "nl",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/nl/product/speck_presidio_grip_case_pixel_9_pro?hl=nl",
+   "country": "nl",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/no/product/casemate_flexishield_screen_protector_pixel_7a?hl=no",
+   "country": "no",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/no/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=no",
+   "country": "no",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/no/product/casemate_tough_case_pixel_9_pro_fold?hl=no",
+   "country": "no",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/no/product/speck_presidio_grip_case_pixel_9_pro?hl=no",
+   "country": "no",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/pl/product/speck_presidio_grip_case_pixel_9_pro?hl=pl",
+   "country": "pl",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/pt/product/speck_presidio_grip_case_pixel_9_pro?hl=pt-PT",
+   "country": "pt",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/se/product/casemate_flexishield_screen_protector_pixel_7a?hl=sv",
+   "country": "se",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/se/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=sv",
+   "country": "se",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/se/product/casemate_tough_case_pixel_9_pro_fold?hl=sv",
+   "country": "se",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/se/product/speck_presidio_grip_case_pixel_9_pro?hl=sv",
+   "country": "se",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/sg/product/casemate_flexishield_screen_protector_pixel_7a?hl=en-GB",
+   "country": "sg",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/sg/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=en-GB",
+   "country": "sg",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/sg/product/casemate_tough_case_pixel_9_pro_fold?hl=en-GB",
+   "country": "sg",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/sg/product/speck_presidio_grip_case_pixel_9_pro?hl=en-GB",
+   "country": "sg",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/tw/product/casemate_flexishield_screen_protector_pixel_7a?hl=zh-TW",
+   "country": "tw",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/tw/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=zh-TW",
+   "country": "tw",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/tw/product/casemate_tough_case_pixel_9_pro_fold?hl=zh-TW",
+   "country": "tw",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/tw/product/speck_presidio_grip_case_pixel_9_pro?hl=zh-TW",
+   "country": "tw",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/us/product/casemate_flexishield_screen_protector_pixel_7a?hl=en-US",
+   "country": "us",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/us/product/casemate_glass_screen_protector_pixel_9_pro_fold?hl=en-US",
+   "country": "us",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/us/product/casemate_tough_case_pixel_9_pro_fold?hl=en-US",
+   "country": "us",
+   "section": "product"
+  },
+  {
+   "url": "https://store.google.com/us/product/speck_presidio_grip_case_pixel_9_pro?hl=en-US",
+   "country": "us",
+   "section": "product"
+  }
+ ],
+ "new_images": []
+}
