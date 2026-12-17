@@ -1,32 +1,32 @@
 {
  "summary": {
   "site": "google-store",
-  "run": 15,
-  "started_at": "2026-12-17T06:38:04+00:00",
-  "finished_at": "2026-12-17T06:38:43+00:00",
+  "run": 16,
+  "started_at": "2026-12-17T13:48:16+00:00",
+  "finished_at": "2026-12-17T13:49:12+00:00",
   "baseline": false,
   "countries": 35,
-  "pages_in_sitemaps": 9696,
-  "pages_opened": 291,
-  "requests": 328,
-  "megabytes": 670.6,
+  "pages_in_sitemaps": 9688,
+  "pages_opened": 281,
+  "requests": 318,
+  "megabytes": 672.5,
   "failed_requests": 0,
   "counts": {
    "new_pages": 0,
-   "changed_pages": 46,
+   "changed_pages": 36,
    "removed_pages": 0,
-   "new_images": 0
+   "new_images": 1
   },
   "by_country": {
    "at": {
     "pages": 293,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "au": {
-    "pages": 433,
+    "pages": 432,
     "new": 0,
     "changed": 2,
     "removed": 0,
@@ -35,7 +35,7 @@
    "be": {
     "pages": 548,
     "new": 0,
-    "changed": 4,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
@@ -49,7 +49,7 @@
    "ch": {
     "pages": 582,
     "new": 0,
-    "changed": 4,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
@@ -70,7 +70,7 @@
    "dk": {
     "pages": 308,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -91,7 +91,7 @@
    "fi": {
     "pages": 247,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -103,7 +103,7 @@
     "complete": true
    },
    "gb": {
-    "pages": 520,
+    "pages": 519,
     "new": 0,
     "changed": 2,
     "removed": 0,
@@ -117,21 +117,21 @@
     "complete": true
    },
    "ie": {
-    "pages": 314,
+    "pages": 313,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "in": {
     "pages": 157,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "it": {
-    "pages": 311,
+    "pages": 310,
     "new": 0,
     "changed": 2,
     "removed": 0,
@@ -175,21 +175,21 @@
    "nl": {
     "pages": 310,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "no": {
     "pages": 306,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "nz": {
-    "pages": 64,
+    "pages": 63,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -201,14 +201,14 @@
     "complete": true
    },
    "pr": {
-    "pages": 9,
+    "pages": 8,
     "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true
    },
    "pt": {
-    "pages": 196,
+    "pages": 195,
     "new": 0,
     "changed": 0,
     "removed": 0,
@@ -224,14 +224,14 @@
    "se": {
     "pages": 308,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "sg": {
     "pages": 308,
     "new": 0,
-    "changed": 2,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -250,16 +250,16 @@
     "complete": true
    },
    "tw": {
-    "pages": 321,
+    "pages": 320,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "us": {
     "pages": 809,
     "new": 0,
-    "changed": 2,
+    "changed": 3,
     "removed": 0,
     "complete": true
    }
@@ -268,328 +268,264 @@
  "new_pages": [],
  "changed_pages": [
   {
-   "url": "https://store.google.com/at/product/google_fitbit_air_specs?hl=de",
-   "country": "at",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
-  },
-  {
    "url": "https://store.google.com/at/product/google_fitbit_edge?hl=de",
    "country": "at",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/au/product/google_fitbit_air_specs?hl=en-GB",
+   "url": "https://store.google.com/au/magazine/google_pixel_watch_compare?hl=en-GB",
    "country": "au",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
    "url": "https://store.google.com/au/product/google_fitbit_edge?hl=en-GB",
    "country": "au",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/be/product/google_fitbit_air_specs?hl=fr",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
-  },
-  {
-   "url": "https://store.google.com/be/product/google_fitbit_air_specs?hl=nl",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/be/product/google_fitbit_edge?hl=fr",
    "country": "be",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/be/product/google_fitbit_edge?hl=nl",
    "country": "be",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/ca/product/google_fitbit_air_specs?hl=en-GB",
+   "url": "https://store.google.com/ca/magazine/google_pixel_watch_compare?hl=en-GB",
    "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
-   "url": "https://store.google.com/ca/product/google_fitbit_air_specs?hl=fr-CA",
+   "url": "https://store.google.com/ca/magazine/google_pixel_watch_compare?hl=fr-CA",
    "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
    "url": "https://store.google.com/ca/product/google_fitbit_edge?hl=en-GB",
    "country": "ca",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/ca/product/google_fitbit_edge?hl=fr-CA",
    "country": "ca",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/ch/product/google_fitbit_air_specs?hl=de",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
-  },
-  {
-   "url": "https://store.google.com/ch/product/google_fitbit_air_specs?hl=fr",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/ch/product/google_fitbit_edge?hl=de",
    "country": "ch",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/ch/product/google_fitbit_edge?hl=fr",
    "country": "ch",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/de/product/google_fitbit_air_specs?hl=de",
+   "url": "https://store.google.com/de/magazine/google_pixel_watch_compare?hl=de",
    "country": "de",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
    "url": "https://store.google.com/de/product/google_fitbit_edge?hl=de",
    "country": "de",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/dk/product/google_fitbit_air_specs?hl=da",
-   "country": "dk",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/dk/product/google_fitbit_edge?hl=da",
    "country": "dk",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/es/product/google_fitbit_air_specs?hl=es",
+   "url": "https://store.google.com/es/magazine/google_pixel_watch_compare?hl=es",
    "country": "es",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
    "url": "https://store.google.com/es/product/google_fitbit_edge?hl=es",
    "country": "es",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/fi/product/google_fitbit_air_specs?hl=fi",
-   "country": "fi",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/fi/product/google_fitbit_edge?hl=fi",
    "country": "fi",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/fr/product/google_fitbit_air_specs?hl=fr",
+   "url": "https://store.google.com/fr/magazine/google_pixel_watch_compare?hl=fr",
    "country": "fr",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
    "url": "https://store.google.com/fr/product/google_fitbit_edge?hl=fr",
    "country": "fr",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/gb/product/google_fitbit_air_specs?hl=en-GB",
+   "url": "https://store.google.com/gb/magazine/google_pixel_watch_compare?hl=en-GB",
    "country": "gb",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
    "url": "https://store.google.com/gb/product/google_fitbit_edge?hl=en-GB",
    "country": "gb",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/ie/product/google_fitbit_air_specs?hl=en-GB",
-   "country": "ie",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/ie/product/google_fitbit_edge?hl=en-GB",
    "country": "ie",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/it/product/google_fitbit_air_specs?hl=it",
+   "url": "https://store.google.com/in/magazine/google_pixel_watch_compare?hl=en-IN",
+   "country": "in",
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/it/magazine/google_pixel_watch_compare?hl=it",
    "country": "it",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
    "url": "https://store.google.com/it/product/google_fitbit_edge?hl=it",
    "country": "it",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/jp/product/google_fitbit_air_specs?hl=ja",
+   "url": "https://store.google.com/jp/magazine/google_pixel_watch_compare?hl=ja",
    "country": "jp",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
   },
   {
    "url": "https://store.google.com/jp/product/google_fitbit_edge?hl=ja",
    "country": "jp",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/nl/product/google_fitbit_air_specs?hl=nl",
-   "country": "nl",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/nl/product/google_fitbit_edge?hl=nl",
    "country": "nl",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/no/product/google_fitbit_air_specs?hl=no",
-   "country": "no",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/no/product/google_fitbit_edge?hl=no",
    "country": "no",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/nz/product/google_fitbit_air_specs?hl=en-GB",
-   "country": "nz",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/nz/product/google_fitbit_edge?hl=en-GB",
    "country": "nz",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/se/product/google_fitbit_air_specs?hl=sv",
-   "country": "se",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/se/product/google_fitbit_edge?hl=sv",
    "country": "se",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
-  },
-  {
-   "url": "https://store.google.com/sg/product/google_fitbit_air_specs?hl=en-GB",
-   "country": "sg",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
    "url": "https://store.google.com/sg/product/google_fitbit_edge?hl=en-GB",
    "country": "sg",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   },
   {
-   "url": "https://store.google.com/us/product/google_fitbit_air_specs?hl=en-US",
+   "url": "https://store.google.com/tw/magazine/google_pixel_watch_compare?hl=zh-TW",
+   "country": "tw",
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/us/magazine/google_pixel_watch_compare?hl=en-US",
    "country": "us",
-   "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-10-06"
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/us/magazine/warby_parker_reid?hl=en-US",
+   "country": "us",
+   "section": "magazine",
+   "lastmod": "2026-12-17",
+   "previous": "2026-11-18"
   },
   {
    "url": "https://store.google.com/us/product/google_fitbit_edge?hl=en-US",
    "country": "us",
    "section": "product",
-   "lastmod": "2026-12-16",
-   "previous": "2026-12-09"
+   "lastmod": "2026-12-17",
+   "previous": "2026-12-16"
   }
  ],
  "removed_pages": [],
- "new_images": []
+ "new_images": [
+  {
+   "url": "https://lh3.googleusercontent.com/34_pj-zbtK5FDbOQ4mRPfCH32y5PvYdrEowk6Kv9sknDwciVIDIILdjAE20jpHkLe4oGY_rwnpl7TkKuYRHK6hCmnFrNqbb0S2fQa7OyPosTmQ8",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/google_pixel_watch_compare?hl=en-US"
+  }
+ ]
 }
