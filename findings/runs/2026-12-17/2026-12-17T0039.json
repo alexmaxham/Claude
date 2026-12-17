@@ -1,0 +1,1372 @@
+{
+ "summary": {
+  "site": "apple",
+  "run": 16,
+  "started_at": "2026-12-17T00:39:48+00:00",
+  "finished_at": "2026-12-17T00:42:48+00:00",
+  "baseline": false,
+  "countries": 108,
+  "pages_in_sitemaps": 327707,
+  "pages_opened": 196,
+  "requests": 1132,
+  "megabytes": 2309.6,
+  "failed_requests": 1,
+  "counts": {
+   "new_pages": 14,
+   "changed_pages": 0,
+   "removed_pages": 0,
+   "new_images": 55
+  },
+  "by_country": {
+   "ae": {
+    "pages": 3054,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20492,
+    "new_sitemap_images": 0
+   },
+   "ae-ar": {
+    "pages": 235,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 10684,
+    "new_sitemap_images": 0
+   },
+   "am": {
+    "pages": 150,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4312,
+    "new_sitemap_images": 0
+   },
+   "at": {
+    "pages": 5701,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22672,
+    "new_sitemap_images": 0
+   },
+   "au": {
+    "pages": 5517,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26672,
+    "new_sitemap_images": 0
+   },
+   "az": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "befr": {
+    "pages": 11244,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23979,
+    "new_sitemap_images": 0
+   },
+   "benl": {
+    "pages": 11246,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24359,
+    "new_sitemap_images": 0
+   },
+   "bg": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4362,
+    "new_sitemap_images": 0
+   },
+   "bh": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4542,
+    "new_sitemap_images": 0
+   },
+   "bh-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 6851,
+    "new_sitemap_images": 0
+   },
+   "br": {
+    "pages": 7536,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22546,
+    "new_sitemap_images": 1
+   },
+   "bw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2061,
+    "new_sitemap_images": 0
+   },
+   "ca": {
+    "pages": 5788,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27617,
+    "new_sitemap_images": 0
+   },
+   "cf": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2817,
+    "new_sitemap_images": 0
+   },
+   "chde": {
+    "pages": 5896,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24896,
+    "new_sitemap_images": 0
+   },
+   "chfr": {
+    "pages": 11599,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24894,
+    "new_sitemap_images": 0
+   },
+   "ci": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "cl": {
+    "pages": 4294,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23494,
+    "new_sitemap_images": 0
+   },
+   "cm": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "co": {
+    "pages": 351,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12581,
+    "new_sitemap_images": 0
+   },
+   "cz": {
+    "pages": 4487,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22094,
+    "new_sitemap_images": 0
+   },
+   "de": {
+    "pages": 6010,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28415,
+    "new_sitemap_images": 0
+   },
+   "dk": {
+    "pages": 10258,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 21184,
+    "new_sitemap_images": 0
+   },
+   "ee": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4368,
+    "new_sitemap_images": 0
+   },
+   "eg": {
+    "pages": 135,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4989,
+    "new_sitemap_images": 0
+   },
+   "eg-ar": {
+    "pages": 109,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8066,
+    "new_sitemap_images": 0
+   },
+   "es": {
+    "pages": 5735,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 32459,
+    "new_sitemap_images": 0
+   },
+   "fi": {
+    "pages": 4712,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19506,
+    "new_sitemap_images": 0
+   },
+   "fr": {
+    "pages": 5688,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27694,
+    "new_sitemap_images": 0
+   },
+   "ge": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "gn": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gq": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gr": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4803,
+    "new_sitemap_images": 0
+   },
+   "gw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "hk": {
+    "pages": 3657,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23657,
+    "new_sitemap_images": 6
+   },
+   "hk-zh": {
+    "pages": 10669,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12713,
+    "new_sitemap_images": 0
+   },
+   "hr": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4732,
+    "new_sitemap_images": 12
+   },
+   "hu": {
+    "pages": 9778,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19430,
+    "new_sitemap_images": 0
+   },
+   "id": {
+    "pages": 361,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11215,
+    "new_sitemap_images": 0
+   },
+   "ie": {
+    "pages": 10982,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23422,
+    "new_sitemap_images": 0
+   },
+   "il": {
+    "pages": 87,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2832,
+    "new_sitemap_images": 0
+   },
+   "in": {
+    "pages": 6625,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20310,
+    "new_sitemap_images": 0
+   },
+   "it": {
+    "pages": 5704,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27442,
+    "new_sitemap_images": 0
+   },
+   "jo": {
+    "pages": 132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5101,
+    "new_sitemap_images": 0
+   },
+   "jo-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8166,
+    "new_sitemap_images": 0
+   },
+   "jp": {
+    "pages": 6025,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 73810,
+    "new_sitemap_images": 0
+   },
+   "ke": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "kg": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "kr": {
+    "pages": 5006,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24327,
+    "new_sitemap_images": 0
+   },
+   "kw": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5063,
+    "new_sitemap_images": 0
+   },
+   "kw-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8141,
+    "new_sitemap_images": 0
+   },
+   "kz": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "la": {
+    "pages": 372,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12269,
+    "new_sitemap_images": 5
+   },
+   "lae": {
+    "pages": 339,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11902,
+    "new_sitemap_images": 1
+   },
+   "li": {
+    "pages": 75,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3076,
+    "new_sitemap_images": 0
+   },
+   "lt": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4435,
+    "new_sitemap_images": 0
+   },
+   "lu": {
+    "pages": 8984,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19364,
+    "new_sitemap_images": 0
+   },
+   "lv": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4364,
+    "new_sitemap_images": 0
+   },
+   "ma": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "md": {
+    "pages": 149,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "me": {
+    "pages": 52,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2635,
+    "new_sitemap_images": 0
+   },
+   "mg": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mk": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ml": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mo": {
+    "pages": 296,
+    "new": 5,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8545,
+    "new_sitemap_images": 3
+   },
+   "mt": {
+    "pages": 82,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2661,
+    "new_sitemap_images": 0
+   },
+   "mu": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mx": {
+    "pages": 4445,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23683,
+    "new_sitemap_images": 0
+   },
+   "my": {
+    "pages": 9486,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22298,
+    "new_sitemap_images": 0
+   },
+   "mz": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ne": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "ng": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2377,
+    "new_sitemap_images": 0
+   },
+   "nl": {
+    "pages": 5470,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23880,
+    "new_sitemap_images": 0
+   },
+   "no": {
+    "pages": 4728,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23056,
+    "new_sitemap_images": 0
+   },
+   "nz": {
+    "pages": 11044,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25498,
+    "new_sitemap_images": 0
+   },
+   "om": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5046,
+    "new_sitemap_images": 0
+   },
+   "om-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8132,
+    "new_sitemap_images": 0
+   },
+   "ph": {
+    "pages": 4229,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20070,
+    "new_sitemap_images": 2
+   },
+   "pl": {
+    "pages": 5004,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20620,
+    "new_sitemap_images": 0
+   },
+   "pt": {
+    "pages": 10192,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 21276,
+    "new_sitemap_images": 0
+   },
+   "qa": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5104,
+    "new_sitemap_images": 0
+   },
+   "qa-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8190,
+    "new_sitemap_images": 0
+   },
+   "ro": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4646,
+    "new_sitemap_images": 0
+   },
+   "ru": {
+    "pages": 0,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sa": {
+    "pages": 8700,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22563,
+    "new_sitemap_images": 3
+   },
+   "sa-ar": {
+    "pages": 4247,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25269,
+    "new_sitemap_images": 0
+   },
+   "se": {
+    "pages": 4981,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23417,
+    "new_sitemap_images": 0
+   },
+   "sg": {
+    "pages": 5733,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26101,
+    "new_sitemap_images": 5
+   },
+   "si": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4341,
+    "new_sitemap_images": 0
+   },
+   "sk": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4656,
+    "new_sitemap_images": 0
+   },
+   "sn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "th": {
+    "pages": 9589,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22097,
+    "new_sitemap_images": 0
+   },
+   "th-en": {
+    "pages": 9139,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9566,
+    "new_sitemap_images": 0
+   },
+   "tj": {
+    "pages": 147,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4913,
+    "new_sitemap_images": 0
+   },
+   "tm": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "tn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "tr": {
+    "pages": 2803,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20278,
+    "new_sitemap_images": 0
+   },
+   "tw": {
+    "pages": 10580,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24077,
+    "new_sitemap_images": 3
+   },
+   "ua": {
+    "pages": 115,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4619,
+    "new_sitemap_images": 0
+   },
+   "ug": {
+    "pages": 51,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "uk": {
+    "pages": 4610,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28157,
+    "new_sitemap_images": 2
+   },
+   "us": {
+    "pages": 9911,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 38096,
+    "new_sitemap_images": 7
+   },
+   "us-es": {
+    "pages": 404,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13491,
+    "new_sitemap_images": 0
+   },
+   "uz": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "vn": {
+    "pages": 8486,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18766,
+    "new_sitemap_images": 2
+   },
+   "xf": {
+    "pages": 9723,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 10599,
+    "new_sitemap_images": 0
+   },
+   "za": {
+    "pages": 284,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5532,
+    "new_sitemap_images": 0
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://www.apple.com/hk/business/enterprise/success-stories/tech/hellogo/",
+   "country": "hk",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/hk/business/small-business/success-stories/gabriela-ceballos-jewelry/",
+   "country": "hk",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/jp/business/small-business/success-stories/gabriela-ceballos-jewelry/",
+   "country": "jp",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/md/iphone-17-pro/",
+   "country": "md",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/md/iphone-17-pro/specs/",
+   "country": "md",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/me/buy/",
+   "country": "me",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/mo/applecare/?filter=tv",
+   "country": "mo",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/mo/applecare/?filter=watch",
+   "country": "mo",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/mo/business/enterprise/success-stories/tech/hellogo/",
+   "country": "mo",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/mo/business/small-business/success-stories/gabriela-ceballos-jewelry/",
+   "country": "mo",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/mo/buy/reseller/enterprise.html",
+   "country": "mo",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/sa/business/enterprise/success-stories/manufacturing/vestas/",
+   "country": "sa",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/tw/business/enterprise/success-stories/tech/hellogo/",
+   "country": "tw",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/tw/business/small-business/success-stories/gabriela-ceballos-jewelry/",
+   "country": "tw",
+   "section": "site",
+   "lastmod": null
+  }
+ ],
+ "changed_pages": [],
+ "removed_pages": [],
+ "new_images": [
+  {
+   "url": "https://www.apple.com/br/privacy/images/shared/apple_products__cumvn0vng9oy_large.png",
+   "country": "br",
+   "page": "https://www.apple.com/br/privacy/"
+  },
+  {
+   "url": "https://www.apple.com/hk/apple-music/images/overview/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "hk",
+   "page": "https://www.apple.com/hk/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/hk/apple-music/images/overview/banner_icloud__c554sf8no1yu_large.png",
+   "country": "hk",
+   "page": "https://www.apple.com/hk/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/hk/apple-music/images/overview/banner_icloud_logo__ggj3x96swk6e_large.png",
+   "country": "hk",
+   "page": "https://www.apple.com/hk/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/hk/apple-tv/images/overview/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "hk",
+   "page": "https://www.apple.com/hk/apple-tv/"
+  },
+  {
+   "url": "https://www.apple.com/hk/apple-tv/images/overview/banner_icloud_logo__ggj3x96swk6e_large.png",
+   "country": "hk",
+   "page": "https://www.apple.com/hk/apple-tv/"
+  },
+  {
+   "url": "https://www.apple.com/hk/services/images/overview/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "hk",
+   "page": "https://www.apple.com/hk/services/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/logo_appletv__lff141hnzhei_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/logo_appletv_white__lff141hnzhei_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconairpods__druucp3mbnue_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconairpods_white__druucp3mbnue_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconmac__gln9y3rkfzyy_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconmac_white__gln9y3rkfzyy_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconpad__equ5us7cr1si_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconpad_white__equ5us7cr1si_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconphone__cg0u4uav1eaa_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconphone_white__cg0u4uav1eaa_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconwatch__btscyx7j2she_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/hr/buy/images/chapternav/menu_iconwatch_white__btscyx7j2she_large.png",
+   "country": "hr",
+   "page": "https://www.apple.com/hr/buy/"
+  },
+  {
+   "url": "https://www.apple.com/la/apple-arcade/images/overview/icloud+/banner_icloud+_logo__b80olquewa2u_large.png",
+   "country": "la",
+   "page": "https://www.apple.com/la/apple-arcade/"
+  },
+  {
+   "url": "https://www.apple.com/la/apple-arcade/images/overview/icloud+/icloud+_banner__egjjf8y4n4sy_large.png",
+   "country": "la",
+   "page": "https://www.apple.com/la/apple-arcade/"
+  },
+  {
+   "url": "https://www.apple.com/la/services/images/services/overview/icloud+/banner_icloud+_logo__b80olquewa2u_large.png",
+   "country": "la",
+   "page": "https://www.apple.com/la/services/"
+  },
+  {
+   "url": "https://www.apple.com/la/services/images/services/overview/icloud+/icloud+_banner__egjjf8y4n4sy_large.png",
+   "country": "la",
+   "page": "https://www.apple.com/la/services/"
+  },
+  {
+   "url": "https://www.apple.com/la/services/images/services/overview/icloud+/icloud+_logo__cftfcy53dtsi_large.png",
+   "country": "la",
+   "page": "https://www.apple.com/la/services/"
+  },
+  {
+   "url": "https://www.apple.com/lae/icloud/images/overview/tv_arcade__sk29ergpkvmu_large.jpg",
+   "country": "lae",
+   "page": "https://www.apple.com/lae/icloud/",
+   "caption": "Apple TV, Apple Arcade, and Apple Music icons together in a row"
+  },
+  {
+   "url": "https://www.apple.com/v/iphone-17-pro/e/images/meta/iphone-17-pro_overview__eumhhclcpuaa_og.png",
+   "country": "md",
+   "page": "https://www.apple.com/md/iphone-17-pro/"
+  },
+  {
+   "url": "https://www.apple.com/mo/apple-tv/images/overview/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "mo",
+   "page": "https://www.apple.com/mo/apple-tv/"
+  },
+  {
+   "url": "https://www.apple.com/mo/apple-tv/images/overview/banner_icloud_logo__ggj3x96swk6e_large.png",
+   "country": "mo",
+   "page": "https://www.apple.com/mo/apple-tv/"
+  },
+  {
+   "url": "https://www.apple.com/mo/services/images/overview/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "mo",
+   "page": "https://www.apple.com/mo/services/"
+  },
+  {
+   "url": "https://www.apple.com/v/applecare/f/images/meta/ac__eh46qgda6qaa_og.png",
+   "country": "mo",
+   "page": "https://www.apple.com/mo/applecare/?filter=tv"
+  },
+  {
+   "url": "https://www.apple.com/ph/services/images/services/chapternav/dark/apple_one_dark__eu2pb1ea55g2_large.png",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/services/"
+  },
+  {
+   "url": "https://www.apple.com/ph/services/images/services/chapternav/dark/apple_one_dark__eu2pb1ea55g2_large.svg",
+   "country": "ph",
+   "page": "https://www.apple.com/ph/services/"
+  },
+  {
+   "url": "https://www.apple.com/mideast/icloud/ak/images/overview/arcade__dp77bbapemdh_large.png",
+   "country": "sa",
+   "page": "https://www.apple.com/sa/icloud/",
+   "caption": "Icon for Apple Arcade"
+  },
+  {
+   "url": "https://www.apple.com/mideast/icloud/ak/images/overview/music__pe32ogkrxpjl_large.png",
+   "country": "sa",
+   "page": "https://www.apple.com/sa/icloud/",
+   "caption": "\u0623\u064a\u0642\u0648\u0646\u0629 Apple Arcade"
+  },
+  {
+   "url": "https://www.apple.com/mideast/icloud/ak/images/overview/tv__ps44ergltvbo_large.png",
+   "country": "sa",
+   "page": "https://www.apple.com/sa/icloud/",
+   "caption": "Icon for Apple TV"
+  },
+  {
+   "url": "https://www.apple.com/v/business/enterprise/success-stories/a/images/meta/success_stories_manufacturing_vestas__d3ksoonerwuq_og.png",
+   "country": "sa",
+   "page": "https://www.apple.com/sa/business/enterprise/success-stories/manufacturing/vestas/"
+  },
+  {
+   "url": "https://www.apple.com/sg/apple-music/images/overview/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "sg",
+   "page": "https://www.apple.com/sg/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/sg/apple-music/images/overview/banner_icloud__c554sf8no1yu_large.png",
+   "country": "sg",
+   "page": "https://www.apple.com/sg/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/sg/apple-music/images/overview/banner_icloud_logo__ggj3x96swk6e_large.jpg",
+   "country": "sg",
+   "page": "https://www.apple.com/sg/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/sg/apple-music/images/overview/banner_icloud_logo__ggj3x96swk6e_large.png",
+   "country": "sg",
+   "page": "https://www.apple.com/sg/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/sg/homepage/images/ipad/promo_ipad__d9p5bux2okuq_large.jpg",
+   "country": "sg",
+   "page": "https://www.apple.com/sg/",
+   "caption": "iPad with Apple Pencil and Magic Keyboard, displaying a colourful app interface, shown alongside colour options in blue, pink, yellow and silver"
+  },
+  {
+   "url": "https://www.apple.com/tw/apple-tv/images/overview/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "tw",
+   "page": "https://www.apple.com/tw/apple-tv/"
+  },
+  {
+   "url": "https://www.apple.com/tw/apple-tv/images/overview/banner_icloud_logo__ggj3x96swk6e_large.png",
+   "country": "tw",
+   "page": "https://www.apple.com/tw/apple-tv/"
+  },
+  {
+   "url": "https://www.apple.com/tw/services/images/overview/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "tw",
+   "page": "https://www.apple.com/tw/services/"
+  },
+  {
+   "url": "https://www.apple.com/uk/homepage/includes/a/heroes/bps-2026/hero_bps__frb3mbgoblqy_large.jpg",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/",
+   "caption": "Battersea Power Station, illuminated with a magical display of colourful baubles."
+  },
+  {
+   "url": "https://www.apple.com/uk/homepage/includes/a/heroes/bps-2026/hero_bps_startframe__el2vi5pq2qqa_large.jpg",
+   "country": "uk",
+   "page": "https://www.apple.com/uk/",
+   "caption": "Battersea Power Station, illuminated with a magical display of colourful baubles."
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/4wDxmMJmM4-VPlZp3BPSOQ/220x54.png",
+   "country": "us",
+   "page": "https://www.apple.com/"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/68cA5Z0d6BJ3TrjAceZ04A/220x54.png",
+   "country": "us",
+   "page": "https://www.apple.com/"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c2/40/75/c24075fa-b44f-9b92-a52b-6729c6265df2/1a2c8372-314a-4ebb-a856-44808b51672f.png/1250x668sr.jpg",
+   "country": "us",
+   "page": "https://www.apple.com/"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/Jvb-ERaz0yv0n2pjRR0kjQ/1250x668sr.jpg",
+   "country": "us",
+   "page": "https://www.apple.com/"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/QYE0F7nFwjlvduOl5V44Ag/1250x668sr.jpg",
+   "country": "us",
+   "page": "https://www.apple.com/"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/VNn9flCelyR5MF5pEtFy9g/220x54.png",
+   "country": "us",
+   "page": "https://www.apple.com/"
+  },
+  {
+   "url": "https://is1-ssl.mzstatic.com/image/thumb/WFR5NhBxW9q_HXrM7SzSQA/1250x668sr.jpg",
+   "country": "us",
+   "page": "https://www.apple.com/"
+  },
+  {
+   "url": "https://www.apple.com/vn/apple-music/images/overview/icloud/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "vn",
+   "page": "https://www.apple.com/vn/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/vn/apple-music/images/overview/icloud/banner_icloud_logo__ggj3x96swk6e_large.png",
+   "country": "vn",
+   "page": "https://www.apple.com/vn/apple-music/"
+  }
+ ]
+}
