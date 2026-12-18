@@ -1,0 +1,1393 @@
+{
+ "summary": {
+  "site": "apple",
+  "run": 20,
+  "started_at": "2026-12-18T05:58:32+00:00",
+  "finished_at": "2026-12-18T06:01:19+00:00",
+  "baseline": false,
+  "countries": 108,
+  "pages_in_sitemaps": 382566,
+  "pages_opened": 126,
+  "requests": 1115,
+  "megabytes": 3007.8,
+  "failed_requests": 1,
+  "counts": {
+   "new_pages": 22,
+   "changed_pages": 0,
+   "removed_pages": 28,
+   "new_images": 20
+  },
+  "by_country": {
+   "ae": {
+    "pages": 3026,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 55587,
+    "new_sitemap_images": 0
+   },
+   "ae-ar": {
+    "pages": 234,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 43082,
+    "new_sitemap_images": 0
+   },
+   "am": {
+    "pages": 150,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4312,
+    "new_sitemap_images": 0
+   },
+   "at": {
+    "pages": 11404,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22705,
+    "new_sitemap_images": 0
+   },
+   "au": {
+    "pages": 11385,
+    "new": 20,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 71067,
+    "new_sitemap_images": 0
+   },
+   "az": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "befr": {
+    "pages": 11260,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24004,
+    "new_sitemap_images": 0
+   },
+   "benl": {
+    "pages": 11262,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24386,
+    "new_sitemap_images": 0
+   },
+   "bg": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4362,
+    "new_sitemap_images": 0
+   },
+   "bh": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4541,
+    "new_sitemap_images": 0
+   },
+   "bh-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7080,
+    "new_sitemap_images": 0
+   },
+   "br": {
+    "pages": 2720,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 66935,
+    "new_sitemap_images": 0
+   },
+   "bw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2061,
+    "new_sitemap_images": 0
+   },
+   "ca": {
+    "pages": 5722,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 74676,
+    "new_sitemap_images": 0
+   },
+   "cf": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2817,
+    "new_sitemap_images": 0
+   },
+   "chde": {
+    "pages": 5905,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24910,
+    "new_sitemap_images": 0
+   },
+   "chfr": {
+    "pages": 11608,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24933,
+    "new_sitemap_images": 0
+   },
+   "ci": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "cl": {
+    "pages": 8605,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 66267,
+    "new_sitemap_images": 0
+   },
+   "cm": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "co": {
+    "pages": 350,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 49980,
+    "new_sitemap_images": 0
+   },
+   "cz": {
+    "pages": 9862,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 46552,
+    "new_sitemap_images": 0
+   },
+   "de": {
+    "pages": 6023,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 74396,
+    "new_sitemap_images": 0
+   },
+   "dk": {
+    "pages": 4735,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 21196,
+    "new_sitemap_images": 0
+   },
+   "ee": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4367,
+    "new_sitemap_images": 0
+   },
+   "eg": {
+    "pages": 135,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4988,
+    "new_sitemap_images": 0
+   },
+   "eg-ar": {
+    "pages": 109,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8065,
+    "new_sitemap_images": 0
+   },
+   "es": {
+    "pages": 11590,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 72731,
+    "new_sitemap_images": 0
+   },
+   "fi": {
+    "pages": 10235,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19518,
+    "new_sitemap_images": 0
+   },
+   "fr": {
+    "pages": 11516,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 73299,
+    "new_sitemap_images": 0
+   },
+   "ge": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "gn": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gq": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gr": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4761,
+    "new_sitemap_images": 0
+   },
+   "gw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "hk": {
+    "pages": 5829,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 67467,
+    "new_sitemap_images": 0
+   },
+   "hk-zh": {
+    "pages": 10671,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11236,
+    "new_sitemap_images": 0
+   },
+   "hr": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4690,
+    "new_sitemap_images": 0
+   },
+   "hu": {
+    "pages": 4390,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 47238,
+    "new_sitemap_images": 0
+   },
+   "id": {
+    "pages": 361,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11397,
+    "new_sitemap_images": 0
+   },
+   "ie": {
+    "pages": 5431,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23324,
+    "new_sitemap_images": 0
+   },
+   "il": {
+    "pages": 87,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2832,
+    "new_sitemap_images": 0
+   },
+   "in": {
+    "pages": 6625,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20344,
+    "new_sitemap_images": 0
+   },
+   "it": {
+    "pages": 11541,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 72527,
+    "new_sitemap_images": 0
+   },
+   "jo": {
+    "pages": 132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5100,
+    "new_sitemap_images": 0
+   },
+   "jo-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8165,
+    "new_sitemap_images": 0
+   },
+   "jp": {
+    "pages": 5972,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 73493,
+    "new_sitemap_images": 0
+   },
+   "ke": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "kg": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "kr": {
+    "pages": 5006,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24338,
+    "new_sitemap_images": 0
+   },
+   "kw": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5062,
+    "new_sitemap_images": 0
+   },
+   "kw-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8140,
+    "new_sitemap_images": 0
+   },
+   "kz": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "la": {
+    "pages": 372,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12317,
+    "new_sitemap_images": 0
+   },
+   "lae": {
+    "pages": 339,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11902,
+    "new_sitemap_images": 0
+   },
+   "li": {
+    "pages": 75,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3076,
+    "new_sitemap_images": 0
+   },
+   "lt": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4393,
+    "new_sitemap_images": 0
+   },
+   "lu": {
+    "pages": 8984,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19388,
+    "new_sitemap_images": 0
+   },
+   "lv": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4406,
+    "new_sitemap_images": 0
+   },
+   "ma": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "md": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "me": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2635,
+    "new_sitemap_images": 0
+   },
+   "mg": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mk": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ml": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mo": {
+    "pages": 296,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8545,
+    "new_sitemap_images": 0
+   },
+   "mt": {
+    "pages": 82,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2661,
+    "new_sitemap_images": 0
+   },
+   "mu": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mx": {
+    "pages": 4444,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 66161,
+    "new_sitemap_images": 0
+   },
+   "my": {
+    "pages": 9485,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 59166,
+    "new_sitemap_images": 0
+   },
+   "mz": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ne": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "ng": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2377,
+    "new_sitemap_images": 0
+   },
+   "nl": {
+    "pages": 5487,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23907,
+    "new_sitemap_images": 0
+   },
+   "no": {
+    "pages": 10246,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23068,
+    "new_sitemap_images": 0
+   },
+   "nz": {
+    "pages": 11054,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 67595,
+    "new_sitemap_images": 0
+   },
+   "om": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5045,
+    "new_sitemap_images": 0
+   },
+   "om-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8131,
+    "new_sitemap_images": 0
+   },
+   "ph": {
+    "pages": 8154,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 53431,
+    "new_sitemap_images": 0
+   },
+   "pl": {
+    "pages": 5000,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 50309,
+    "new_sitemap_images": 0
+   },
+   "pt": {
+    "pages": 10192,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 21288,
+    "new_sitemap_images": 0
+   },
+   "qa": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5103,
+    "new_sitemap_images": 0
+   },
+   "qa-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8189,
+    "new_sitemap_images": 0
+   },
+   "ro": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4646,
+    "new_sitemap_images": 0
+   },
+   "ru": {
+    "pages": 0,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sa": {
+    "pages": 8699,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 61831,
+    "new_sitemap_images": 0
+   },
+   "sa-ar": {
+    "pages": 4246,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 73963,
+    "new_sitemap_images": 0
+   },
+   "se": {
+    "pages": 10682,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23431,
+    "new_sitemap_images": 0
+   },
+   "sg": {
+    "pages": 11465,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 66724,
+    "new_sitemap_images": 0
+   },
+   "si": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4341,
+    "new_sitemap_images": 0
+   },
+   "sk": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4698,
+    "new_sitemap_images": 0
+   },
+   "sn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "th": {
+    "pages": 9588,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 59175,
+    "new_sitemap_images": 0
+   },
+   "th-en": {
+    "pages": 4079,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9566,
+    "new_sitemap_images": 0
+   },
+   "tj": {
+    "pages": 147,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4913,
+    "new_sitemap_images": 0
+   },
+   "tm": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "tn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "tr": {
+    "pages": 7623,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 56720,
+    "new_sitemap_images": 0
+   },
+   "tw": {
+    "pages": 10572,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 64249,
+    "new_sitemap_images": 0
+   },
+   "ua": {
+    "pages": 115,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4656,
+    "new_sitemap_images": 0
+   },
+   "ug": {
+    "pages": 51,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "uk": {
+    "pages": 12147,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 77845,
+    "new_sitemap_images": 0
+   },
+   "us": {
+    "pages": 15930,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 37933,
+    "new_sitemap_images": 0
+   },
+   "us-es": {
+    "pages": 404,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13504,
+    "new_sitemap_images": 0
+   },
+   "uz": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "vn": {
+    "pages": 8485,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 47731,
+    "new_sitemap_images": 0
+   },
+   "xf": {
+    "pages": 5271,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12055,
+    "new_sitemap_images": 0
+   },
+   "za": {
+    "pages": 284,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5532,
+    "new_sitemap_images": 0
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-black-titanium-milanese-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-burgundy-alpine-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-burgundy-trail-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-dark-olive-alpine-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-dark-umber-trail-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-desert-alpine-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-sand-trail-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-translucent-black-ocean-band",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-translucent-grey-ocean-band",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-translucent-kelp-ocean-band",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-burgundy-alpine-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-burgundy-trail-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-dark-olive-alpine-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-dark-umber-trail-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-desert-alpine-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-natural-titanium-milanese-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-sand-trail-loop",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-translucent-black-ocean-band",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-translucent-grey-ocean-band",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-natural-titanium-translucent-kelp-ocean-band",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/ipad/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2",
+   "country": "hk-zh",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2",
+   "country": "hk-zh",
+   "section": "shop",
+   "lastmod": null
+  }
+ ],
+ "changed_pages": [],
+ "removed_pages": [
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "ae",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "ae-ar",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "au",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "br",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/ca/product-red/",
+   "country": "ca",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "cl",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "co",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "cz",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "de",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "es",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "fr",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "hk",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "hu",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "it",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "jp",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "mx",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "my",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "nz",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "ph",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "pl",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "sa",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "sa-ar",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "sg",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "th",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "tr",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "tw",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "uk",
+   "section": "site"
+  },
+  {
+   "url": "https://www.apple.com/red/",
+   "country": "vn",
+   "section": "site"
+  }
+ ],
+ "new_images": [
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-1-202609_GEO_AU",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-2-202609_GEO_AU",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-band-unselect-gallery-3-202609_GEO_AU",
+   "country": "au",
+   "page": "https://www.apple.com/au/shop/buy-watch/apple-watch-ultra/49-mm-cellular-black-titanium-black-titanium-milanese-loop"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSKS2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/ipad/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSKT2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/ipad/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSKU2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/ipad/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSKX2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSKY2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSKZ2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/ipad/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSL22_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSL32_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSL42_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSL52_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSL92_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/ipad/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSLD2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/ipad/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSNU2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSNV2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSNW2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSNX2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSNY2_SW_COLOR",
+   "country": "hk-zh",
+   "page": "https://www.apple.com/hk-zh/shop/iphone/accessories/chargers-adapters/%E7%B4%AB%E8%89%B2"
+  }
+ ]
+}
