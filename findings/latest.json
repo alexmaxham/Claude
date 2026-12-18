@@ -1,55 +1,55 @@
 {
  "summary": {
   "site": "google-store",
-  "run": 19,
-  "started_at": "2026-12-18T13:22:37+00:00",
-  "finished_at": "2026-12-18T13:23:13+00:00",
+  "run": 20,
+  "started_at": "2026-12-18T22:26:18+00:00",
+  "finished_at": "2026-12-18T22:27:08+00:00",
   "baseline": false,
   "countries": 35,
   "pages_in_sitemaps": 9688,
-  "pages_opened": 258,
-  "requests": 295,
-  "megabytes": 617.6,
+  "pages_opened": 245,
+  "requests": 282,
+  "megabytes": 591.1,
   "failed_requests": 0,
   "counts": {
    "new_pages": 0,
-   "changed_pages": 23,
+   "changed_pages": 10,
    "removed_pages": 0,
-   "new_images": 0
+   "new_images": 5
   },
   "by_country": {
    "at": {
     "pages": 293,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "au": {
     "pages": 432,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "be": {
     "pages": 548,
     "new": 0,
-    "changed": 2,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "ca": {
     "pages": 842,
     "new": 0,
-    "changed": 2,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "ch": {
     "pages": 582,
     "new": 0,
-    "changed": 2,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -63,14 +63,14 @@
    "de": {
     "pages": 441,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "dk": {
     "pages": 308,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -84,14 +84,14 @@
    "es": {
     "pages": 313,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "fi": {
     "pages": 247,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -119,7 +119,7 @@
    "ie": {
     "pages": 313,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -133,14 +133,14 @@
    "it": {
     "pages": 310,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "jp": {
     "pages": 619,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -175,21 +175,21 @@
    "nl": {
     "pages": 310,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "no": {
     "pages": 306,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "nz": {
     "pages": 63,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -224,14 +224,14 @@
    "se": {
     "pages": 308,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
    "sg": {
     "pages": 308,
     "new": 0,
-    "changed": 1,
+    "changed": 0,
     "removed": 0,
     "complete": true
    },
@@ -259,7 +259,7 @@
    "us": {
     "pages": 809,
     "new": 0,
-    "changed": 1,
+    "changed": 8,
     "removed": 0,
     "complete": true
    }
@@ -268,167 +268,102 @@
  "new_pages": [],
  "changed_pages": [
   {
-   "url": "https://store.google.com/at/product/google_fitbit_edge?hl=de",
-   "country": "at",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/au/product/google_fitbit_edge?hl=en-GB",
-   "country": "au",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/be/product/google_fitbit_edge?hl=fr",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/be/product/google_fitbit_edge?hl=nl",
-   "country": "be",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/ca/product/google_fitbit_edge?hl=en-GB",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/ca/product/google_fitbit_edge?hl=fr-CA",
-   "country": "ca",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/ch/product/google_fitbit_edge?hl=de",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/ch/product/google_fitbit_edge?hl=fr",
-   "country": "ch",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/de/product/google_fitbit_edge?hl=de",
-   "country": "de",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/dk/product/google_fitbit_edge?hl=da",
-   "country": "dk",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/es/product/google_fitbit_edge?hl=es",
-   "country": "es",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/fi/product/google_fitbit_edge?hl=fi",
-   "country": "fi",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/fr/product/google_fitbit_edge?hl=fr",
+   "url": "https://store.google.com/fr/magazine/indoor-nest-camera?hl=fr",
    "country": "fr",
-   "section": "product",
+   "section": "magazine",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
+   "previous": "2026-04-16"
   },
   {
-   "url": "https://store.google.com/gb/product/google_fitbit_edge?hl=en-GB",
+   "url": "https://store.google.com/gb/magazine/indoor-nest-camera?hl=en-GB",
    "country": "gb",
-   "section": "product",
+   "section": "magazine",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
+   "previous": "2026-04-16"
   },
   {
-   "url": "https://store.google.com/ie/product/google_fitbit_edge?hl=en-GB",
-   "country": "ie",
-   "section": "product",
+   "url": "https://store.google.com/us/magazine/google-health?hl=en-US",
+   "country": "us",
+   "section": "magazine",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
+   "previous": "2026-12-01"
   },
   {
-   "url": "https://store.google.com/it/product/google_fitbit_edge?hl=it",
-   "country": "it",
-   "section": "product",
+   "url": "https://store.google.com/us/magazine/google-home-premium-features?hl=en-US",
+   "country": "us",
+   "section": "magazine",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
+   "previous": "2026-06-30"
   },
   {
-   "url": "https://store.google.com/jp/product/google_fitbit_edge?hl=ja",
-   "country": "jp",
-   "section": "product",
+   "url": "https://store.google.com/us/magazine/indoor-nest-camera?hl=en-US",
+   "country": "us",
+   "section": "magazine",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
+   "previous": "2026-04-16"
   },
   {
-   "url": "https://store.google.com/nl/product/google_fitbit_edge?hl=nl",
-   "country": "nl",
-   "section": "product",
+   "url": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US",
+   "country": "us",
+   "section": "magazine",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
+   "previous": "2026-12-10"
   },
   {
-   "url": "https://store.google.com/no/product/google_fitbit_edge?hl=no",
-   "country": "no",
-   "section": "product",
+   "url": "https://store.google.com/us/magazine/smart-home-for-renters?hl=en-US",
+   "country": "us",
+   "section": "magazine",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
+   "previous": "2026-10-06"
   },
   {
-   "url": "https://store.google.com/nz/product/google_fitbit_edge?hl=en-GB",
-   "country": "nz",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/se/product/google_fitbit_edge?hl=sv",
-   "country": "se",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/sg/product/google_fitbit_edge?hl=en-GB",
-   "country": "sg",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
-  },
-  {
-   "url": "https://store.google.com/us/product/google_fitbit_edge?hl=en-US",
+   "url": "https://store.google.com/us/product/acer_googlebook?hl=en-US",
    "country": "us",
    "section": "product",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-17"
+   "previous": "2026-12-16"
+  },
+  {
+   "url": "https://store.google.com/us/product/lenovo_googlebook?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-16"
+  },
+  {
+   "url": "https://store.google.com/us/product/xps_googlebook?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-16"
   }
  ],
  "removed_pages": [],
- "new_images": []
+ "new_images": [
+  {
+   "url": "https://lh3.googleusercontent.com/29EVwJxjcyITwreffcSc515htFH9DNqNVrS_WKaaiCwp8Z69ED3ycKZNLfj3xrbfWMzpRj3V7MIfQoamyFiuHm4xKwC8WTqkjA5T",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/45KuJBISy6gE6OMuC2qJn4nYJYPjYSKtVxk0TKnSp9OxiKyqAVauW1rYERKTy2l9iWxhYE_0c5vYCVVXNEIn6jWpIy4eBkEJA35m",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/EC6hD8BiuSkK93ximjfehZQFap9bz8pHjSZs0t1sw-vfi9lTVdgZDHFFuZVobb7GtesgjZcCR7NVOPal_yAaX2UW3Bbnngn1HEp9",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/Q4rr_fvF6E6DlWcG0jSbDz_P0ozqHrhSRTaLDOS3dmcN5P8tC3wwVs1OORJqll5L1xvgGhW_G9uRsoAC8o7gZL7v6lyaqQFx2D0",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/n8oqop04da1Hs3n-mFGvZYJZC0XFQ4q0G9m4A4f233kI-CmNQAyjIZgwS1YsM0PBEKt7KABnXrlvnBah5m8SaME6dX-lzOrFzU0",
+   "country": "us",
+   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
+  }
+ ]
 }

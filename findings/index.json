@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "run": 20,
+   "started_at": "2026-12-18T22:26:18+00:00",
+   "finished_at": "2026-12-18T22:27:08+00:00",
+   "baseline": false,
+   "countries": 35,
+   "pages_in_sitemaps": 9688,
+   "pages_opened": 245,
+   "counts": {
+    "new_pages": 0,
+    "changed_pages": 10,
+    "removed_pages": 0,
+    "new_images": 5
+   },
+   "file": "runs/2026-12-18/2026-12-18T2226.json"
+  },
+  {
    "run": 19,
    "started_at": "2026-12-18T13:22:37+00:00",
    "finished_at": "2026-12-18T13:23:13+00:00",
@@ -305,7 +321,7 @@
    "file": "runs/2026-12-09/2026-12-09T2319.json"
   }
  ],
- "updated_at": "2026-12-18T13:23:13+00:00",
+ "updated_at": "2026-12-18T22:27:08+00:00",
  "site": "google-store",
  "site_name": "Google Store Watch",
  "country_names": {
