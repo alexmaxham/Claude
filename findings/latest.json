@@ -1,20 +1,20 @@
 {
  "summary": {
   "site": "google-store",
-  "run": 22,
-  "started_at": "2026-12-19T12:46:00+00:00",
-  "finished_at": "2026-12-19T12:46:25+00:00",
+  "run": 23,
+  "started_at": "2026-12-19T21:41:24+00:00",
+  "finished_at": "2026-12-19T21:41:51+00:00",
   "baseline": false,
   "countries": 35,
   "pages_in_sitemaps": 9686,
-  "pages_opened": 227,
-  "requests": 264,
-  "megabytes": 550.4,
+  "pages_opened": 225,
+  "requests": 262,
+  "megabytes": 540.9,
   "failed_requests": 0,
   "counts": {
    "new_pages": 0,
    "changed_pages": 0,
-   "removed_pages": 2,
+   "removed_pages": 0,
    "new_images": 0
   },
   "by_country": {
@@ -253,7 +253,7 @@
     "pages": 318,
     "new": 0,
     "changed": 0,
-    "removed": 2,
+    "removed": 0,
     "complete": true
    },
    "us": {
@@ -267,17 +267,6 @@
  },
  "new_pages": [],
  "changed_pages": [],
- "removed_pages": [
-  {
-   "url": "https://store.google.com/tw/product/replacement_pixel_buds_a_series_earbuds?hl=zh-TW",
-   "country": "tw",
-   "section": "product"
-  },
-  {
-   "url": "https://store.google.com/tw/product/replacement_pixel_buds_a_series_eartip_set?hl=zh-TW",
-   "country": "tw",
-   "section": "product"
-  }
- ],
+ "removed_pages": [],
  "new_images": []
 }
