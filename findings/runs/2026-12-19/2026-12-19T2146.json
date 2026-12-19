@@ -1,0 +1,1545 @@
+{
+ "summary": {
+  "site": "apple",
+  "run": 26,
+  "started_at": "2026-12-19T21:46:16+00:00",
+  "finished_at": "2026-12-19T21:50:20+00:00",
+  "baseline": false,
+  "countries": 108,
+  "pages_in_sitemaps": 462301,
+  "pages_opened": 174,
+  "requests": 1109,
+  "megabytes": 3776.4,
+  "failed_requests": 57,
+  "counts": {
+   "new_pages": 8,
+   "changed_pages": 0,
+   "removed_pages": 54,
+   "new_images": 43
+  },
+  "by_country": {
+   "ae": {
+    "pages": 8281,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20294,
+    "new_sitemap_images": 0
+   },
+   "ae-ar": {
+    "pages": 234,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 10891,
+    "new_sitemap_images": 0
+   },
+   "am": {
+    "pages": 150,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4312,
+    "new_sitemap_images": 0
+   },
+   "at": {
+    "pages": 11330,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22112,
+    "new_sitemap_images": 0
+   },
+   "au": {
+    "pages": 11388,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26692,
+    "new_sitemap_images": 0
+   },
+   "az": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "befr": {
+    "pages": 11177,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23475,
+    "new_sitemap_images": 0
+   },
+   "benl": {
+    "pages": 11178,
+    "new": 0,
+    "changed": 0,
+    "removed": 18,
+    "complete": true,
+    "sitemap_images": 23846,
+    "new_sitemap_images": 0
+   },
+   "bg": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4362,
+    "new_sitemap_images": 0
+   },
+   "bh": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4541,
+    "new_sitemap_images": 0
+   },
+   "bh-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7080,
+    "new_sitemap_images": 0
+   },
+   "br": {
+    "pages": 7536,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22516,
+    "new_sitemap_images": 3
+   },
+   "bw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2061,
+    "new_sitemap_images": 0
+   },
+   "ca": {
+    "pages": 11848,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27793,
+    "new_sitemap_images": 1
+   },
+   "cf": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2817,
+    "new_sitemap_images": 0
+   },
+   "chde": {
+    "pages": 11545,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24377,
+    "new_sitemap_images": 0
+   },
+   "chfr": {
+    "pages": 11544,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24395,
+    "new_sitemap_images": 0
+   },
+   "ci": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "cl": {
+    "pages": 8605,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23494,
+    "new_sitemap_images": 5
+   },
+   "cm": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "co": {
+    "pages": 351,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12762,
+    "new_sitemap_images": 3
+   },
+   "cz": {
+    "pages": 9803,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19432,
+    "new_sitemap_images": 0
+   },
+   "de": {
+    "pages": 11739,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27853,
+    "new_sitemap_images": 0
+   },
+   "dk": {
+    "pages": 10198,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20671,
+    "new_sitemap_images": 0
+   },
+   "ee": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4367,
+    "new_sitemap_images": 0
+   },
+   "eg": {
+    "pages": 135,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4988,
+    "new_sitemap_images": 0
+   },
+   "eg-ar": {
+    "pages": 109,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8065,
+    "new_sitemap_images": 0
+   },
+   "es": {
+    "pages": 11513,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27110,
+    "new_sitemap_images": 0
+   },
+   "fi": {
+    "pages": 10176,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18998,
+    "new_sitemap_images": 0
+   },
+   "fr": {
+    "pages": 11404,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27216,
+    "new_sitemap_images": 0
+   },
+   "ge": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "gn": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gq": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gr": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4761,
+    "new_sitemap_images": 0
+   },
+   "gw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "hk": {
+    "pages": 11146,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25423,
+    "new_sitemap_images": 0
+   },
+   "hk-zh": {
+    "pages": 10710,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11298,
+    "new_sitemap_images": 0
+   },
+   "hr": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4732,
+    "new_sitemap_images": 0
+   },
+   "hu": {
+    "pages": 9718,
+    "new": 0,
+    "changed": 0,
+    "removed": 18,
+    "complete": true,
+    "sitemap_images": 19232,
+    "new_sitemap_images": 0
+   },
+   "id": {
+    "pages": 362,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11332,
+    "new_sitemap_images": 0
+   },
+   "ie": {
+    "pages": 10843,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22702,
+    "new_sitemap_images": 0
+   },
+   "il": {
+    "pages": 87,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2832,
+    "new_sitemap_images": 0
+   },
+   "in": {
+    "pages": 6557,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20159,
+    "new_sitemap_images": 0
+   },
+   "it": {
+    "pages": 11467,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26969,
+    "new_sitemap_images": 0
+   },
+   "jo": {
+    "pages": 132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5100,
+    "new_sitemap_images": 0
+   },
+   "jo-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8165,
+    "new_sitemap_images": 0
+   },
+   "jp": {
+    "pages": 11484,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27717,
+    "new_sitemap_images": 0
+   },
+   "ke": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "kg": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "kr": {
+    "pages": 10699,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24354,
+    "new_sitemap_images": 0
+   },
+   "kw": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5062,
+    "new_sitemap_images": 0
+   },
+   "kw-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8140,
+    "new_sitemap_images": 0
+   },
+   "kz": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "la": {
+    "pages": 372,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12269,
+    "new_sitemap_images": 3
+   },
+   "lae": {
+    "pages": 339,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11869,
+    "new_sitemap_images": 1
+   },
+   "li": {
+    "pages": 75,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3076,
+    "new_sitemap_images": 0
+   },
+   "lt": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4393,
+    "new_sitemap_images": 0
+   },
+   "lu": {
+    "pages": 8924,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18863,
+    "new_sitemap_images": 0
+   },
+   "lv": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4364,
+    "new_sitemap_images": 0
+   },
+   "ma": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "md": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "me": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2635,
+    "new_sitemap_images": 0
+   },
+   "mg": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mk": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ml": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mo": {
+    "pages": 296,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8694,
+    "new_sitemap_images": 0
+   },
+   "mt": {
+    "pages": 82,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2661,
+    "new_sitemap_images": 0
+   },
+   "mu": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mx": {
+    "pages": 9277,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23704,
+    "new_sitemap_images": 9
+   },
+   "my": {
+    "pages": 9486,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22121,
+    "new_sitemap_images": 0
+   },
+   "mz": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ne": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "ng": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2377,
+    "new_sitemap_images": 0
+   },
+   "nl": {
+    "pages": 11155,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23397,
+    "new_sitemap_images": 0
+   },
+   "no": {
+    "pages": 10184,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22542,
+    "new_sitemap_images": 0
+   },
+   "nz": {
+    "pages": 11057,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25455,
+    "new_sitemap_images": 0
+   },
+   "om": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5045,
+    "new_sitemap_images": 0
+   },
+   "om-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8131,
+    "new_sitemap_images": 0
+   },
+   "ph": {
+    "pages": 8155,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20135,
+    "new_sitemap_images": 0
+   },
+   "pl": {
+    "pages": 10325,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20430,
+    "new_sitemap_images": 0
+   },
+   "pt": {
+    "pages": 10133,
+    "new": 0,
+    "changed": 0,
+    "removed": 18,
+    "complete": true,
+    "sitemap_images": 20762,
+    "new_sitemap_images": 0
+   },
+   "qa": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5103,
+    "new_sitemap_images": 0
+   },
+   "qa-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8189,
+    "new_sitemap_images": 0
+   },
+   "ro": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4646,
+    "new_sitemap_images": 0
+   },
+   "ru": {
+    "pages": 0,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sa": {
+    "pages": 8632,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22365,
+    "new_sitemap_images": 0
+   },
+   "sa-ar": {
+    "pages": 8583,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25071,
+    "new_sitemap_images": 0
+   },
+   "se": {
+    "pages": 4936,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22903,
+    "new_sitemap_images": 0
+   },
+   "sg": {
+    "pages": 6399,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25945,
+    "new_sitemap_images": 0
+   },
+   "si": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4341,
+    "new_sitemap_images": 0
+   },
+   "sk": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4698,
+    "new_sitemap_images": 0
+   },
+   "sn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "th": {
+    "pages": 9588,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22014,
+    "new_sitemap_images": 3
+   },
+   "th-en": {
+    "pages": 9137,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9574,
+    "new_sitemap_images": 0
+   },
+   "tj": {
+    "pages": 147,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4913,
+    "new_sitemap_images": 0
+   },
+   "tm": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "tn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "tr": {
+    "pages": 7555,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20101,
+    "new_sitemap_images": 0
+   },
+   "tw": {
+    "pages": 10549,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24131,
+    "new_sitemap_images": 0
+   },
+   "ua": {
+    "pages": 115,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4614,
+    "new_sitemap_images": 0
+   },
+   "ug": {
+    "pages": 51,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "uk": {
+    "pages": 12046,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29069,
+    "new_sitemap_images": 0
+   },
+   "us": {
+    "pages": 16003,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 38548,
+    "new_sitemap_images": 0
+   },
+   "us-es": {
+    "pages": 404,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13472,
+    "new_sitemap_images": 0
+   },
+   "uz": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "vn": {
+    "pages": 8484,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18703,
+    "new_sitemap_images": 0
+   },
+   "xf": {
+    "pages": 11392,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12371,
+    "new_sitemap_images": 0
+   },
+   "za": {
+    "pages": 284,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5532,
+    "new_sitemap_images": 0
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://www.apple.com/br/home/",
+   "country": "br",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/cl/home/",
+   "country": "cl",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/co/home/",
+   "country": "co",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/la/home/",
+   "country": "la",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/lae/home/",
+   "country": "lae",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/mx/home/",
+   "country": "mx",
+   "section": "site",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/100%25-recycled-polyester",
+   "country": "nz",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/65%25-recycled-stainless-steel",
+   "country": "nz",
+   "section": "shop",
+   "lastmod": null
+  }
+ ],
+ "changed_pages": [],
+ "removed_pages": [
+  {
+   "url": "https://www.apple.com/be-nl/shop/accessories/all/cases-protection/beats",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/accessories/all/cases-protection/zacht-aanvoelend-tpu",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/accessories/all/magsafe/beats",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/accessories/all/magsafe/zacht-aanvoelend-tpu",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/blauw",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/grijs",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/groen",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-17",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-17-pro",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-17-pro-max",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-17e",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-air",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/oranje",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/roze",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/iphone/accessories/cases-protection/beats",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/iphone/accessories/cases-protection/zacht-aanvoelend-tpu",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/iphone/accessories/magsafe/beats",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/iphone/accessories/magsafe/zacht-aanvoelend-tpu",
+   "country": "benl",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/accessories/all/cases-protection/beats",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/accessories/all/cases-protection/softtouch-tpu",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/accessories/all/magsafe/beats",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/accessories/all/magsafe/softtouch-tpu",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-17",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-17-pro",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-17-pro-max",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-17e",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-air",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/k%C3%A9k",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/narancs",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/r%C3%B3zsasz%C3%ADn",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/sz%C3%BCrke",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/z%C3%B6ld",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/iphone/accessories/cases-protection/beats",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/iphone/accessories/cases-protection/softtouch-tpu",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/iphone/accessories/magsafe/beats",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/hu/shop/iphone/accessories/magsafe/softtouch-tpu",
+   "country": "hu",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/accessories/all/cases-protection/beats",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/accessories/all/cases-protection/poliuretano-softtouch",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/accessories/all/magsafe/beats",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/accessories/all/magsafe/poliuretano-softtouch",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/azul",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/cinzento",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-17",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-17-pro",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-17-pro-max",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-17e",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-air",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/laranja",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/rosa",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/verde",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/iphone/accessories/cases-protection/beats",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/iphone/accessories/cases-protection/poliuretano-softtouch",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/iphone/accessories/magsafe/beats",
+   "country": "pt",
+   "section": "shop"
+  },
+  {
+   "url": "https://www.apple.com/pt/shop/iphone/accessories/magsafe/poliuretano-softtouch",
+   "country": "pt",
+   "section": "shop"
+  }
+ ],
+ "new_images": [
+  {
+   "url": "https://www.apple.com/br/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
+   "country": "br",
+   "page": "https://www.apple.com/br/apple-fitness-plus/",
+   "caption": "A tela de um iPhone mostra a aba Fitness+ no app Fitness com um Plano For\u00e7a na Academia e um treino programado"
+  },
+  {
+   "url": "https://www.apple.com/br/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
+   "country": "br",
+   "page": "https://www.apple.com/br/apple-fitness-plus/",
+   "caption": "A tela de um iPhone mostra o app Fitness com um treinador demonstrando o exerc\u00edcio de levantamento terra no Plano For\u00e7a na Academia"
+  },
+  {
+   "url": "https://www.apple.com/br/home/images/overview/select/apple_tv__b1ontvu54hyq_large.jpg",
+   "country": "br",
+   "page": "https://www.apple.com/br/home/"
+  },
+  {
+   "url": "https://www.apple.com/v/home/d/images/overview/accessories/house_badge_shield_half_filled_fill_elevated__bpmmu77gwbo2_large.svg",
+   "country": "br",
+   "page": "https://www.apple.com/br/home/"
+  },
+  {
+   "url": "https://www.apple.com/v/home/d/images/overview/accessories/lightbulb_fill_elevated__cdrfss568pn6_large.svg",
+   "country": "br",
+   "page": "https://www.apple.com/br/home/"
+  },
+  {
+   "url": "https://www.apple.com/v/home/d/images/overview/accessories/thermometer_elevated__ffhg6wd8rpay_large.svg",
+   "country": "br",
+   "page": "https://www.apple.com/br/home/"
+  },
+  {
+   "url": "https://www.apple.com/ca/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
+   "country": "ca",
+   "page": "https://www.apple.com/ca/apple-fitness-plus/",
+   "caption": "iPhone, screen shows Fitness app, trainer demonstrating deadlift exercise during Gym Strength workout"
+  },
+  {
+   "url": "https://www.apple.com/cl/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
+   "country": "cl",
+   "page": "https://www.apple.com/cl/apple-fitness-plus/",
+   "caption": "iPhone, la pantalla muestra la pesta\u00f1a de Fitness+ en la app Fitness con un entrenamiento de Fuerza en Gym y un entrenamiento programado"
+  },
+  {
+   "url": "https://www.apple.com/cl/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
+   "country": "cl",
+   "page": "https://www.apple.com/cl/apple-fitness-plus/",
+   "caption": "iPhone, la pantalla muestra la app Fitness, una entrenadora muestra c\u00f3mo realizar un ejercicio de peso muerto durante un entrenamiento de Fuerza en Gym"
+  },
+  {
+   "url": "https://www.apple.com/cl/tv-home/images/overview/logo_apple_tvplus__bnyxbrzdmtma_large.svg",
+   "country": "cl",
+   "page": "https://www.apple.com/cl/home/"
+  },
+  {
+   "url": "https://www.apple.com/v/tv-home/q/images/chapternav/light/apple_tv_dark__0ptzzvnvlb6i_large.svg",
+   "country": "cl",
+   "page": "https://www.apple.com/cl/home/"
+  },
+  {
+   "url": "https://www.apple.com/v/tv-home/q/images/chapternav/light/apple_tv_light__0ptzzvnvlb6i_large.svg",
+   "country": "cl",
+   "page": "https://www.apple.com/cl/home/"
+  },
+  {
+   "url": "https://www.apple.com/co/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
+   "country": "co",
+   "page": "https://www.apple.com/co/apple-fitness-plus/",
+   "caption": "iPhone, la pantalla muestra la pesta\u00f1a de Fitness+ en la app Fitness con un entrenamiento de Fuerza en Gym y un entrenamiento programado"
+  },
+  {
+   "url": "https://www.apple.com/co/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
+   "country": "co",
+   "page": "https://www.apple.com/co/apple-fitness-plus/",
+   "caption": "iPhone, la pantalla muestra la app Fitness, un entrenador muestra c\u00f3mo realizar un ejercicio de peso muerto durante un entrenamiento de Fuerza en Gym"
+  },
+  {
+   "url": "https://www.apple.com/co/home/images/overview/select/apple_tv__b1ontvu54hyq_large.jpg",
+   "country": "co",
+   "page": "https://www.apple.com/co/home/"
+  },
+  {
+   "url": "https://www.apple.com/la/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
+   "country": "la",
+   "page": "https://www.apple.com/la/apple-fitness-plus/",
+   "caption": "iPhone, la pantalla muestra la pesta\u00f1a de Fitness+ en la app Fitness con un entrenamiento de Fuerza en Gym y un entrenamiento programado"
+  },
+  {
+   "url": "https://www.apple.com/la/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
+   "country": "la",
+   "page": "https://www.apple.com/la/apple-fitness-plus/",
+   "caption": "iPhone, la pantalla muestra la app Fitness, un entrenador muestra c\u00f3mo realizar un ejercicio de peso muerto durante un entrenamiento de Fuerza en Gym"
+  },
+  {
+   "url": "https://www.apple.com/la/home/images/overview/select/apple_tv__b1ontvu54hyq_large.jpg",
+   "country": "la",
+   "page": "https://www.apple.com/la/home/"
+  },
+  {
+   "url": "https://www.apple.com/lae/home/images/overview/select/apple_tv__b1ontvu54hyq_large.jpg",
+   "country": "lae",
+   "page": "https://www.apple.com/lae/home/"
+  },
+  {
+   "url": "https://www.apple.com/mx/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/apple-fitness-plus/",
+   "caption": "iPhone, la pantalla muestra la pesta\u00f1a de Fitness+ en la app Fitness con un entrenamiento de Fuerza en Gym y un entrenamiento programado"
+  },
+  {
+   "url": "https://www.apple.com/mx/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/apple-fitness-plus/",
+   "caption": "iPhone, la pantalla muestra la app Fitness, una entrenadora muestra c\u00f3mo realizar un ejercicio de peso muerto durante un entrenamiento de Fuerza en Gym"
+  },
+  {
+   "url": "https://www.apple.com/mx/home/",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/home/"
+  },
+  {
+   "url": "https://www.apple.com/mx/home/images/overview/chapternav/nav_accessories__f4t3iwb32zyq_large.png",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/home/"
+  },
+  {
+   "url": "https://www.apple.com/mx/home/images/overview/chapternav/nav_shop_home__cumpvbpjes8y_large.png",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/home/"
+  },
+  {
+   "url": "https://www.apple.com/mx/home/images/overview/consider/connected__fxcu2rltg1e2_large.jpg",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/home/"
+  },
+  {
+   "url": "https://www.apple.com/mx/home/images/overview/consider/control__eteibelvcd8i_large.jpg",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/home/"
+  },
+  {
+   "url": "https://www.apple.com/mx/home/images/overview/consider/products__uu62n8gsswym_large.jpg",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/home/"
+  },
+  {
+   "url": "https://www.apple.com/mx/home/images/overview/incentive/buy__gdo4oaj4ekmm_large.jpg",
+   "country": "mx",
+   "page": "https://www.apple.com/mx/home/",
+   "caption": "Imagen de una tarjeta de cr\u00e9dito"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJNM4ref_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-naturel-titanium-donkerbrons-milanees-bandje"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJVX4ref_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-naturel-titanium-olijfgroen-sportbandje"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK874_VW_34FR_CE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-parelwit-keramiek-geruit-bordeauxrood-geweven-sportbandje"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8F4_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-black-aluminium-bordeauxrood-geweven-sportbandje"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKMQ4ref_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-lichtgoud-aluminium-bordeauxrood-solobandje"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKRT4ref_VW_34FR_CE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-nachtblauw-keramiek-camel-magneticlink"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTQ4ref_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-naturel-titanium-essential-white-sportbandje-van-nike"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTX4ref_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-donkerbrons-aluminium-green-spark-sportbandje-van-nike"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKV34_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-black-aluminium-green-spark-geweven-sportbandje-van-nike"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKXL4ref_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-lichtgoud-aluminium-olijfgroen-gevlochten-solobandje"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/s12-46-ceramic-nightblue-case",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-nachtblauw-keramiek-after-dark-black-sportbandje-van-nike"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-46-ceramic-nightblue-cell-s12_VW_PF",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-nachtblauw-keramiek-after-dark-black-sportbandje-van-nike"
+  },
+  {
+   "url": "https://www.apple.com/th/apple-music/images/overview/icloud/banner_icloud__c554sf8no1yu_large.jpg",
+   "country": "th",
+   "page": "https://www.apple.com/th/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/th/apple-music/images/overview/icloud/banner_icloud__c554sf8no1yu_large.png",
+   "country": "th",
+   "page": "https://www.apple.com/th/apple-music/"
+  },
+  {
+   "url": "https://www.apple.com/th/apple-music/images/overview/icloud/banner_icloud_logo__ggj3x96swk6e_large.png",
+   "country": "th",
+   "page": "https://www.apple.com/th/apple-music/"
+  }
+ ]
+}
