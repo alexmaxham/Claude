@@ -1,0 +1,2465 @@
+{
+ "summary": {
+  "site": "samsung",
+  "run": 26,
+  "started_at": "2026-12-19T21:29:36+00:00",
+  "finished_at": "2026-12-19T21:37:24+00:00",
+  "baseline": false,
+  "countries": 91,
+  "pages_in_sitemaps": 3115478,
+  "pages_opened": 3805,
+  "requests": 4914,
+  "megabytes": 3376.3,
+  "failed_requests": 139,
+  "counts": {
+   "new_pages": 0,
+   "changed_pages": 247,
+   "removed_pages": 14,
+   "new_images": 0
+  },
+  "by_country": {
+   "ae": {
+    "pages": 73414,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ae_ar": {
+    "pages": 68180,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "africa_en": {
+    "pages": 44400,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "africa_fr": {
+    "pages": 46847,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "africa_pt": {
+    "pages": 34317,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "al": {
+    "pages": 16257,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ar": {
+    "pages": 24075,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "at": {
+    "pages": 41125,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "au": {
+    "pages": 26205,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "az": {
+    "pages": 11851,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ba": {
+    "pages": 19132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "bd": {
+    "pages": 26229,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "be": {
+    "pages": 63875,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "be_fr": {
+    "pages": 65068,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "bg": {
+    "pages": 19872,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "br": {
+    "pages": 21349,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ca": {
+    "pages": 22430,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ca_fr": {
+    "pages": 21046,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ch": {
+    "pages": 22518,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ch_fr": {
+    "pages": 22442,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "cl": {
+    "pages": 24896,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "co": {
+    "pages": 27504,
+    "new": 0,
+    "changed": 0,
+    "removed": 4,
+    "complete": true
+   },
+   "cz": {
+    "pages": 55922,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "de": {
+    "pages": 43841,
+    "new": 0,
+    "changed": 0,
+    "removed": 2,
+    "complete": true
+   },
+   "dk": {
+    "pages": 31215,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "ee": {
+    "pages": 22629,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "eg": {
+    "pages": 46780,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "es": {
+    "pages": 37089,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "fi": {
+    "pages": 30897,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "fr": {
+    "pages": 36668,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "global": {
+    "pages": 1290,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "gr": {
+    "pages": 21511,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "hk": {
+    "pages": 30653,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "hk_en": {
+    "pages": 29616,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "hr": {
+    "pages": 21314,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "hu": {
+    "pages": 65071,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "id": {
+    "pages": 24560,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ie": {
+    "pages": 57686,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "il": {
+    "pages": 15757,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "in": {
+    "pages": 44013,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "iq_ar": {
+    "pages": 65587,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "iq_ku": {
+    "pages": 64997,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "iran": {
+    "pages": 11460,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "it": {
+    "pages": 53343,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "jp": {
+    "pages": 3550,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "kz_kz": {
+    "pages": 37357,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "kz_ru": {
+    "pages": 39238,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "latin": {
+    "pages": 59497,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "latin_en": {
+    "pages": 57150,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "lb": {
+    "pages": 10245,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "levant": {
+    "pages": 49316,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "levant_ar": {
+    "pages": 70245,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "lt": {
+    "pages": 23205,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "lv": {
+    "pages": 24943,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "mk": {
+    "pages": 17858,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "mm": {
+    "pages": 5562,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "mn": {
+    "pages": 31353,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "mx": {
+    "pages": 25661,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "my": {
+    "pages": 23650,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "n_africa": {
+    "pages": 50973,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "nl": {
+    "pages": 77709,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "no": {
+    "pages": 31084,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "nz": {
+    "pages": 24075,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pe": {
+    "pages": 16939,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ph": {
+    "pages": 29483,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pk": {
+    "pages": 47281,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pl": {
+    "pages": 38283,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ps": {
+    "pages": 3132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pt": {
+    "pages": 27067,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "py": {
+    "pages": 23363,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ro": {
+    "pages": 26813,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "rs": {
+    "pages": 19182,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ru": {
+    "pages": 41860,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sa": {
+    "pages": 50471,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sa_en": {
+    "pages": 43352,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "se": {
+    "pages": 34425,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true
+   },
+   "sec": {
+    "pages": 47170,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sg": {
+    "pages": 35698,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "si": {
+    "pages": 19552,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sk": {
+    "pages": 54321,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "th": {
+    "pages": 26716,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "tr": {
+    "pages": 22293,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "tw": {
+    "pages": 22157,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ua": {
+    "pages": 26754,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "uk": {
+    "pages": 74565,
+    "new": 0,
+    "changed": 247,
+    "removed": 0,
+    "complete": true
+   },
+   "us": {
+    "pages": 4700,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "uy": {
+    "pages": 22888,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "uz_ru": {
+    "pages": 33052,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "uz_uz": {
+    "pages": 32406,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "vn": {
+    "pages": 22456,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "za": {
+    "pages": 51497,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   }
+  }
+ },
+ "new_pages": [],
+ "changed_pages": [
+  {
+   "url": "https://www.samsung.com/uk/business/air-to-water-heating-air-conditioners-ehs/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/air-to-water-heating-air-conditioners-ehs/outdoor-unit/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/business-monitors/all-business-monitors/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/chiller-air-conditioners/outdoor-unit/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/climate/controls-accessories/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/climate/wind-free/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/commercial-air-conditioners-cac/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/commercial-microwaves/all-commercial-microwaves/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/display-solutions/all-display-solutions/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/enterprise-edition/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/mobile-accessories/s-view-wallet-galaxy-galaxy-note10-lite/ef-en770pwegeu/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/multi-split-air-conditioners-fjm/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/multi-split-air-conditioners-fjm/duct-indoor/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/multi-split-air-conditioners-fjm/wall-mounted-indoor/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/residential-air-conditioners-rac/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/residential-air-conditioners-rac/outdoor-unit/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/residential-air-conditioners-rac/wind-free-indoor/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/smart-signage/interactive-displays/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/smart-signage/professional-displays/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-a50-enterprise-edition/sm-a505fzksu07/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-note/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-note8/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s9/features/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/variable-refrigerant-flow-air-conditioners-dvm/cassette-indoor/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/business/variable-refrigerant-flow-air-conditioners-dvm/dvm-s-eco-outdoor/",
+   "country": "uk",
+   "section": "business",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/computing/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/computing/notebook-netbook/notebook/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/computing/pc-monitor/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/air-conditioning/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/cooking/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/cooking/cooker-hoods/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/cooking/dish-washer/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/cooking/microwave-oven/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/cooking/oven/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/laundry/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/refrigerator/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/home-appliances/vacuum/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/mobile-devices/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/mobile-devices/mobile-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/mobile-devices/mobile-device/smart-phone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/mobile-devices/mobile-device/tablet/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/mobile-devices/mobile-device/wearable/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/tv-audio-video/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/category/tv-audio-video/television/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/computing/where-can-i-find-drivers-software-and-support-for-my-samsung-printer/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/downloadcenter/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/email-technical-question/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/email/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/galaxy-battery/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-can-i-clean-the-shelves-and-bins-in-my-refrigerator/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-can-i-open-the-door-of-my-washing-machine-during-operation/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-can-i-use-the-auto-clean-function-of-my-air-conditioner/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-do-i-clean-the-debris-filter-in-my-front-loading-samsung-washing-machine/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-do-i-run-calibration-mode-on-my-samsung-washing-machine/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-do-i-use-the-heating-mode-on-my-air-conditioner/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-to-clean-air-conditioner-filters/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-to-install-a-samsung-side-by-side-refrigerator/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-to-install-samsung-refrigerator/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-to-reverse-the-door-of-samsung-refrigerator/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/how-to-use-the-racks-in-my-oven/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/my-samsung-washing-machine-is-showing-a-ue-code-during-a-spin-cycle-what-can-i-do/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/the-4e-error-is-displayed-on-the-panel-of-my-washing-machine-what-can-i-do/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/troubleshooting-guide-for-samsung-built-in-oven/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/washing-machine-maintenance-tips-to-keep-your-machine-running-smoothly/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-are-the-ideal-temperature-settings-for-my-samsung-refrigerator-and-freezer/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-should-i-do-when-a-red-light-appears-on-my-jet-cleaner/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-should-i-do-when-my-dishwasher-is-not-draining-well/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-should-i-do-when-my-refrigerator-does-not-work-properly/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/home-appliances/what-should-i-do-when-water-does-not-flow-from-dispenser-properly/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/kies/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/livechat/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/check-out-the-galaxy-buds-pro-water-resistance/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/check-out-the-new-and-enhanced-features-of-galaxy-z-flip3-5g/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/check-out-the-new-camera-function-of-galaxy-note20-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/check-out-the-new-camera-functions-of-the-galaxy-s20-plus-s20-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/check-out-the-new-camera-functions-of-the-galaxy-z-flip/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/control-your-shots-with-directors-view-on-the-galaxy-s21-series/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/enjoy-a-clear-and-smooth-display-on-your-galaxy-s20-plus-s20-ultra-with-dynamic-refresh-rate-options/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/enjoy-air-actions-with-enhanced-s-pen-of-galaxy-note20-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/enjoy-s-pens-writing-experience-with-galaxy-s21-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/enjoy-the-different-share-features-in-your-galaxy-s20-plus-s20-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/enjoy-the-galaxy-z-fold3-5g-camera-with-unique-foldable-experience/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/enjoy-z-fold2-camera-with-flex-mode/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/experience-noise-control-modes-on-your-galaxy-buds-pro/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/find-the-best-fit-for-your-ears-with-the-galaxy-earbud-fit-test/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-can-i-check-what-version-of-android-i-have-on-my-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-can-i-personalise-and-turn-predictive-text-on-and-off-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-can-i-use-the-active-noise-canceling-feature-on-galaxy-buds-live/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-can-i-use-the-cover-screen-of-galaxy-z-fold2/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-change-the-image-or-wallpaper-on-always-on-display/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-change-the-wallpaper-on-my-samsung-galaxy-smartphone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-check-data-usage-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-check-for-operating-system-updates-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-clean-my-galaxy-phone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-clear-the-cache-on-my-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-connect-to-wi-fi/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-enable-or-disable-mobile-data/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-get-fortnite-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-get-the-whatsapp-messenger-app-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-install-a-sim-or-memory-card-on-my-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-install-the-facebook-app-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-perform-factory-reset-on-my-mobile-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-set-a-music-file-as-a-ringtone-on-my-samsung-galaxy-smartphone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-set-up-gmail-or-hotmail-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-set-up-my-google-account-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-set-up-or-log-into-my-samsung-account-on-my-samsung-smartphone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-stop-my-children-from-making-in-app-purchases-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-switch-from-ios/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-take-a-screenshot-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-on-the-developer-options-menu-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-do-i-use-the-call-functions-on-my-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-much-will-it-cost-to-repair-my-phone-screen/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-activate-dolby-atmos-on-your-galaxy-smartphone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-back-up-or-restore-whatsapp-data/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-check-the-date-and-time-in-the-samsung-gallery-app/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-control-media-and-devices-using-your-galaxy-smartphone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-customise-apps-on-the-galaxy-watch-active2/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-disable-the-dynamic-lock-screen-on-your-galaxy-phone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-find-the-model-and-serial-number-of-my-product/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-fix-apps-that-keep-crashing-or-freezing/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-improve-audio-quality-of-the-galaxy-buds/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-listen-to-music-on-the-galaxy-buds/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-make-touch-command-on-galaxy-buds-live/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-manage-photos-and-videos-in-the-gallery-app-by-synchronising-them-with-onedrive/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-pair-bluetooth-headphones-to-the-galaxy-watch-active2/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-prevent-accidental-touches-on-your-galaxy-smartphone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-properly-charge-the-galaxy-z-flip-using-wireless-charger/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-properly-use-galaxy-buds-pro/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-properly-use-your-galaxy-buds2/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-resize-a-photo-in-the-gallery-app-on-your-galaxy-phone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-start-my-galaxy-device-in-safe-mode/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-sync-your-contacts-on-a-galaxy-phone-to-your-google-account-and-view-the-synced-contacts/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-update-software-and-apps-on-the-galaxy-watch-active2/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-5g-on-your-galaxy-phone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-and-charge-galaxy-s21-series/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-call-features-on-the-galaxy-buds/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-galaxy-buds-live-best-in-audio-quality/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-intuitive-multi-active-windows/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-new-widgets-for-galaxy-buds-pro/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-the-cover-screen-of-your-galaxy-z-flip/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-the-versatile-multi-window-experience-with-galaxy-z-fold3-5g/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-wireless-dex-with-galaxy-note20-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/how-to-use-wireless-powershare/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/i-am-having-difficulty-connecting-to-or-using-android-auto/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/i-inserted-a-new-sim-card-and-now-it-is-asking-me-for-a-pin-or-unlock-code-to-unlock-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/introducing-new-features-of-galaxy-z-fold2/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/listen-to-your-media-with-galaxy-buds-pros-360-audio/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/measure-your-body-composition-with-the-galaxy-watch4-series/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/meet-the-smoothest-120hz-display-on-your-galaxy-note20-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/meet-the-unprecedented-8k-video-with-galaxy-s20-plus-s20-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/my-galaxy-smartphone-has-frozen-how-do-i-restart-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/new-samsung-notes-for-the-best-writing-experience-of-galaxy-note20-ultra/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/precautions-when-using-the-galaxy-foldable-devices/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/precautions-when-using-the-galaxy-z-flip-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/precautions-when-using-the-galaxy-z-fold2-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/take-various-photos-and-videos-using-galaxy-s20-plus-s20-ultras-single-take-mode/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/the-first-ever-s-pen-integration-on-galaxy-z-fold3-5g/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/tips-for-the-best-audio-quality-on-the-galaxy-buds2/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/unique-camera-experiences-with-flex-mode-on-galaxy-z-flip3-5g/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/use-the-informative-cover-screen-on-the-galaxy-z-flip3-5g/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-different-camera-modes-and-how-do-i-use-them/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-different-types-of-usb-cables/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-latest-features-of-the-galaxy-s21-series-camera/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-are-widgets-and-how-do-i-add-them-to-my-android-smartphone-or-tablet/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-dedicated-customer-care-service-is-available-for-the-galaxy-z-flip/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-do-the-different-indicator-icons-mean-on-your-galaxy-phone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-ar-augmented-reality-emoji-and-how-do-i-use-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-find-my-mobile-and-how-can-i-use-it-to-locate-lock-or-wipe-my-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-nfc-and-how-do-i-use-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-samsung-cloud-and-how-do-i-use-it-to-backup-or-restore-my-data/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-samsung-flow-and-how-do-i-use-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-smart-lock-and-how-do-i-use-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-smart-switch-and-how-do-i-use-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-the-navigation-bar-and-how-to-use-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-is-the-secure-folder-and-how-do-i-use-it/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-an-exclamation-mark-appears-on-your-galaxy-fit-screen/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-google-play-store-will-not-load-or-download-apps/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-gps-is-not-working-properly-on-galaxy-watch-active2/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-the-audio-quality-is-poor-from-galaxy-watch-active2-to-bluetooth-headphones/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-the-battery-of-my-new-phone-seems-to-be-draining-faster/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-the-location-information-is-inaccurate-on-my-smartphone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-the-screen-on-your-device-is-flickering/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-your-galaxy-phone-wont-power-on-properly/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-your-galaxy-phones-touch-screen-doesnt-work-properly/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-if-your-phone-is-not-charging/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/what-to-do-when-bluetooth-or-wi-fi-connection-is-unstable-on-my-galaxy-z-flip/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/where-can-i-find-downloaded-files-on-my-samsung-galaxy-smartphone/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/where-can-i-find-the-google-play-store-on-my-samsung-galaxy-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/where-is-the-apps-button-on-my-home-screen-how-do-i-find-all-my-apps/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/mobile-devices/which-features-are-available-in-the-ar-zone-in-the-galaxy-z-flip/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/model/QE65Q9FNATXXU/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/model/SM-A505FZKSBTU/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/model/SM-A715FZKUBTU/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/model/SM-G935FZKABTU/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/model/SM-G960FZAABTU/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/model/SM-R800NZSABTU/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/model/UE55NU7100KXXU/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/newsalert/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/repair-guides-spare-parts/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/repair/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/samsung-flow/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/service-centre/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/side-sync/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/smart-switch/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tips-to-use-galaxy-z-flip/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tips-to-use-smart-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-do-i-manage-apps-on-my-smart-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-do-i-run-a-picture-test-self-diagnosis-on-my-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-do-i-set-up-the-one-connect-box/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-do-i-update-the-software-on-my-samsung-smart-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-should-i-clean-my-tv-screen/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-connect-a-soundbar-to-the-tv-using-bluetooth/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-connect-external-audio-using-an-optical-cable/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-register-your-samsung-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-set-the-tv-audio-format/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-troubleshoot-apps-that-are-not-working-on-the-samsung-smart-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-troubleshoot-internet-connectivity-for-samsung-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-troubleshoot-the-samsung-tv-that-keeps-turning-off-by-itself/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-troubleshoot-the-samsung-tv-that-keeps-turning-on-by-itself/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-troubleshoot-the-samsung-tv-that-will-not-turn-on/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-troubleshoot-using-dts/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-update-a-samsung-tv-via-usb/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-use-ambient-mode-on-samsung-qled-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-use-dolby-atmos-with-your-samsung-soundbar/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-use-hdmi-arc-on-samsung-smart-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-use-samsung-remote-support/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-use-the-device-care-on-my-samsung-smart-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-use-the-intelligent-mode-of-samsung-qled-tvs/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-use-the-remote-access-on-your-samsung-smart-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/how-to-watch-disney-plus-on-samsung-smart-tvs/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/meet-innovative-new-features-of-2020-model/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/my-tv-remote-isnt-working/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/my-tv-screen-has-been-smashed-or-cracked-where-can-i-get-it-repaired/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/what-is-screen-mirroring-and-how-do-i-use-it-with-my-samsung-tv-and-samsung-mobile-device/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/what-is-screen-mirroring-and-how-do-i-use-it-with-my-samsung-tv/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/what-is-smart-hub/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/tv-audio-video/why-does-my-tv-screen-dim-or-brighten-by-itself/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/useful-guide-for-home-appliances/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/useful-guide-to-use-galaxy-s20-series/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/useful-tips-for-galaxy/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/windows10-update/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/your-service/main/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/your-service/register-product/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/your-service/repair-appointment/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  },
+  {
+   "url": "https://www.samsung.com/uk/support/your-service/track-repair/",
+   "country": "uk",
+   "section": "support",
+   "lastmod": "2026-12-19T16:01:00+09:00",
+   "previous": "2026-12-18T16:01:00+09:00"
+  }
+ ],
+ "removed_pages": [
+  {
+   "url": "https://www.samsung.com/at/support/model/RB38C7AGWS9/EF/",
+   "country": "at",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/co/support/model/AJ026TNNDKH/EA/",
+   "country": "co",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/co/support/model/AJ035TNNDKH/EA/",
+   "country": "co",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/co/support/tv-audio-video/blu-ray-bd-j5900-how-to-enable-uhd-output-resolution/",
+   "country": "co",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/co/support/tv-audio-video/samsung-tv-led-un40f6100-how-to-edit-or-change-the-number-of-the-channel/",
+   "country": "co",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/de/support/model/RB34C7B5CAP/EF/",
+   "country": "de",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/de/support/model/RB38C7AGWS9/EF/",
+   "country": "de",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/dk/support/model/RB38C7AGWS9/EF/",
+   "country": "dk",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/ee/support/model/RB38C7AGWS9/EF/",
+   "country": "ee",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/fi/support/model/RB38C7AGWS9/EF/",
+   "country": "fi",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/lt/support/model/RB38C7AGWS9/EF/",
+   "country": "lt",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/lv/support/model/RB38C7AGWS9/EF/",
+   "country": "lv",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/no/support/model/RB38C7AGWS9/EF/",
+   "country": "no",
+   "section": "support"
+  },
+  {
+   "url": "https://www.samsung.com/se/support/model/RB38C7AGWS9/EF/",
+   "country": "se",
+   "section": "support"
+  }
+ ],
+ "new_images": []
+}
