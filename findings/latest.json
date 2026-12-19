@@ -1,97 +1,97 @@
 {
  "summary": {
   "site": "google-store",
-  "run": 20,
-  "started_at": "2026-12-18T22:26:18+00:00",
-  "finished_at": "2026-12-18T22:27:08+00:00",
+  "run": 21,
+  "started_at": "2026-12-19T05:43:49+00:00",
+  "finished_at": "2026-12-19T05:44:26+00:00",
   "baseline": false,
   "countries": 35,
-  "pages_in_sitemaps": 9688,
-  "pages_opened": 245,
-  "requests": 282,
-  "megabytes": 591.1,
+  "pages_in_sitemaps": 9686,
+  "pages_opened": 272,
+  "requests": 309,
+  "megabytes": 664.1,
   "failed_requests": 0,
   "counts": {
    "new_pages": 0,
-   "changed_pages": 10,
+   "changed_pages": 37,
    "removed_pages": 0,
-   "new_images": 5
+   "new_images": 0
   },
   "by_country": {
    "at": {
     "pages": 293,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "au": {
     "pages": 432,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "be": {
     "pages": 548,
     "new": 0,
-    "changed": 0,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "ca": {
     "pages": 842,
     "new": 0,
-    "changed": 0,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "ch": {
     "pages": 582,
     "new": 0,
-    "changed": 0,
+    "changed": 2,
     "removed": 0,
     "complete": true
    },
    "cz": {
     "pages": 157,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "de": {
     "pages": 441,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "dk": {
     "pages": 308,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "ee": {
     "pages": 45,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "es": {
     "pages": 313,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "fi": {
     "pages": 247,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -112,77 +112,77 @@
    "hu": {
     "pages": 46,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "ie": {
     "pages": 313,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "in": {
     "pages": 157,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "it": {
     "pages": 310,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "jp": {
     "pages": 619,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "lt": {
     "pages": 45,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "lv": {
     "pages": 45,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "mx": {
     "pages": 57,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "my": {
     "pages": 53,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "nl": {
     "pages": 310,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "no": {
     "pages": 306,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -196,7 +196,7 @@
    "pl": {
     "pages": 158,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
@@ -210,56 +210,56 @@
    "pt": {
     "pages": 195,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "ro": {
     "pages": 45,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "se": {
     "pages": 308,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "sg": {
     "pages": 308,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "si": {
     "pages": 46,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "sk": {
     "pages": 45,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "tw": {
-    "pages": 320,
+    "pages": 318,
     "new": 0,
-    "changed": 0,
+    "changed": 1,
     "removed": 0,
     "complete": true
    },
    "us": {
     "pages": 809,
     "new": 0,
-    "changed": 8,
+    "changed": 2,
     "removed": 0,
     "complete": true
    }
@@ -268,102 +268,265 @@
  "new_pages": [],
  "changed_pages": [
   {
-   "url": "https://store.google.com/fr/magazine/indoor-nest-camera?hl=fr",
+   "url": "https://store.google.com/at/product/pixel_watch_5?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/au/product/pixel_watch_5?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/be/product/pixel_watch_5?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/be/product/pixel_watch_5?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/ca/product/pixel_watch_5?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/ca/product/pixel_watch_5?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/ch/product/pixel_watch_5?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/ch/product/pixel_watch_5?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/cz/product/pixel_watch_5?hl=cs",
+   "country": "cz",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/de/product/pixel_watch_5?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/dk/product/pixel_watch_5?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/ee/product/pixel_watch_5?hl=et",
+   "country": "ee",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/es/product/pixel_watch_5?hl=es",
+   "country": "es",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/fi/product/pixel_watch_5?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/fr/product/pixel_watch_5?hl=fr",
    "country": "fr",
-   "section": "magazine",
+   "section": "product",
    "lastmod": "2026-12-18",
-   "previous": "2026-04-16"
+   "previous": "2026-12-15"
   },
   {
-   "url": "https://store.google.com/gb/magazine/indoor-nest-camera?hl=en-GB",
+   "url": "https://store.google.com/gb/product/pixel_watch_5?hl=en-GB",
    "country": "gb",
-   "section": "magazine",
+   "section": "product",
    "lastmod": "2026-12-18",
-   "previous": "2026-04-16"
+   "previous": "2026-12-15"
   },
   {
-   "url": "https://store.google.com/us/magazine/google-health?hl=en-US",
+   "url": "https://store.google.com/hu/product/pixel_watch_5?hl=hu",
+   "country": "hu",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/ie/product/pixel_watch_5?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/in/product/pixel_watch_5?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/it/product/pixel_watch_5?hl=it",
+   "country": "it",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/jp/product/pixel_watch_5?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/lt/product/pixel_watch_5?hl=lt",
+   "country": "lt",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/lv/product/pixel_watch_5?hl=lv",
+   "country": "lv",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/mx/product/pixel_watch_5?hl=es-419",
+   "country": "mx",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/my/product/pixel_watch_5?hl=en-GB",
+   "country": "my",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/nl/product/pixel_watch_5?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/no/product/pixel_watch_5?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/pl/product/pixel_watch_5?hl=pl",
+   "country": "pl",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/pt/product/pixel_watch_5?hl=pt-PT",
+   "country": "pt",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/ro/product/pixel_watch_5?hl=ro",
+   "country": "ro",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/se/product/pixel_watch_5?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/sg/product/pixel_watch_5?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/si/product/pixel_watch_5?hl=sl",
+   "country": "si",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/sk/product/pixel_watch_5?hl=sk",
+   "country": "sk",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/tw/product/pixel_watch_5?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-18",
+   "previous": "2026-12-15"
+  },
+  {
+   "url": "https://store.google.com/us/magazine/google-pixel-10a-product-environmental-report?hl=en-US",
    "country": "us",
    "section": "magazine",
    "lastmod": "2026-12-18",
    "previous": "2026-12-01"
   },
   {
-   "url": "https://store.google.com/us/magazine/google-home-premium-features?hl=en-US",
-   "country": "us",
-   "section": "magazine",
-   "lastmod": "2026-12-18",
-   "previous": "2026-06-30"
-  },
-  {
-   "url": "https://store.google.com/us/magazine/indoor-nest-camera?hl=en-US",
-   "country": "us",
-   "section": "magazine",
-   "lastmod": "2026-12-18",
-   "previous": "2026-04-16"
-  },
-  {
-   "url": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US",
-   "country": "us",
-   "section": "magazine",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-10"
-  },
-  {
-   "url": "https://store.google.com/us/magazine/smart-home-for-renters?hl=en-US",
-   "country": "us",
-   "section": "magazine",
-   "lastmod": "2026-12-18",
-   "previous": "2026-10-06"
-  },
-  {
-   "url": "https://store.google.com/us/product/acer_googlebook?hl=en-US",
+   "url": "https://store.google.com/us/product/pixel_watch_5?hl=en-US",
    "country": "us",
    "section": "product",
    "lastmod": "2026-12-18",
-   "previous": "2026-12-16"
-  },
-  {
-   "url": "https://store.google.com/us/product/lenovo_googlebook?hl=en-US",
-   "country": "us",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-16"
-  },
-  {
-   "url": "https://store.google.com/us/product/xps_googlebook?hl=en-US",
-   "country": "us",
-   "section": "product",
-   "lastmod": "2026-12-18",
-   "previous": "2026-12-16"
+   "previous": "2026-12-15"
   }
  ],
  "removed_pages": [],
- "new_images": [
-  {
-   "url": "https://lh3.googleusercontent.com/29EVwJxjcyITwreffcSc515htFH9DNqNVrS_WKaaiCwp8Z69ED3ycKZNLfj3xrbfWMzpRj3V7MIfQoamyFiuHm4xKwC8WTqkjA5T",
-   "country": "us",
-   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
-  },
-  {
-   "url": "https://lh3.googleusercontent.com/45KuJBISy6gE6OMuC2qJn4nYJYPjYSKtVxk0TKnSp9OxiKyqAVauW1rYERKTy2l9iWxhYE_0c5vYCVVXNEIn6jWpIy4eBkEJA35m",
-   "country": "us",
-   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
-  },
-  {
-   "url": "https://lh3.googleusercontent.com/EC6hD8BiuSkK93ximjfehZQFap9bz8pHjSZs0t1sw-vfi9lTVdgZDHFFuZVobb7GtesgjZcCR7NVOPal_yAaX2UW3Bbnngn1HEp9",
-   "country": "us",
-   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
-  },
-  {
-   "url": "https://lh3.googleusercontent.com/Q4rr_fvF6E6DlWcG0jSbDz_P0ozqHrhSRTaLDOS3dmcN5P8tC3wwVs1OORJqll5L1xvgGhW_G9uRsoAC8o7gZL7v6lyaqQFx2D0",
-   "country": "us",
-   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
-  },
-  {
-   "url": "https://lh3.googleusercontent.com/n8oqop04da1Hs3n-mFGvZYJZC0XFQ4q0G9m4A4f233kI-CmNQAyjIZgwS1YsM0PBEKt7KABnXrlvnBah5m8SaME6dX-lzOrFzU0",
-   "country": "us",
-   "page": "https://store.google.com/us/magazine/smart-home-climate-control?hl=en-US"
-  }
- ]
+ "new_images": []
 }
