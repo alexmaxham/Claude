@@ -1,0 +1,2487 @@
+{
+ "summary": {
+  "site": "apple",
+  "run": 28,
+  "started_at": "2026-12-20T12:55:48+00:00",
+  "finished_at": "2026-12-20T12:58:41+00:00",
+  "baseline": false,
+  "countries": 108,
+  "pages_in_sitemaps": 398038,
+  "pages_opened": 289,
+  "requests": 1340,
+  "megabytes": 3160.5,
+  "failed_requests": 5,
+  "counts": {
+   "new_pages": 153,
+   "changed_pages": 0,
+   "removed_pages": 1,
+   "new_images": 92
+  },
+  "by_country": {
+   "ae": {
+    "pages": 8265,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20407,
+    "new_sitemap_images": 0
+   },
+   "ae-ar": {
+    "pages": 234,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 10891,
+    "new_sitemap_images": 0
+   },
+   "am": {
+    "pages": 150,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4312,
+    "new_sitemap_images": 0
+   },
+   "at": {
+    "pages": 10135,
+    "new": 32,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25413,
+    "new_sitemap_images": 0
+   },
+   "au": {
+    "pages": 5504,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29256,
+    "new_sitemap_images": 0
+   },
+   "az": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "befr": {
+    "pages": 9570,
+    "new": 14,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24466,
+    "new_sitemap_images": 0
+   },
+   "benl": {
+    "pages": 9947,
+    "new": 14,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25945,
+    "new_sitemap_images": 0
+   },
+   "bg": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4362,
+    "new_sitemap_images": 0
+   },
+   "bh": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4541,
+    "new_sitemap_images": 0
+   },
+   "bh-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7080,
+    "new_sitemap_images": 0
+   },
+   "br": {
+    "pages": 7536,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22516,
+    "new_sitemap_images": 0
+   },
+   "bw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2061,
+    "new_sitemap_images": 0
+   },
+   "ca": {
+    "pages": 11795,
+    "new": 8,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 31445,
+    "new_sitemap_images": 0
+   },
+   "cf": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2817,
+    "new_sitemap_images": 0
+   },
+   "chde": {
+    "pages": 11534,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28493,
+    "new_sitemap_images": 0
+   },
+   "chfr": {
+    "pages": 5847,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28922,
+    "new_sitemap_images": 0
+   },
+   "ci": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "cl": {
+    "pages": 4294,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23494,
+    "new_sitemap_images": 0
+   },
+   "cm": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "co": {
+    "pages": 351,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12762,
+    "new_sitemap_images": 0
+   },
+   "cz": {
+    "pages": 4443,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19432,
+    "new_sitemap_images": 0
+   },
+   "de": {
+    "pages": 11746,
+    "new": 32,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 33192,
+    "new_sitemap_images": 0
+   },
+   "dk": {
+    "pages": 10198,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20671,
+    "new_sitemap_images": 0
+   },
+   "ee": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4367,
+    "new_sitemap_images": 0
+   },
+   "eg": {
+    "pages": 135,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4988,
+    "new_sitemap_images": 0
+   },
+   "eg-ar": {
+    "pages": 109,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8065,
+    "new_sitemap_images": 0
+   },
+   "es": {
+    "pages": 4564,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29376,
+    "new_sitemap_images": 0
+   },
+   "fi": {
+    "pages": 4669,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18998,
+    "new_sitemap_images": 0
+   },
+   "fr": {
+    "pages": 11365,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28944,
+    "new_sitemap_images": 0
+   },
+   "ge": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "gn": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gq": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gr": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4761,
+    "new_sitemap_images": 0
+   },
+   "gw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "hk": {
+    "pages": 9912,
+    "new": 0,
+    "changed": 0,
+    "removed": 1,
+    "complete": true,
+    "sitemap_images": 27038,
+    "new_sitemap_images": 0
+   },
+   "hk-zh": {
+    "pages": 6244,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 17577,
+    "new_sitemap_images": 0
+   },
+   "hr": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4732,
+    "new_sitemap_images": 0
+   },
+   "hu": {
+    "pages": 8496,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19228,
+    "new_sitemap_images": 0
+   },
+   "id": {
+    "pages": 362,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11332,
+    "new_sitemap_images": 0
+   },
+   "ie": {
+    "pages": 9632,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25075,
+    "new_sitemap_images": 0
+   },
+   "il": {
+    "pages": 87,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2832,
+    "new_sitemap_images": 0
+   },
+   "in": {
+    "pages": 6530,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20198,
+    "new_sitemap_images": 0
+   },
+   "it": {
+    "pages": 9854,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27387,
+    "new_sitemap_images": 0
+   },
+   "jo": {
+    "pages": 132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5100,
+    "new_sitemap_images": 0
+   },
+   "jo-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8165,
+    "new_sitemap_images": 0
+   },
+   "jp": {
+    "pages": 5901,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 30861,
+    "new_sitemap_images": 0
+   },
+   "ke": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "kg": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "kr": {
+    "pages": 10303,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24156,
+    "new_sitemap_images": 0
+   },
+   "kw": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5062,
+    "new_sitemap_images": 0
+   },
+   "kw-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8140,
+    "new_sitemap_images": 0
+   },
+   "kz": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "la": {
+    "pages": 372,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12269,
+    "new_sitemap_images": 0
+   },
+   "lae": {
+    "pages": 339,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11869,
+    "new_sitemap_images": 0
+   },
+   "li": {
+    "pages": 75,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3076,
+    "new_sitemap_images": 0
+   },
+   "lt": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4393,
+    "new_sitemap_images": 0
+   },
+   "lu": {
+    "pages": 8904,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18870,
+    "new_sitemap_images": 0
+   },
+   "lv": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4364,
+    "new_sitemap_images": 0
+   },
+   "ma": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "md": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "me": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2635,
+    "new_sitemap_images": 0
+   },
+   "mg": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mk": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ml": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mo": {
+    "pages": 296,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8694,
+    "new_sitemap_images": 0
+   },
+   "mt": {
+    "pages": 82,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2661,
+    "new_sitemap_images": 0
+   },
+   "mu": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mx": {
+    "pages": 9232,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28525,
+    "new_sitemap_images": 0
+   },
+   "my": {
+    "pages": 9466,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26850,
+    "new_sitemap_images": 0
+   },
+   "mz": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ne": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "ng": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2377,
+    "new_sitemap_images": 0
+   },
+   "nl": {
+    "pages": 11146,
+    "new": 27,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26850,
+    "new_sitemap_images": 0
+   },
+   "no": {
+    "pages": 9788,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25842,
+    "new_sitemap_images": 0
+   },
+   "nz": {
+    "pages": 11034,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27599,
+    "new_sitemap_images": 0
+   },
+   "om": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5045,
+    "new_sitemap_images": 0
+   },
+   "om-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8131,
+    "new_sitemap_images": 0
+   },
+   "ph": {
+    "pages": 8155,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20135,
+    "new_sitemap_images": 0
+   },
+   "pl": {
+    "pages": 10325,
+    "new": 5,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 21584,
+    "new_sitemap_images": 0
+   },
+   "pt": {
+    "pages": 10133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20772,
+    "new_sitemap_images": 0
+   },
+   "qa": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5103,
+    "new_sitemap_images": 0
+   },
+   "qa-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8189,
+    "new_sitemap_images": 0
+   },
+   "ro": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4646,
+    "new_sitemap_images": 0
+   },
+   "ru": {
+    "pages": 0,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sa": {
+    "pages": 7073,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20938,
+    "new_sitemap_images": 0
+   },
+   "sa-ar": {
+    "pages": 7384,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25084,
+    "new_sitemap_images": 0
+   },
+   "se": {
+    "pages": 4927,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 27868,
+    "new_sitemap_images": 0
+   },
+   "sg": {
+    "pages": 11038,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 34084,
+    "new_sitemap_images": 0
+   },
+   "si": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4341,
+    "new_sitemap_images": 0
+   },
+   "sk": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4698,
+    "new_sitemap_images": 0
+   },
+   "sn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "th": {
+    "pages": 9589,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22014,
+    "new_sitemap_images": 0
+   },
+   "th-en": {
+    "pages": 9140,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9574,
+    "new_sitemap_images": 0
+   },
+   "tj": {
+    "pages": 147,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4913,
+    "new_sitemap_images": 0
+   },
+   "tm": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "tn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "tr": {
+    "pages": 2790,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20162,
+    "new_sitemap_images": 0
+   },
+   "tw": {
+    "pages": 9309,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25084,
+    "new_sitemap_images": 0
+   },
+   "ua": {
+    "pages": 115,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4614,
+    "new_sitemap_images": 0
+   },
+   "ug": {
+    "pages": 51,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "uk": {
+    "pages": 6136,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 33193,
+    "new_sitemap_images": 0
+   },
+   "us": {
+    "pages": 15950,
+    "new": 8,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 45879,
+    "new_sitemap_images": 0
+   },
+   "us-es": {
+    "pages": 404,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13472,
+    "new_sitemap_images": 0
+   },
+   "uz": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "vn": {
+    "pages": 8484,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18703,
+    "new_sitemap_images": 0
+   },
+   "xf": {
+    "pages": 11339,
+    "new": 8,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 16067,
+    "new_sitemap_images": 0
+   },
+   "za": {
+    "pages": 284,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5532,
+    "new_sitemap_images": 0
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://www.apple.com/at/shop/product/fc7a4d/a/refurbished-15-inch-macbook-air-mit-apple-m4-chip-10%E2%80%91core-cpu-und-10%E2%80%91core-gpu-himmelblau",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdew4d/a/refurbished-homepod-2-generation-mitternacht",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdh74d/a",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdha4d/a",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fdv94d/a",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/ffel4fd/a/Standardglas-neigungs%E2%80%91und-h%C3%B6henverstellbarer-Standfu%C3%9F",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fhfc4d/a/refurbished-macbook-neo-apple-a18-pro-chip-mit-touch-id-silber",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fhfg4d/a/refurbished-macbook-neo-apple-a18-pro-chip-mit-touch-id-indigo",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fwwc3qf/a/Refurbished-Apple-Watch-Series-10-GPS-42-mm-Aluminiumgeh%C3%A4use-Silber-M-L-Sportarmband-Denim",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fye73zd/a/refurbished-iphone-16-128-gb-schwarz-ohne-vertrag",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fyer3zd/a/refurbished-iphone-16-512-gb-ultramarin-ohne-vertrag",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fynw3zd/a/refurbished-iphone-16-pro-1-tb-titan-w%C3%BCstensand-ohne-vertrag",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fyx03zd/a/refurbished-iphone-16-pro-max-512-gb-titan-schwarz-ohne-vertrag",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1e51d/a/refurbished-24-zoll-imac-mit-apple-m4-chip-8%E2%80%91core-cpu-und-8%E2%80%91core-gpu-blau",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1l02d/a",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/accessories/homepod",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/homepod/mitternacht",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/iphone/128-gb-schwarz",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/iphone/512-gb-titan-schwarz",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/iphone/512-gb-ultramarin",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/iphone/titan-w%C3%BCstensand-iphone-16-pro",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/256-gb-15-zoll",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/256-gb-himmelblau",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/512-gb-32-gb",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/512-gb-indigo",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/indigo",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/indigo-13-zoll",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/indigo-2026",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/indigo-8-gb",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/indigo-macbook-neo",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/silber-8-gb",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/silber-macbook-neo",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/shop/product/fep64x/a/Refurbished-Apple-Watch-SE-3-GPSCellular-40-mm-Starlight-Aluminium-Case-with-S-M-Starlight-Sport-Band",
+   "country": "au",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fdvh4fn/a",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/ffel4fd/a/verre-standard-support-%C3%A0-inclinaison-et-hauteur-r%C3%A9glables",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fwwc3qf/a/Apple-Watch-Series-10-GPS-reconditionn%C3%A9e-Bo%C3%AEtier-en-aluminium-argent-de-42-mm-Bracelet-Sport-denim-M-L",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fye73zd/a/iphone-16-128go-reconditionn%C3%A9-noir-d%C3%A9verrouill%C3%A9",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fyer3zd/a/iphone-16-512go-reconditionn%C3%A9-outremer-d%C3%A9verrouill%C3%A9",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fynw3zd/a/iphone-16-pro-1-to-reconditionn%C3%A9-titane-sable-sans-abonnement",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fyx03zd/a/iphone-16-pro-max-512-go-reconditionn%C3%A9-titane-noir-sans-abonnement",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/iphone/128-go-noir",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/iphone/512-go-outremer",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/iphone/512-go-titane-noir",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/iphone/titane-sable-iphone-16-pro",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/mac/512-go-minuit",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/mac/minuit-15-pouces",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/mac/minuit-2026",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fdvh4fn/a",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/ffel4fd/a/standaardglas-in-hoek-en-hoogte-verstelbare-standaard",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fwwc3qf/a/Refurbished-Apple-Watch-Series-10-GPS-%E2%80%A2-42%E2%80%90mm-kast-van-zilverkleurig-aluminium-%E2%80%A2-Denim-sportbandje-M-L",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fye73zd/a/refurbished-iphone-16-128gb-zwart-zonder-abonnement",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fyer3zd/a/refurbished-iphone-16-512gb-ultramarijn-zonder-abonnement",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fynw3zd/a/refurbished-iphone-16-pro-1-tb-desert-titanium-zonder-abonnement",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fyx03zd/a/refurbished-iphone-16-pro-max-512-gb-zwart-titanium-zonder-abonnement",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/iphone/128-gb-zwart",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/iphone/512-gb-ultramarijn",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/iphone/512-gb-zwart-titanium",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/iphone/desert-titanium-iphone-16-pro",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/mac/512-gb-middernacht",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/mac/middernacht-15-inch",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/mac/middernacht-2026",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fhfa4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-silver",
+   "country": "ca",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/product/fhfh4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-blush",
+   "country": "ca",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/256gb-blush",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/blush",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/blush-13-inch",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/blush-2026",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/blush-8gb",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ca/shop/refurbished/mac/blush-macbook-neo",
+   "country": "ca",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fwwc3qf/a/Refurbished-Apple-Watch-Series-10-GPS-42-mm-Aluminiumgeh%C3%A4use-Silber-M-L-Sportarmband-Denim",
+   "country": "chde",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fwwc3qf/a/Apple-Watch-Series-10-GPS-reconditionn%C3%A9e-Bo%C3%AEtier-en-aluminium-argent-de-42-mm-Bracelet-Sport-denim-M-L",
+   "country": "chfr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fc7a4d/a/refurbished-15-inch-macbook-air-mit-apple-m4-chip-10%E2%80%91core-cpu-und-10%E2%80%91core-gpu-himmelblau",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdew4d/a/refurbished-homepod-2-generation-mitternacht",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdh74d/a",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdha4d/a",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fdv94d/a",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/ffel4fd/a/Standardglas-neigungs%E2%80%91und-h%C3%B6henverstellbarer-Standfu%C3%9F",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fhfc4d/a/refurbished-macbook-neo-apple-a18-pro-chip-mit-touch-id-silber",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fhfg4d/a/refurbished-macbook-neo-apple-a18-pro-chip-mit-touch-id-indigo",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fwwc3qf/a/Refurbished-Apple-Watch-Series-10-GPS-42-mm-Aluminiumgeh%C3%A4use-Silber-M-L-Sportarmband-Denim",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fye73zd/a/refurbished-iphone-16-128-gb-schwarz-ohne-vertrag",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fyer3zd/a/refurbished-iphone-16-512-gb-ultramarin-ohne-vertrag",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fynw3zd/a/refurbished-iphone-16-pro-1-tb-titan-w%C3%BCstensand-ohne-vertrag",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fyx03zd/a/refurbished-iphone-16-pro-max-512-gb-titan-schwarz-ohne-vertrag",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1e51d/a/refurbished-24-zoll-imac-mit-apple-m4-chip-8%E2%80%91core-cpu-und-8%E2%80%91core-gpu-blau",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1l02d/a",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/accessories/homepod",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/homepod/mitternacht",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/iphone/128-gb-schwarz",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/iphone/512-gb-titan-schwarz",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/iphone/512-gb-ultramarin",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/iphone/titan-w%C3%BCstensand-iphone-16-pro",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/256-gb-15-zoll",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/256-gb-himmelblau",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/512-gb-32-gb",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/512-gb-indigo",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/indigo",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/indigo-13-zoll",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/indigo-2026",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/indigo-8-gb",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/indigo-macbook-neo",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/silber-8-gb",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/silber-macbook-neo",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fdh74n/a",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fdhe4n/a",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fdvq4n/a",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/ffel4fd/a/standaardglas-in-hoek-en-hoogte-verstelbare-standaard",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fw1l3n/a/refurbished-15-inch-macbook-air-apple-m4-chip-met-10%E2%80%91core-cpu-en-10%E2%80%91core-gpu-middernacht",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fwwc3qf/a/Refurbished-Apple-Watch-Series-10-GPS-%E2%80%A2-42%E2%80%90mm-kast-van-zilverkleurig-aluminium-%E2%80%A2-Denim-sportbandje-M-L",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fx2u3n/a/Refurbished-16%E2%80%91inch-MacBook-Pro-Apple-M4-Pro-chip-met-14%E2%80%91core-CPU-en-20%E2%80%91core-GPU-Zilver",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fye73zd/a/refurbished-iphone-16-128gb-zwart-zonder-abonnement",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fyer3zd/a/refurbished-iphone-16-512gb-ultramarijn-zonder-abonnement",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fynw3zd/a/refurbished-iphone-16-pro-1-tb-desert-titanium-zonder-abonnement",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fyx03zd/a/refurbished-iphone-16-pro-max-512-gb-zwart-titanium-zonder-abonnement",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/g1kn2n/a/refurbished-14%E2%80%91inch-macbook-pro-apple-m5-chip-met-10%E2%80%91core-cpu-en-10%E2%80%91core-gpu-zilver",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/iphone/128-gb-zwart",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/iphone/512-gb-ultramarijn",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/iphone/512-gb-zwart-titanium",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/iphone/desert-titanium-iphone-16-pro",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/1-tb-32-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/14-inch-32-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/2025-32-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-15-inch",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-2025",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-macbook-air",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/256-gb-middernacht",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/512-gb-48-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/macbook-pro-32-gb",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/middernacht-2026",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/mac/zilver-macbook-air",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red",
+   "country": "nz",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/product/fep64x/a/Refurbished-Apple-Watch-SE-3-GPSCellular-40-mm-Starlight-Aluminium-Case-with-S-M-Starlight-Sport-Band",
+   "country": "nz",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/product/fw123ze/a/odnowiony-13-calowy-macbook-air-z-czipem-apple-m4-10%E2%80%91rdzeniowym-cpu-i-8%E2%80%91rdzeniowym-gpu-p%C3%B3%C5%82noc",
+   "country": "pl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/refurbished/mac/256-gb-2025",
+   "country": "pl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/refurbished/mac/256-gb-macbook-air",
+   "country": "pl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/refurbished/mac/256-gb-p%C3%B3%C5%82noc",
+   "country": "pl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/refurbished/mac/p%C3%B3%C5%82noc-2025",
+   "country": "pl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fhfa4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-silver",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/product/fhfh4ll/a/refurbished-macbook-neo-apple-a18-pro-chip-blush",
+   "country": "us",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/256gb-blush",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/blush",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/blush-13-inch",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/blush-2026",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/blush-8gb",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/shop/refurbished/mac/blush-macbook-neo",
+   "country": "us",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fhfa4ll/a/macbook-neo-remis-%C3%A0-neuf-%C3%A0-puce-a18-pro-d&apos;apple-argent",
+   "country": "xf",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/product/fhfh4ll/a/macbook-neo-remis-%C3%A0-neuf-%C3%A0-puce-a18-pro-d&apos;apple-rose-pastel",
+   "country": "xf",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/256-go-gris-p%C3%A2le-ros%C3%A9",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/gris-p%C3%A2le-ros%C3%A9",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/gris-p%C3%A2le-ros%C3%A9-13-po",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/gris-p%C3%A2le-ros%C3%A9-2026",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/gris-p%C3%A2le-ros%C3%A9-8-go",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/xf/shop/refurbished/mac/gris-p%C3%A2le-ros%C3%A9-macbook-neo",
+   "country": "xf",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  }
+ ],
+ "changed_pages": [],
+ "removed_pages": [
+  {
+   "url": "https://www.apple.com/hk/shop/iphone/accessories/chargers-adapters/purple",
+   "country": "hk",
+   "section": "shop"
+  }
+ ],
+ "new_images": [
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HS9E2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HS9F2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HS9G2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HS9H2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HS9K2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HS9L2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HS9M2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HS9P2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSAQ2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSAR2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSAS2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSAT2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSAW2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSAX2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSAY2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSB12_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSB22_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSB42_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSB52_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSBK2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSJE2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSJF2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSJG2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSK12_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQ42_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQ52_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQ62_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQ72_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQ82_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQ92_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQA2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQB2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQN2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQP2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQQ2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQR2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQS2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQT2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQU2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQV2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQW2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQX2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQY2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSQZ2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR02_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR12_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR22_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR32_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR52_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR62_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR72_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR82_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSR92_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRB2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRC2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRD2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRE2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRF2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRG2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRH2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRJ2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRK2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRL2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRM2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRN2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRP2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRQ2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRR2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRS2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRT2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRU2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSRV2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSA2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSB2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSC2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSD2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSE2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSF2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSG2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSH2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSJ2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSK2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSL2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSM2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSN2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSP2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSQ2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSR2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSS2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSST2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSU2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSSV2_SW_COLOR",
+   "country": "nz",
+   "page": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/red"
+  }
+ ]
+}
