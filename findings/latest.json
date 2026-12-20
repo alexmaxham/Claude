@@ -1,21 +1,21 @@
 {
  "summary": {
   "site": "apple",
-  "run": 26,
-  "started_at": "2026-12-19T21:46:16+00:00",
-  "finished_at": "2026-12-19T21:50:20+00:00",
+  "run": 27,
+  "started_at": "2026-12-20T05:45:13+00:00",
+  "finished_at": "2026-12-20T05:48:12+00:00",
   "baseline": false,
   "countries": 108,
-  "pages_in_sitemaps": 462301,
-  "pages_opened": 174,
-  "requests": 1109,
-  "megabytes": 3776.4,
-  "failed_requests": 57,
+  "pages_in_sitemaps": 455917,
+  "pages_opened": 162,
+  "requests": 1088,
+  "megabytes": 3683.3,
+  "failed_requests": 8,
   "counts": {
-   "new_pages": 8,
+   "new_pages": 2,
    "changed_pages": 0,
-   "removed_pages": 54,
-   "new_images": 43
+   "removed_pages": 0,
+   "new_images": 15
   },
   "by_country": {
    "ae": {
@@ -82,10 +82,10 @@
     "new_sitemap_images": 0
    },
    "benl": {
-    "pages": 11178,
+    "pages": 5505,
     "new": 0,
     "changed": 0,
-    "removed": 18,
+    "removed": 0,
     "complete": true,
     "sitemap_images": 23846,
     "new_sitemap_images": 0
@@ -119,12 +119,12 @@
    },
    "br": {
     "pages": 7536,
-    "new": 1,
+    "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true,
     "sitemap_images": 22516,
-    "new_sitemap_images": 3
+    "new_sitemap_images": 0
    },
    "bw": {
     "pages": 76,
@@ -142,7 +142,7 @@
     "removed": 0,
     "complete": true,
     "sitemap_images": 27793,
-    "new_sitemap_images": 1
+    "new_sitemap_images": 0
    },
    "cf": {
     "pages": 76,
@@ -182,12 +182,12 @@
    },
    "cl": {
     "pages": 8605,
-    "new": 1,
+    "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true,
     "sitemap_images": 23494,
-    "new_sitemap_images": 5
+    "new_sitemap_images": 0
    },
    "cm": {
     "pages": 77,
@@ -200,12 +200,12 @@
    },
    "co": {
     "pages": 351,
-    "new": 1,
+    "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true,
     "sitemap_images": 12762,
-    "new_sitemap_images": 3
+    "new_sitemap_images": 0
    },
    "cz": {
     "pages": 9803,
@@ -334,7 +334,7 @@
     "new_sitemap_images": 0
    },
    "hk": {
-    "pages": 11146,
+    "pages": 11145,
     "new": 0,
     "changed": 0,
     "removed": 0,
@@ -343,7 +343,7 @@
     "new_sitemap_images": 0
    },
    "hk-zh": {
-    "pages": 10710,
+    "pages": 10708,
     "new": 0,
     "changed": 0,
     "removed": 0,
@@ -364,7 +364,7 @@
     "pages": 9718,
     "new": 0,
     "changed": 0,
-    "removed": 18,
+    "removed": 0,
     "complete": true,
     "sitemap_images": 19232,
     "new_sitemap_images": 0
@@ -433,7 +433,7 @@
     "new_sitemap_images": 0
    },
    "jp": {
-    "pages": 11484,
+    "pages": 5931,
     "new": 0,
     "changed": 0,
     "removed": 0,
@@ -497,21 +497,21 @@
    },
    "la": {
     "pages": 372,
-    "new": 1,
+    "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true,
     "sitemap_images": 12269,
-    "new_sitemap_images": 3
+    "new_sitemap_images": 0
    },
    "lae": {
     "pages": 339,
-    "new": 1,
+    "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true,
     "sitemap_images": 11869,
-    "new_sitemap_images": 1
+    "new_sitemap_images": 0
    },
    "li": {
     "pages": 75,
@@ -632,12 +632,12 @@
    },
    "mx": {
     "pages": 9277,
-    "new": 1,
+    "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true,
     "sitemap_images": 23704,
-    "new_sitemap_images": 9
+    "new_sitemap_images": 0
    },
    "my": {
     "pages": 9486,
@@ -695,7 +695,7 @@
    },
    "nz": {
     "pages": 11057,
-    "new": 2,
+    "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true,
@@ -739,10 +739,10 @@
     "new_sitemap_images": 0
    },
    "pt": {
-    "pages": 10133,
+    "pages": 4648,
     "new": 0,
     "changed": 0,
-    "removed": 18,
+    "removed": 0,
     "complete": true,
     "sitemap_images": 20762,
     "new_sitemap_images": 0
@@ -800,8 +800,8 @@
     "new_sitemap_images": 0
    },
    "se": {
-    "pages": 4936,
-    "new": 0,
+    "pages": 10621,
+    "new": 2,
     "changed": 0,
     "removed": 0,
     "complete": true,
@@ -809,7 +809,7 @@
     "new_sitemap_images": 0
    },
    "sg": {
-    "pages": 6399,
+    "pages": 11456,
     "new": 0,
     "changed": 0,
     "removed": 0,
@@ -845,16 +845,16 @@
     "new_sitemap_images": 0
    },
    "th": {
-    "pages": 9588,
+    "pages": 9589,
     "new": 0,
     "changed": 0,
     "removed": 0,
     "complete": true,
     "sitemap_images": 22014,
-    "new_sitemap_images": 3
+    "new_sitemap_images": 0
    },
    "th-en": {
-    "pages": 9137,
+    "pages": 9140,
     "new": 0,
     "changed": 0,
     "removed": 0,
@@ -935,7 +935,7 @@
     "new_sitemap_images": 0
    },
    "us": {
-    "pages": 16003,
+    "pages": 15587,
     "new": 0,
     "changed": 0,
     "removed": 0,
@@ -992,554 +992,95 @@
  },
  "new_pages": [
   {
-   "url": "https://www.apple.com/br/home/",
-   "country": "br",
-   "section": "site",
-   "lastmod": null
-  },
-  {
-   "url": "https://www.apple.com/cl/home/",
-   "country": "cl",
-   "section": "site",
-   "lastmod": null
-  },
-  {
-   "url": "https://www.apple.com/co/home/",
-   "country": "co",
-   "section": "site",
-   "lastmod": null
-  },
-  {
-   "url": "https://www.apple.com/la/home/",
-   "country": "la",
-   "section": "site",
-   "lastmod": null
-  },
-  {
-   "url": "https://www.apple.com/lae/home/",
-   "country": "lae",
-   "section": "site",
-   "lastmod": null
-  },
-  {
-   "url": "https://www.apple.com/mx/home/",
-   "country": "mx",
-   "section": "site",
-   "lastmod": null
-  },
-  {
-   "url": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/100%25-recycled-polyester",
-   "country": "nz",
+   "url": "https://www.apple.com/se/shop/accessories/all/only-at-apple/100-%25-%C3%A5tervunnen-polyester",
+   "country": "se",
    "section": "shop",
    "lastmod": null
   },
   {
-   "url": "https://www.apple.com/nz/shop/accessories/all/only-at-apple/65%25-recycled-stainless-steel",
-   "country": "nz",
+   "url": "https://www.apple.com/se/shop/accessories/all/only-at-apple/65-%25-%C3%A5tervunnet-rostfritt-st%C3%A5l",
+   "country": "se",
    "section": "shop",
    "lastmod": null
   }
  ],
  "changed_pages": [],
- "removed_pages": [
-  {
-   "url": "https://www.apple.com/be-nl/shop/accessories/all/cases-protection/beats",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/accessories/all/cases-protection/zacht-aanvoelend-tpu",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/accessories/all/magsafe/beats",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/accessories/all/magsafe/zacht-aanvoelend-tpu",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/blauw",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/grijs",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/groen",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-17",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-17-pro",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-17-pro-max",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-17e",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/iphone-air",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/oranje",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/beats/accessories/cases/roze",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/iphone/accessories/cases-protection/beats",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/iphone/accessories/cases-protection/zacht-aanvoelend-tpu",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/iphone/accessories/magsafe/beats",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/be-nl/shop/iphone/accessories/magsafe/zacht-aanvoelend-tpu",
-   "country": "benl",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/accessories/all/cases-protection/beats",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/accessories/all/cases-protection/softtouch-tpu",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/accessories/all/magsafe/beats",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/accessories/all/magsafe/softtouch-tpu",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-17",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-17-pro",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-17-pro-max",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-17e",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/iphone-air",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/k%C3%A9k",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/narancs",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/r%C3%B3zsasz%C3%ADn",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/sz%C3%BCrke",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/beats/accessories/cases/z%C3%B6ld",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/iphone/accessories/cases-protection/beats",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/iphone/accessories/cases-protection/softtouch-tpu",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/iphone/accessories/magsafe/beats",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/hu/shop/iphone/accessories/magsafe/softtouch-tpu",
-   "country": "hu",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/accessories/all/cases-protection/beats",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/accessories/all/cases-protection/poliuretano-softtouch",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/accessories/all/magsafe/beats",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/accessories/all/magsafe/poliuretano-softtouch",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/azul",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/cinzento",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-17",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-17-pro",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-17-pro-max",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-17e",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/iphone-air",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/laranja",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/rosa",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/beats/accessories/cases/verde",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/iphone/accessories/cases-protection/beats",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/iphone/accessories/cases-protection/poliuretano-softtouch",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/iphone/accessories/magsafe/beats",
-   "country": "pt",
-   "section": "shop"
-  },
-  {
-   "url": "https://www.apple.com/pt/shop/iphone/accessories/magsafe/poliuretano-softtouch",
-   "country": "pt",
-   "section": "shop"
-  }
- ],
+ "removed_pages": [],
  "new_images": [
   {
-   "url": "https://www.apple.com/br/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
-   "country": "br",
-   "page": "https://www.apple.com/br/apple-fitness-plus/",
-   "caption": "A tela de um iPhone mostra a aba Fitness+ no app Fitness com um Plano For\u00e7a na Academia e um treino programado"
-  },
-  {
-   "url": "https://www.apple.com/br/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
-   "country": "br",
-   "page": "https://www.apple.com/br/apple-fitness-plus/",
-   "caption": "A tela de um iPhone mostra o app Fitness com um treinador demonstrando o exerc\u00edcio de levantamento terra no Plano For\u00e7a na Academia"
-  },
-  {
-   "url": "https://www.apple.com/br/home/images/overview/select/apple_tv__b1ontvu54hyq_large.jpg",
-   "country": "br",
-   "page": "https://www.apple.com/br/home/"
-  },
-  {
-   "url": "https://www.apple.com/v/home/d/images/overview/accessories/house_badge_shield_half_filled_fill_elevated__bpmmu77gwbo2_large.svg",
-   "country": "br",
-   "page": "https://www.apple.com/br/home/"
-  },
-  {
-   "url": "https://www.apple.com/v/home/d/images/overview/accessories/lightbulb_fill_elevated__cdrfss568pn6_large.svg",
-   "country": "br",
-   "page": "https://www.apple.com/br/home/"
-  },
-  {
-   "url": "https://www.apple.com/v/home/d/images/overview/accessories/thermometer_elevated__ffhg6wd8rpay_large.svg",
-   "country": "br",
-   "page": "https://www.apple.com/br/home/"
-  },
-  {
-   "url": "https://www.apple.com/ca/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
-   "country": "ca",
-   "page": "https://www.apple.com/ca/apple-fitness-plus/",
-   "caption": "iPhone, screen shows Fitness app, trainer demonstrating deadlift exercise during Gym Strength workout"
-  },
-  {
-   "url": "https://www.apple.com/cl/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
-   "country": "cl",
-   "page": "https://www.apple.com/cl/apple-fitness-plus/",
-   "caption": "iPhone, la pantalla muestra la pesta\u00f1a de Fitness+ en la app Fitness con un entrenamiento de Fuerza en Gym y un entrenamiento programado"
-  },
-  {
-   "url": "https://www.apple.com/cl/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
-   "country": "cl",
-   "page": "https://www.apple.com/cl/apple-fitness-plus/",
-   "caption": "iPhone, la pantalla muestra la app Fitness, una entrenadora muestra c\u00f3mo realizar un ejercicio de peso muerto durante un entrenamiento de Fuerza en Gym"
-  },
-  {
-   "url": "https://www.apple.com/cl/tv-home/images/overview/logo_apple_tvplus__bnyxbrzdmtma_large.svg",
-   "country": "cl",
-   "page": "https://www.apple.com/cl/home/"
-  },
-  {
-   "url": "https://www.apple.com/v/tv-home/q/images/chapternav/light/apple_tv_dark__0ptzzvnvlb6i_large.svg",
-   "country": "cl",
-   "page": "https://www.apple.com/cl/home/"
-  },
-  {
-   "url": "https://www.apple.com/v/tv-home/q/images/chapternav/light/apple_tv_light__0ptzzvnvlb6i_large.svg",
-   "country": "cl",
-   "page": "https://www.apple.com/cl/home/"
-  },
-  {
-   "url": "https://www.apple.com/co/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
-   "country": "co",
-   "page": "https://www.apple.com/co/apple-fitness-plus/",
-   "caption": "iPhone, la pantalla muestra la pesta\u00f1a de Fitness+ en la app Fitness con un entrenamiento de Fuerza en Gym y un entrenamiento programado"
-  },
-  {
-   "url": "https://www.apple.com/co/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
-   "country": "co",
-   "page": "https://www.apple.com/co/apple-fitness-plus/",
-   "caption": "iPhone, la pantalla muestra la app Fitness, un entrenador muestra c\u00f3mo realizar un ejercicio de peso muerto durante un entrenamiento de Fuerza en Gym"
-  },
-  {
-   "url": "https://www.apple.com/co/home/images/overview/select/apple_tv__b1ontvu54hyq_large.jpg",
-   "country": "co",
-   "page": "https://www.apple.com/co/home/"
-  },
-  {
-   "url": "https://www.apple.com/la/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
-   "country": "la",
-   "page": "https://www.apple.com/la/apple-fitness-plus/",
-   "caption": "iPhone, la pantalla muestra la pesta\u00f1a de Fitness+ en la app Fitness con un entrenamiento de Fuerza en Gym y un entrenamiento programado"
-  },
-  {
-   "url": "https://www.apple.com/la/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
-   "country": "la",
-   "page": "https://www.apple.com/la/apple-fitness-plus/",
-   "caption": "iPhone, la pantalla muestra la app Fitness, un entrenador muestra c\u00f3mo realizar un ejercicio de peso muerto durante un entrenamiento de Fuerza en Gym"
-  },
-  {
-   "url": "https://www.apple.com/la/home/images/overview/select/apple_tv__b1ontvu54hyq_large.jpg",
-   "country": "la",
-   "page": "https://www.apple.com/la/home/"
-  },
-  {
-   "url": "https://www.apple.com/lae/home/images/overview/select/apple_tv__b1ontvu54hyq_large.jpg",
-   "country": "lae",
-   "page": "https://www.apple.com/lae/home/"
-  },
-  {
-   "url": "https://www.apple.com/mx/apple-fitness-plus/images/overview/fitness_tab__d7jpfdmgxlsi_large.jpg",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/apple-fitness-plus/",
-   "caption": "iPhone, la pantalla muestra la pesta\u00f1a de Fitness+ en la app Fitness con un entrenamiento de Fuerza en Gym y un entrenamiento programado"
-  },
-  {
-   "url": "https://www.apple.com/mx/apple-fitness-plus/images/overview/workout_iphone__dmpgfcag8n8m_large.png",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/apple-fitness-plus/",
-   "caption": "iPhone, la pantalla muestra la app Fitness, una entrenadora muestra c\u00f3mo realizar un ejercicio de peso muerto durante un entrenamiento de Fuerza en Gym"
-  },
-  {
-   "url": "https://www.apple.com/mx/home/",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/home/"
-  },
-  {
-   "url": "https://www.apple.com/mx/home/images/overview/chapternav/nav_accessories__f4t3iwb32zyq_large.png",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/home/"
-  },
-  {
-   "url": "https://www.apple.com/mx/home/images/overview/chapternav/nav_shop_home__cumpvbpjes8y_large.png",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/home/"
-  },
-  {
-   "url": "https://www.apple.com/mx/home/images/overview/consider/connected__fxcu2rltg1e2_large.jpg",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/home/"
-  },
-  {
-   "url": "https://www.apple.com/mx/home/images/overview/consider/control__eteibelvcd8i_large.jpg",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/home/"
-  },
-  {
-   "url": "https://www.apple.com/mx/home/images/overview/consider/products__uu62n8gsswym_large.jpg",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/home/"
-  },
-  {
-   "url": "https://www.apple.com/mx/home/images/overview/incentive/buy__gdo4oaj4ekmm_large.jpg",
-   "country": "mx",
-   "page": "https://www.apple.com/mx/home/",
-   "caption": "Imagen de una tarjeta de cr\u00e9dito"
-  },
-  {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJNM4ref_VW_34FR_NCE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MDF54_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-naturel-titanium-donkerbrons-milanees-bandje"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-gps-donkerbrons-aluminium-black-unity-unity-rhythm-geweven-sportbandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJVX4ref_VW_34FR_NCE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MHV44ref_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-naturel-titanium-olijfgroen-sportbandje"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-gps-black-aluminium-black-unity-unity-connection-gevlochten-solobandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK874_VW_34FR_CE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJ5C4_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-parelwit-keramiek-geruit-bordeauxrood-geweven-sportbandje"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-gps-lichtgoud-aluminium-pride-edition-geweven-sportbandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8F4_VW_34FR_NCE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJNP4ref_VW_34FR_CE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-black-aluminium-bordeauxrood-geweven-sportbandje"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-parelwit-keramiek-stralend-goud-milanees-bandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKMQ4ref_VW_34FR_NCE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJNR4ref_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-lichtgoud-aluminium-bordeauxrood-solobandje"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-stralend-goud-titanium-naturel-milanees-bandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKRT4ref_VW_34FR_CE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJVH4ref_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-nachtblauw-keramiek-camel-magneticlink"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-gps-black-aluminium-bordeauxrood-sportbandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTQ4ref_VW_34FR_NCE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MJVX4ref_VW_34FR_CE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-naturel-titanium-essential-white-sportbandje-van-nike"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-parelwit-keramiek-olijfgroen-sportbandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTX4ref_VW_34FR_NCE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK184ref_SW_COLOR",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-donkerbrons-aluminium-green-spark-sportbandje-van-nike"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-space-gray-aluminium-bordeauxrood-geweven-sportbandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKV34_VW_34FR_NCE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK894_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-black-aluminium-green-spark-geweven-sportbandje-van-nike"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-gps-donkerbrons-aluminium-lichte-geruite-omber-geweven-sportbandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKXL4ref_VW_34FR_NCE",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8A4_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-lichtgoud-aluminium-olijfgroen-gevlochten-solobandje"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-space-gray-aluminium-kalksteen-geweven-sportbandje"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/s12-46-ceramic-nightblue-case",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKTN4ref_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-nachtblauw-keramiek-after-dark-black-sportbandje-van-nike"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-gps-space-gray-aluminium-after-dark-black-sportbandje-van-nike"
   },
   {
-   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-case-46-ceramic-nightblue-cell-s12_VW_PF",
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKUW4_VW_34FR_NCE",
    "country": "nl",
-   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-nachtblauw-keramiek-after-dark-black-sportbandje-van-nike"
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-gps-lichtgoud-aluminium-after-dark-black-geweven-sportbandje-van-nike"
   },
   {
-   "url": "https://www.apple.com/th/apple-music/images/overview/icloud/banner_icloud__c554sf8no1yu_large.jpg",
-   "country": "th",
-   "page": "https://www.apple.com/th/apple-music/"
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKUY4_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-gps-donkerbrons-aluminium-pavement-grey-geweven-sportbandje-van-nike"
   },
   {
-   "url": "https://www.apple.com/th/apple-music/images/overview/icloud/banner_icloud__c554sf8no1yu_large.png",
-   "country": "th",
-   "page": "https://www.apple.com/th/apple-music/"
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKV14_VW_34FR_NCE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-stralend-goud-titanium-essential-white-geweven-sportbandje-van-nike"
   },
   {
-   "url": "https://www.apple.com/th/apple-music/images/overview/icloud/banner_icloud_logo__ggj3x96swk6e_large.png",
-   "country": "th",
-   "page": "https://www.apple.com/th/apple-music/"
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MKXL4ref_VW_34FR_CE",
+   "country": "nl",
+   "page": "https://www.apple.com/nl/shop/buy-watch/apple-watch/46mm-cellular-parelwit-keramiek-olijfgroen-gevlochten-solobandje"
   }
  ]
 }

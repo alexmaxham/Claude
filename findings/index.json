@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "run": 27,
+   "started_at": "2026-12-20T05:45:13+00:00",
+   "finished_at": "2026-12-20T05:48:12+00:00",
+   "baseline": false,
+   "countries": 108,
+   "pages_in_sitemaps": 455917,
+   "pages_opened": 162,
+   "counts": {
+    "new_pages": 2,
+    "changed_pages": 0,
+    "removed_pages": 0,
+    "new_images": 15
+   },
+   "file": "runs/2026-12-20/2026-12-20T0545.json"
+  },
+  {
    "run": 26,
    "started_at": "2026-12-19T21:46:16+00:00",
    "finished_at": "2026-12-19T21:50:20+00:00",
@@ -417,7 +433,7 @@
    "file": "runs/2026-12-09/2026-12-09T2350.json"
   }
  ],
- "updated_at": "2026-12-19T21:50:20+00:00",
+ "updated_at": "2026-12-20T05:48:12+00:00",
  "site": "apple",
  "site_name": "Apple.com Watch",
  "country_names": {
