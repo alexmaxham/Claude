@@ -1,15 +1,15 @@
 {
  "summary": {
   "site": "google-store",
-  "run": 44,
-  "started_at": "2026-12-27T22:39:24+00:00",
-  "finished_at": "2026-12-27T22:39:41+00:00",
+  "run": 45,
+  "started_at": "2026-12-28T07:24:43+00:00",
+  "finished_at": "2026-12-28T07:24:58+00:00",
   "baseline": false,
   "countries": 35,
   "pages_in_sitemaps": 9660,
   "pages_opened": 95,
   "requests": 132,
-  "megabytes": 257.5,
+  "megabytes": 257.9,
   "failed_requests": 0,
   "counts": {
    "new_pages": 0,
