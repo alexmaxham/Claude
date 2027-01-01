@@ -1,0 +1,833 @@
+{
+ "summary": {
+  "site": "google-store",
+  "run": 53,
+  "started_at": "2027-01-01T07:39:09+00:00",
+  "finished_at": "2027-01-01T07:39:33+00:00",
+  "baseline": false,
+  "countries": 35,
+  "pages_in_sitemaps": 9661,
+  "pages_opened": 135,
+  "requests": 172,
+  "megabytes": 380.3,
+  "failed_requests": 0,
+  "counts": {
+   "new_pages": 1,
+   "changed_pages": 61,
+   "removed_pages": 0,
+   "new_images": 25
+  },
+  "by_country": {
+   "at": {
+    "pages": 292,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "au": {
+    "pages": 431,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "be": {
+    "pages": 546,
+    "new": 0,
+    "changed": 4,
+    "removed": 0,
+    "complete": true
+   },
+   "ca": {
+    "pages": 838,
+    "new": 0,
+    "changed": 6,
+    "removed": 0,
+    "complete": true
+   },
+   "ch": {
+    "pages": 580,
+    "new": 0,
+    "changed": 4,
+    "removed": 0,
+    "complete": true
+   },
+   "cz": {
+    "pages": 157,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "de": {
+    "pages": 440,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "dk": {
+    "pages": 307,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "ee": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "es": {
+    "pages": 312,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "fi": {
+    "pages": 246,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "fr": {
+    "pages": 394,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "gb": {
+    "pages": 518,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "hu": {
+    "pages": 46,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "ie": {
+    "pages": 312,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "in": {
+    "pages": 157,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "it": {
+    "pages": 309,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "jp": {
+    "pages": 619,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   },
+   "lt": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "lv": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "mx": {
+    "pages": 55,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "my": {
+    "pages": 53,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "nl": {
+    "pages": 309,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "no": {
+    "pages": 305,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "nz": {
+    "pages": 62,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pl": {
+    "pages": 158,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "pr": {
+    "pages": 8,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "pt": {
+    "pages": 195,
+    "new": 0,
+    "changed": 1,
+    "removed": 0,
+    "complete": true
+   },
+   "ro": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "se": {
+    "pages": 307,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "sg": {
+    "pages": 308,
+    "new": 0,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "si": {
+    "pages": 46,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "sk": {
+    "pages": 45,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true
+   },
+   "tw": {
+    "pages": 319,
+    "new": 1,
+    "changed": 2,
+    "removed": 0,
+    "complete": true
+   },
+   "us": {
+    "pages": 807,
+    "new": 0,
+    "changed": 3,
+    "removed": 0,
+    "complete": true
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://store.google.com/tw/magazine/new-year-2027?hl=zh-TW",
+   "country": "tw",
+   "section": "magazine",
+   "lastmod": "2026-12-31"
+  }
+ ],
+ "changed_pages": [
+  {
+   "url": "https://store.google.com/at/config/pixel_11?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/at/config/pixel_11_pro_fold?hl=de",
+   "country": "at",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/au/collection/offers?hl=en-GB",
+   "country": "au",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/au/config/pixel_11?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/au/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "au",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11_pro_fold?hl=fr",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/be/config/pixel_11_pro_fold?hl=nl",
+   "country": "be",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/ca/collection/offers?hl=en-GB",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/ca/collection/offers?hl=fr-CA",
+   "country": "ca",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/ca/config/pixel_11_pro_fold?hl=fr-CA",
+   "country": "ca",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11_pro_fold?hl=de",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/ch/config/pixel_11_pro_fold?hl=fr",
+   "country": "ch",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/cz/config/pixel_11?hl=cs",
+   "country": "cz",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/de/collection/offers?hl=de",
+   "country": "de",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/de/config/pixel_11?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/de/config/pixel_11_pro_fold?hl=de",
+   "country": "de",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/dk/config/pixel_11?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/dk/config/pixel_11_pro_fold?hl=da",
+   "country": "dk",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/es/collection/offers?hl=es",
+   "country": "es",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/es/config/pixel_11?hl=es",
+   "country": "es",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/fi/config/pixel_11?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/fi/config/pixel_11_pro_fold?hl=fi",
+   "country": "fi",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/fr/collection/offers?hl=fr",
+   "country": "fr",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/fr/config/pixel_11?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/fr/config/pixel_11_pro_fold?hl=fr",
+   "country": "fr",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/gb/collection/offers?hl=en-GB",
+   "country": "gb",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/gb/config/pixel_11?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/gb/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "gb",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/ie/collection/offers?hl=en-GB",
+   "country": "ie",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/ie/config/pixel_11?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/ie/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "ie",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/in/collection/offers?hl=en-IN",
+   "country": "in",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/in/config/pixel_11?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/in/config/pixel_11_pro_fold?hl=en-IN",
+   "country": "in",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/it/collection/offers?hl=it",
+   "country": "it",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/it/config/pixel_11?hl=it",
+   "country": "it",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/jp/collection/offers?hl=ja",
+   "country": "jp",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/jp/config/pixel_11?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/jp/config/pixel_11_pro_fold?hl=ja",
+   "country": "jp",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/nl/config/pixel_11?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/nl/config/pixel_11_pro_fold?hl=nl",
+   "country": "nl",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/no/config/pixel_11?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/no/config/pixel_11_pro_fold?hl=no",
+   "country": "no",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/pl/config/pixel_11?hl=pl",
+   "country": "pl",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/pt/config/pixel_11?hl=pt-PT",
+   "country": "pt",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/se/config/pixel_11?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/se/config/pixel_11_pro_fold?hl=sv",
+   "country": "se",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/sg/config/pixel_11?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/sg/config/pixel_11_pro_fold?hl=en-GB",
+   "country": "sg",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/tw/config/pixel_11?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/tw/config/pixel_11_pro_fold?hl=zh-TW",
+   "country": "tw",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  },
+  {
+   "url": "https://store.google.com/us/collection/offers?hl=en-US",
+   "country": "us",
+   "section": "category",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-29"
+  },
+  {
+   "url": "https://store.google.com/us/config/pixel_11?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-10"
+  },
+  {
+   "url": "https://store.google.com/us/config/pixel_11_pro_fold?hl=en-US",
+   "country": "us",
+   "section": "product",
+   "lastmod": "2026-12-31",
+   "previous": "2026-12-22"
+  }
+ ],
+ "removed_pages": [],
+ "new_images": [
+  {
+   "url": "https://lh3.googleusercontent.com/Ik-NyVREF1E6adJZs4q6I5-Dx4wBNDPRBhqQEtwMSxBgs0Dph9Im7pqhUQJS1B7_FuyOqJYtp7vHvvBrHcbMIUob1NWqr98mCH4",
+   "country": "be",
+   "page": "https://store.google.com/be/?hl=nl"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/LLb58Ahxt4jCnqVKXSO3haINHTonruVBY41FGs20YMnq5VaaekkgTCn3g5bMRCq2Ok5uxQ7kWIT3nbruhZVWyIgrNL8GI4guIiDFyxazcCRzlnMj",
+   "country": "be",
+   "page": "https://store.google.com/be/?hl=nl"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/S0QZasA3_ezn9bmyvApQxdG8xSYRxOfi3qaioIwLXAucHfnq0-Xc2k1vY5AHxo5PZtOffjmf8yk1e75pcgU3ibW8JNexWpwmdK2dh0Ak77sm8YbG2A",
+   "country": "be",
+   "page": "https://store.google.com/be/?hl=nl"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/WNW8IY6bIlw36nTgn3Wgj1EvT9BtGR3IlT3e73p5-QN1CsUWuyLp7ei6J77y13HhcUtdlB4FnTD8jUpaauJngxVHv60ELayaCsfHuxhE5EsA_-Y",
+   "country": "be",
+   "page": "https://store.google.com/be/?hl=nl"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/1e0969b9-1e51-4c12-b0cb-76ae2acf5b7d.mp4",
+   "country": "cz",
+   "page": "https://store.google.com/cz/?hl=cs"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/73dc80d1-5702-4abd-9fcd-634741aa2204.mp4",
+   "country": "de",
+   "page": "https://store.google.com/de/?hl=de"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/cJneDaTbjzoDB_SKbQMCZfhUY3ru5T9kTq2sraZVVVbLTne4tVHg_80pJ5YnTGqf23L_WB3TdQWxs9qfOpzM_QKbWP0WsDp-AaD1Oq4TAdA73oo",
+   "country": "es",
+   "page": "https://store.google.com/es/?hl=es"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/dGvqeijdTGyK-NNcsI2gkBD7SplQ0AKxG2-TmV4QcVPjLms_sN1CZgyx5sZE_YOVyptsbF3eCAJn6wERHKJ1q_loOXDcsdy-pz3qZc1xnGUmhUw",
+   "country": "es",
+   "page": "https://store.google.com/es/?hl=es"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/48b8b300-7081-4767-bc68-5ce65e805ad0.mp4",
+   "country": "es",
+   "page": "https://store.google.com/es/?hl=es"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/7aecb890-5513-4231-997a-58dbf163030e.mp4",
+   "country": "es",
+   "page": "https://store.google.com/es/?hl=es"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/b641c76c-c7a4-43f6-9442-80d27c26a4f3.mp4",
+   "country": "es",
+   "page": "https://store.google.com/es/?hl=es"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/b697dd48-73cc-407e-8542-a04632bdf228.mp4",
+   "country": "es",
+   "page": "https://store.google.com/es/?hl=es"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/09uxhHP3v36pBzrDZXRG9Prqv4_Wc82ZJGmsN-aXdEzvswATd6oUE8eDqN8bmtQPF7La55bVktNz6RxyHJSED2sLZyexCKNFHg",
+   "country": "ie",
+   "page": "https://store.google.com/ie/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/22RRRnmHjL5035zzySAlIpr7pAreBXQdRuUl2pDRcOJgo8TOs58QKTWYT8TqMlO-eaNGan3B0mqDajLqEM0-WIAGjrGByR0CmhQ",
+   "country": "ie",
+   "page": "https://store.google.com/ie/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/55__y_AlLbowKkK2qX_Y8MMcUXa6LdQpAEHTqtNgpYjz0KjsM_1KWLUreRFFgfo-K79fDGP1EGUCKP2gOARjn8wD-oSSr6JcuI8",
+   "country": "ie",
+   "page": "https://store.google.com/ie/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/F0IVbO4iESFhtromALJdpfOh8DvkPjBBgRL6s4Jxgg152SCzZmDtP0Wh4JNyzAkQc0zPR20ZBMt0-pr9FrLWIWJZhWdep6MTQsI",
+   "country": "ie",
+   "page": "https://store.google.com/ie/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/LuAg17KAAaEN_UPyiAtOsBfeUWYM5XBKcmNyqSRtFyeBjvNmB_GNDHYFVeq69GfAegGqrHCUEYvU8KzyKZFXhMOgTTq-zSlqsQ",
+   "country": "ie",
+   "page": "https://store.google.com/ie/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/oF2tHM1mFTAVfYhhikoXb_PQ-FRZ726wesVeN6wxqld50QIPgHBrsrrbyjfdQrzLg7iamBIgDkmmnsBcZX7iM9LZVrdw6hnnR0U",
+   "country": "ie",
+   "page": "https://store.google.com/ie/collection/offers?hl=en-GB"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/nouZ_YNz-LMVupil2dllUt0TF6DRIS5D6oKQwg--QWmFFHH0ciuNGFTyOiK3gf0J_scKEzoY_LFsrCvfwbwpjGPhw-szFMPESFCon9WvBCEGkjg",
+   "country": "it",
+   "page": "https://store.google.com/it/?hl=it"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/ytgwsfTfhUKNwzI5S9YxQjN27U7pEHhSyhUl7cW60R3YEltVbo4p2oyI3eocN4c9B0i6QsLkSL0OmUPiFtenK6FstKRVZhM5H4uYRgimf2FKNWqEHA",
+   "country": "it",
+   "page": "https://store.google.com/it/?hl=it"
+  },
+  {
+   "url": "https://storage.googleapis.com/mannequin/blobs/f9a30aeb-1bfd-4432-ad50-e0dcc0a8f2a6.mp4",
+   "country": "it",
+   "page": "https://store.google.com/it/?hl=it"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/0rgTxNjrh1pVd5gkCWrDkLwnqj04CQkB43ndZ8-3G4eu1tsRpVpT_pijQBI8TFHEMI2gtU19x4BhyjaF1sPFwNWKAKLO2Hg_arw",
+   "country": "tw",
+   "page": "https://store.google.com/tw/magazine/new-year-2027?hl=zh-TW"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/TYhFKpXLG_am9HaNKg9vV0MWPkRE1RCNrjmqb7RcHC-LJDKh73eFIE5xf8Z0UbDSuEBiXZDXvp9zAwIaIturniDvynMn7ZG3OA",
+   "country": "tw",
+   "page": "https://store.google.com/tw/magazine/new-year-2027?hl=zh-TW"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/Wq2QcpnmzuUhuY_lqjfRxXNxLlRqAy8LxwNsuReCBNnGy5hAREm15M3d0QQFzaUbUnytI5rJ3XUtdQ_9Vf7aJnC1Nyvd3x9bqw",
+   "country": "tw",
+   "page": "https://store.google.com/tw/magazine/new-year-2027?hl=zh-TW"
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/sH_jDj1ea1DOELF43hOFHj9VH0VG_QYcxCilimRF8gxtKTOQBp6rsC00khVZ4l2a-tbzZGxF07U0bmYvhBSgSFi5kBiOblWWSK1Y",
+   "country": "tw",
+   "page": "https://store.google.com/tw/magazine/new-year-2027?hl=zh-TW"
+  }
+ ]
+}
