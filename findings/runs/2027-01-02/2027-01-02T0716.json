@@ -1,0 +1,1861 @@
+{
+ "summary": {
+  "site": "apple",
+  "run": 60,
+  "started_at": "2027-01-02T07:16:28+00:00",
+  "finished_at": "2027-01-02T07:19:32+00:00",
+  "baseline": false,
+  "countries": 108,
+  "pages_in_sitemaps": 437744,
+  "pages_opened": 328,
+  "requests": 1439,
+  "megabytes": 4045.0,
+  "failed_requests": 2,
+  "counts": {
+   "new_pages": 111,
+   "changed_pages": 0,
+   "removed_pages": 0,
+   "new_images": 20
+  },
+  "by_country": {
+   "ae": {
+    "pages": 8057,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20014,
+    "new_sitemap_images": 1
+   },
+   "ae-ar": {
+    "pages": 235,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 10277,
+    "new_sitemap_images": 0
+   },
+   "am": {
+    "pages": 150,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4312,
+    "new_sitemap_images": 0
+   },
+   "at": {
+    "pages": 11166,
+    "new": 17,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26442,
+    "new_sitemap_images": 0
+   },
+   "au": {
+    "pages": 11164,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 30592,
+    "new_sitemap_images": 1
+   },
+   "az": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "befr": {
+    "pages": 10966,
+    "new": 11,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26006,
+    "new_sitemap_images": 0
+   },
+   "benl": {
+    "pages": 10967,
+    "new": 11,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 26509,
+    "new_sitemap_images": 0
+   },
+   "bg": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4330,
+    "new_sitemap_images": 0
+   },
+   "bh": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4542,
+    "new_sitemap_images": 0
+   },
+   "bh-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 7140,
+    "new_sitemap_images": 0
+   },
+   "br": {
+    "pages": 7345,
+    "new": 4,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22524,
+    "new_sitemap_images": 0
+   },
+   "bw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2061,
+    "new_sitemap_images": 0
+   },
+   "ca": {
+    "pages": 11555,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 31391,
+    "new_sitemap_images": 0
+   },
+   "cf": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2817,
+    "new_sitemap_images": 0
+   },
+   "chde": {
+    "pages": 11339,
+    "new": 6,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28641,
+    "new_sitemap_images": 0
+   },
+   "chfr": {
+    "pages": 11339,
+    "new": 6,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28675,
+    "new_sitemap_images": 0
+   },
+   "ci": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "cl": {
+    "pages": 8413,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23407,
+    "new_sitemap_images": 0
+   },
+   "cm": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "co": {
+    "pages": 351,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12567,
+    "new_sitemap_images": 0
+   },
+   "cz": {
+    "pages": 9579,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19110,
+    "new_sitemap_images": 1
+   },
+   "de": {
+    "pages": 11573,
+    "new": 17,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 32337,
+    "new_sitemap_images": 0
+   },
+   "dk": {
+    "pages": 9973,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20675,
+    "new_sitemap_images": 0
+   },
+   "ee": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4368,
+    "new_sitemap_images": 0
+   },
+   "eg": {
+    "pages": 135,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4989,
+    "new_sitemap_images": 0
+   },
+   "eg-ar": {
+    "pages": 109,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8066,
+    "new_sitemap_images": 0
+   },
+   "es": {
+    "pages": 11511,
+    "new": 4,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29260,
+    "new_sitemap_images": 0
+   },
+   "fi": {
+    "pages": 9951,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19003,
+    "new_sitemap_images": 0
+   },
+   "fr": {
+    "pages": 11247,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 30078,
+    "new_sitemap_images": 0
+   },
+   "ge": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "gn": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gq": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3181,
+    "new_sitemap_images": 0
+   },
+   "gr": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4762,
+    "new_sitemap_images": 0
+   },
+   "gw": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "hk": {
+    "pages": 5377,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28186,
+    "new_sitemap_images": 0
+   },
+   "hk-zh": {
+    "pages": 10516,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13192,
+    "new_sitemap_images": 0
+   },
+   "hr": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4733,
+    "new_sitemap_images": 0
+   },
+   "hu": {
+    "pages": 9494,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18906,
+    "new_sitemap_images": 1
+   },
+   "id": {
+    "pages": 361,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11312,
+    "new_sitemap_images": 0
+   },
+   "ie": {
+    "pages": 10652,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25488,
+    "new_sitemap_images": 0
+   },
+   "il": {
+    "pages": 87,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2832,
+    "new_sitemap_images": 0
+   },
+   "in": {
+    "pages": 6556,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20167,
+    "new_sitemap_images": 1
+   },
+   "it": {
+    "pages": 11262,
+    "new": 5,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 29227,
+    "new_sitemap_images": 0
+   },
+   "jo": {
+    "pages": 132,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5101,
+    "new_sitemap_images": 0
+   },
+   "jo-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8166,
+    "new_sitemap_images": 0
+   },
+   "jp": {
+    "pages": 11231,
+    "new": 6,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 36352,
+    "new_sitemap_images": 8
+   },
+   "ke": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "kg": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "kr": {
+    "pages": 5133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25069,
+    "new_sitemap_images": 0
+   },
+   "kw": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5063,
+    "new_sitemap_images": 0
+   },
+   "kw-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8141,
+    "new_sitemap_images": 0
+   },
+   "kz": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4986,
+    "new_sitemap_images": 0
+   },
+   "la": {
+    "pages": 372,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 12272,
+    "new_sitemap_images": 0
+   },
+   "lae": {
+    "pages": 339,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 11880,
+    "new_sitemap_images": 0
+   },
+   "li": {
+    "pages": 75,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3076,
+    "new_sitemap_images": 0
+   },
+   "lt": {
+    "pages": 131,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4436,
+    "new_sitemap_images": 0
+   },
+   "lu": {
+    "pages": 8701,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18944,
+    "new_sitemap_images": 0
+   },
+   "lv": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4364,
+    "new_sitemap_images": 0
+   },
+   "ma": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "md": {
+    "pages": 149,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "me": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2635,
+    "new_sitemap_images": 0
+   },
+   "mg": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mk": {
+    "pages": 52,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ml": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mo": {
+    "pages": 296,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8348,
+    "new_sitemap_images": 0
+   },
+   "mt": {
+    "pages": 82,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2661,
+    "new_sitemap_images": 0
+   },
+   "mu": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "mx": {
+    "pages": 4444,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23710,
+    "new_sitemap_images": 0
+   },
+   "my": {
+    "pages": 9271,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25469,
+    "new_sitemap_images": 0
+   },
+   "mz": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "ne": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "ng": {
+    "pages": 76,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2377,
+    "new_sitemap_images": 0
+   },
+   "nl": {
+    "pages": 10942,
+    "new": 12,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25862,
+    "new_sitemap_images": 0
+   },
+   "no": {
+    "pages": 4681,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25762,
+    "new_sitemap_images": 0
+   },
+   "nz": {
+    "pages": 10837,
+    "new": 3,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 28027,
+    "new_sitemap_images": 0
+   },
+   "om": {
+    "pages": 133,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5046,
+    "new_sitemap_images": 0
+   },
+   "om-ar": {
+    "pages": 107,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8132,
+    "new_sitemap_images": 0
+   },
+   "ph": {
+    "pages": 7920,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 24878,
+    "new_sitemap_images": 0
+   },
+   "pl": {
+    "pages": 10125,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22778,
+    "new_sitemap_images": 1
+   },
+   "pt": {
+    "pages": 9908,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 20789,
+    "new_sitemap_images": 0
+   },
+   "qa": {
+    "pages": 134,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5104,
+    "new_sitemap_images": 0
+   },
+   "qa-ar": {
+    "pages": 108,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 8190,
+    "new_sitemap_images": 0
+   },
+   "ro": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4688,
+    "new_sitemap_images": 0
+   },
+   "ru": {
+    "pages": 0,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": false
+   },
+   "sa": {
+    "pages": 8634,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22042,
+    "new_sitemap_images": 0
+   },
+   "sa-ar": {
+    "pages": 8585,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25087,
+    "new_sitemap_images": 1
+   },
+   "se": {
+    "pages": 10391,
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 23027,
+    "new_sitemap_images": 0
+   },
+   "sg": {
+    "pages": 11238,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 31609,
+    "new_sitemap_images": 1
+   },
+   "si": {
+    "pages": 129,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4385,
+    "new_sitemap_images": 0
+   },
+   "sk": {
+    "pages": 130,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4657,
+    "new_sitemap_images": 0
+   },
+   "sn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "th": {
+    "pages": 9372,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 22162,
+    "new_sitemap_images": 0
+   },
+   "th-en": {
+    "pages": 8927,
+    "new": 3,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 9574,
+    "new_sitemap_images": 0
+   },
+   "tj": {
+    "pages": 147,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4913,
+    "new_sitemap_images": 0
+   },
+   "tm": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "tn": {
+    "pages": 77,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 3182,
+    "new_sitemap_images": 0
+   },
+   "tr": {
+    "pages": 7553,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 19775,
+    "new_sitemap_images": 1
+   },
+   "tw": {
+    "pages": 10347,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 25582,
+    "new_sitemap_images": 0
+   },
+   "ua": {
+    "pages": 115,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4657,
+    "new_sitemap_images": 0
+   },
+   "ug": {
+    "pages": 51,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 2494,
+    "new_sitemap_images": 0
+   },
+   "uk": {
+    "pages": 11815,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 35912,
+    "new_sitemap_images": 0
+   },
+   "us": {
+    "pages": 15687,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 44086,
+    "new_sitemap_images": 0
+   },
+   "us-es": {
+    "pages": 404,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 13483,
+    "new_sitemap_images": 0
+   },
+   "uz": {
+    "pages": 148,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 4914,
+    "new_sitemap_images": 0
+   },
+   "vn": {
+    "pages": 8296,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 18906,
+    "new_sitemap_images": 1
+   },
+   "xf": {
+    "pages": 5292,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 15966,
+    "new_sitemap_images": 0
+   },
+   "za": {
+    "pages": 284,
+    "new": 0,
+    "changed": 0,
+    "removed": 0,
+    "complete": true,
+    "sitemap_images": 5532,
+    "new_sitemap_images": 0
+   }
+  }
+ },
+ "new_pages": [
+  {
+   "url": "https://www.apple.com/at/shop/product/fca14ty/a/refurbished-11-ipad-air-m3-wi-fi-256-gb-space-grau",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/feu74zr/a/refurbished-apple-watch-series-11-gps-42-mm-aluminiumgeh%C3%A4use-silber-m-l-sportarmband-nebelviolett",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fn873fd/a/refurbished-apple-tv-4k-64-gb-3-generation-wi-fi",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fwwc3qf/a/refurbished-apple-watch-series-10-gps-42-mm-aluminiumgeh%C3%A4use-silber-m-l-sportarmband-denim",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fx2e3d/a/Refurbished-14-MacBook-Pro-mit-Apple-M4-Pro-Chip-12%E2%80%91Core-CPU-und-16%E2%80%91Core-GPU-Silber",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/fyx23zd/a/refurbished-iphone-16-pro-max-512-gb-titan-w%C3%BCstensand-ohne-vertrag",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1ly2d/a",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1mled/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Pro-chip-15%E2%80%91Core-CPU-und-16%E2%80%91Core-GPU-Space-Schwarz",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/product/g1mw7d/a/Refurbished-16-MacBook-Pro-mit-Apple-M5-Pro-chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Display-mit-Nanotextur-Silber",
+   "country": "at",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/appletv/apple-tv-4k",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/iphone/512-gb-iphone-16-pro-max",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/iphone/512-gb-titan-w%C3%BCstensand",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/iphone/titan-w%C3%BCstensand",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/iphone/titan-w%C3%BCstensand-iphone-16-pro-max",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/15-zoll-32-gb",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/16-zoll-64-gb",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/at/shop/refurbished/mac/silber-64-gb",
+   "country": "at",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/au/tv-pr/originals/slow-horses/cast-crew/",
+   "country": "au",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/ipad/accessories/chargers-adapters/violet",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fca14ty/a/ipad-air-11-pouces-m3-wi-fi-256-go-reconditionn%C3%A9-gris-sid%C3%A9ral",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/feu74zr/a/apple-watch-series-11-gps-reconditionn%C3%A9e-bo%C3%AEtier-en-aluminium-argent-42-mm-bracelet-sport-brume-violette-m-l",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fn873fd/a/apple-tv-4k-64-go-reconditionn%C3%A9e-3%E1%B5%89-g%C3%A9n%C3%A9ration-wi-fi",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fwwc3qf/a/apple-watch-series10-gps-reconditionn%C3%A9e-bo%C3%AEtier-en-aluminium-argent-de-42-mm-bracelet-sport-denim-m-l",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/product/fyx23zd/a/iphone-16-pro-max-512-go-reconditionn%C3%A9-titane-sable-sans-abonnement",
+   "country": "befr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/appletv/apple-tv-4k",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/iphone/512-go-iphone-16-pro-max",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/iphone/512-go-titane-sable",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/iphone/titane-sable",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-fr/shop/refurbished/iphone/titane-sable-iphone-16-pro-max",
+   "country": "befr",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/ipad/accessories/chargers-adapters/paars",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fca14ty/a/refurbished-11%E2%80%91inch-ipad-air-m3-wi-fi-256-gb-spacegrijs",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/feu74zr/a/refurbished-apple-watch-series-11-gps-42%E2%80%90mm-kast-van-zilverkleurig-aluminium-zachtpaars-sportbandje-m-l",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fn873fd/a/refurbished-apple-tv-4k-64-gb-3e-generatie-wi-fi",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fwwc3qf/a/refurbished-apple-watch-series-10-gps-42%E2%80%90mm-kast-van-zilverkleurig-aluminium-denim-sportbandje-m-l",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/product/fyx23zd/a/refurbished-iphone-16-pro-max-512-gb-desert-titanium-zonder-abonnement",
+   "country": "benl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/appletv/apple-tv-4k",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/iphone/512-gb-desert-titanium",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/iphone/512-gb-iphone-16-pro-max",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/iphone/desert-titanium",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/be-nl/shop/refurbished/iphone/desert-titanium-iphone-16-pro-max",
+   "country": "benl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/br/shop/accessories/all/cases-protection/multicolor",
+   "country": "br",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/br/shop/accessories/all/headphones-speakers/multicolor",
+   "country": "br",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/br/shop/airpods/accessories/airpods-essentials/multicolor",
+   "country": "br",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/br/shop/iphone/accessories/cases-protection/s%C3%B3-na-apple",
+   "country": "br",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/ipad/accessories/chargers-adapters/violett",
+   "country": "chde",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fca14ty/a/refurbished-11-ipad-air-m3-wi-fi-256-gb-space-grau",
+   "country": "chde",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/feu74zr/a/refurbished-apple-watch-series-11-gps-42-mm-aluminiumgeh%C3%A4use-silber-m-l-sportarmband-nebelviolett",
+   "country": "chde",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fn873fd/a/refurbished-apple-tv-4k-64-gb-3-generation-wi-fi",
+   "country": "chde",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/product/fwwc3qf/a/refurbished-apple-watch-series-10-gps-42-mm-aluminiumgeh%C3%A4use-silber-m-l-sportarmband-denim",
+   "country": "chde",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-de/shop/refurbished/appletv/apple-tv-4k",
+   "country": "chde",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/ipad/accessories/chargers-adapters/violet",
+   "country": "chfr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fca14ty/a/ipad-air-11-pouces-m3-wi-fi-256-go-reconditionn%C3%A9-gris-sid%C3%A9ral",
+   "country": "chfr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/feu74zr/a/apple-watch-series-11-gps-reconditionn%C3%A9e-bo%C3%AEtier-en-aluminium-argent-42-mm-bracelet-sport-brume-violette-m-l",
+   "country": "chfr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fn873fd/a/apple-tv-4k-64-go-reconditionn%C3%A9e-3%E1%B5%89-g%C3%A9n%C3%A9ration-wi-fi",
+   "country": "chfr",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/product/fwwc3qf/a/apple-watch-series10-gps-reconditionn%C3%A9e-bo%C3%AEtier-en-aluminium-argent-de-42-mm-bracelet-sport-denim-m-l",
+   "country": "chfr",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/ch-fr/shop/refurbished/appletv/apple-tv-4k",
+   "country": "chfr",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fca14ty/a/refurbished-11-ipad-air-m3-wi-fi-256-gb-space-grau",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/feu74zr/a/refurbished-apple-watch-series-11-gps-42-mm-aluminiumgeh%C3%A4use-silber-m-l-sportarmband-nebelviolett",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fn873fd/a/refurbished-apple-tv-4k-64-gb-3-generation-wi-fi",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fwwc3qf/a/refurbished-apple-watch-series-10-gps-42-mm-aluminiumgeh%C3%A4use-silber-m-l-sportarmband-denim",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fx2e3d/a/Refurbished-14-MacBook-Pro-mit-Apple-M4-Pro-Chip-12%E2%80%91Core-CPU-und-16%E2%80%91Core-GPU-Silber",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/fyx23zd/a/refurbished-iphone-16-pro-max-512-gb-titan-w%C3%BCstensand-ohne-vertrag",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1ly2d/a",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1mled/a/Refurbished-14-MacBook-Pro-mit-Apple-M5-Pro-chip-15%E2%80%91Core-CPU-und-16%E2%80%91Core-GPU-Space-Schwarz",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/product/g1mw7d/a/Refurbished-16-MacBook-Pro-mit-Apple-M5-Pro-chip-18%E2%80%91Core-CPU-und-20%E2%80%91Core-GPU-Display-mit-Nanotextur-Silber",
+   "country": "de",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/appletv/apple-tv-4k",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/iphone/512-gb-iphone-16-pro-max",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/iphone/512-gb-titan-w%C3%BCstensand",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/iphone/titan-w%C3%BCstensand",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/iphone/titan-w%C3%BCstensand-iphone-16-pro-max",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/15-zoll-32-gb",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/16-zoll-64-gb",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/de/shop/refurbished/mac/silber-64-gb",
+   "country": "de",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/es/shop/ipad/accessories/chargers-adapters/p%C3%BArpura",
+   "country": "es",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/es/shop/product/fca14ty/a/ipad-air-m3-wi-fi-reacondicionado-de-11-pulgadas-y-256-gb-gris-espacial",
+   "country": "es",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/es/tv-pr/originals/slow-horses/cast-crew/",
+   "country": "es",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/es/tv-pr/originals/the-problem-with-jon-stewart/",
+   "country": "es",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/fr/legal/sales-support/certification/certification_policies_applecare.html",
+   "country": "fr",
+   "section": "site",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/hk-zh/shop/watch/accessories/chargers-adapters/%E6%A9%99%E8%89%B2",
+   "country": "hk-zh",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/it/shop/ipad/accessories/chargers-adapters/viola",
+   "country": "it",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/it/shop/product/fca14ty/a/ipad-air-11-m3-wi-fi-256gb-ricondizionato-grigio-siderale",
+   "country": "it",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/it/shop/product/fdv94t/a",
+   "country": "it",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/512gb-15-pollici",
+   "country": "it",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/it/shop/refurbished/mac/argento-15-pollici",
+   "country": "it",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/accessories/all/japan-new-year",
+   "country": "jp",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/accessories/all/only-at-apple/native-union",
+   "country": "jp",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/airpods/accessories/airpods-essentials/%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8",
+   "country": "jp",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/airtag/accessories/airtag-essentials/native-union",
+   "country": "jp",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/gifts/new-year/native-union-daruma-airtag-case/terms-conditions",
+   "country": "jp",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/jp/shop/product/hss92zm/a/native-union-daruma-airtag-case6%E3%81%A4%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%BC%E5%B1%8A%E3%81%8F%E8%89%B2%E3%81%AF%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA",
+   "country": "jp",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/ipad/accessories/chargers-adapters/paars",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fca14ty/a/refurbished-11%E2%80%91inch-ipad-air-m3-wi-fi-256-gb-spacegrijs",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/feu74zr/a/refurbished-apple-watch-series-11-gps-42%E2%80%90mm-kast-van-zilverkleurig-aluminium-zachtpaars-sportbandje-m-l",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fn873fd/a/refurbished-apple-tv-4k-64-gb-3e-generatie-wi-fi",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fwwc3qf/a/refurbished-apple-watch-series-10-gps-42%E2%80%90mm-kast-van-zilverkleurig-aluminium-denim-sportbandje-m-l",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/fyx23zd/a/refurbished-iphone-16-pro-max-512-gb-desert-titanium-zonder-abonnement",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/product/g1l01n/a",
+   "country": "nl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/appletv/apple-tv-4k",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/iphone/512-gb-desert-titanium",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/iphone/512-gb-iphone-16-pro-max",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/iphone/desert-titanium",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nl/shop/refurbished/iphone/desert-titanium-iphone-16-pro-max",
+   "country": "nl",
+   "section": "refurbished",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/accessories/all/headphones-speakers/purple",
+   "country": "nz",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/airpods/accessories/airpods-essentials/purple",
+   "country": "nz",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/nz/shop/watch/accessories/chargers-adapters/orange",
+   "country": "nz",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/product/fc7c4ze/a/odnowiony-15-calowy-macbook-air-z-czipem-apple-m4-10%E2%80%91rdzeniowym-cpu-i-10%E2%80%91rdzeniowym-gpu-b%C5%82%C4%99kitny",
+   "country": "pl",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/pl/shop/product/g1mleze/a/Odnowiony-14%E2%80%91calowy-MacBook-Pro-z-czipem-Apple-M5-Pro-15%E2%80%91rdzeniowym-CPU-i-16%E2%80%91rdzeniowym-GPU-gwiezdna-czer%C5%84",
+   "country": "pl",
+   "section": "shop",
+   "lastmod": null
+  },
+  {
+   "url": "https://www.apple.com/se/shop/ipad/accessories/chargers-adapters/lila",
+   "country": "se",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/th-en/shop/accessories/all/chargers-adapters/brown",
+   "country": "th-en",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/th-en/shop/iphone/accessories/chargers-adapters/brown",
+   "country": "th-en",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  },
+  {
+   "url": "https://www.apple.com/th-en/shop/watch/accessories/chargers-adapters/brown",
+   "country": "th-en",
+   "section": "shop",
+   "lastmod": null,
+   "returned": true
+  }
+ ],
+ "changed_pages": [],
+ "removed_pages": [],
+ "new_images": [
+  {
+   "url": "https://www.apple.com/mideast/homepage/promos/apple-watch-ultra-4/images/promo_apple_watch_ultra_4_preorder__fvnta8sy0wa6_large.jpg",
+   "country": "ae",
+   "page": "https://www.apple.com/ae/",
+   "caption": "Apple Watch Ultra 4, titanium case, natural color, right exterior, Digital Crown, raised side button, digital watch face, translucent gray Ocean Band"
+  },
+  {
+   "url": "https://www.apple.com/au/homepage/images/apple-watch-ultra-4/promo_apple_watch_ultra_4__e4r3qertak2u_large.jpg",
+   "country": "au",
+   "page": "https://www.apple.com/au/",
+   "caption": "Apple Watch Ultra 4, titanium case, natural color, right exterior, Digital Crown, raised side button, digital watch face, translucent gray Ocean Band"
+  },
+  {
+   "url": "https://www.apple.com/cz/homepage/images/promos/apple-watch-ultra-4/promo_apple_watch_ultra_4_preorder__fvnta8sy0wa6_large.jpg",
+   "country": "cz",
+   "page": "https://www.apple.com/cz/",
+   "caption": "Apple Watch Ultra 4, pouzdro z p\u0159\u00edrodn\u00edho titanu, na prav\u00e9m boku korunka Digital Crown, vyv\u00fd\u0161en\u00e9 bo\u010dn\u00ed tla\u010d\u00edtko, digit\u00e1ln\u00ed cifern\u00edk, pr\u016fsvitn\u011b \u0161ed\u00fd Oce\u00e1nsk\u00fd \u0159em\u00ednek"
+  },
+  {
+   "url": "https://www.apple.com/hu/homepage/images/promos/apple-watch-ultra-4/promo_apple_watch_ultra_4_preorder__fvnta8sy0wa6_large.jpg",
+   "country": "hu",
+   "page": "https://www.apple.com/hu/",
+   "caption": "Apple Watch Ultra 4, nat\u00far sz\u00edn\u0171 tit\u00e1ntok, jobb oldali n\u00e9zet, Digital Crown, megemelt oldals\u00f3 gomb, digit\u00e1lis sz\u00e1mlap, \u00e1ttetsz\u0151 sz\u00fcrke \u00d3ce\u00e1n sz\u00edj"
+  },
+  {
+   "url": "https://www.apple.com/in/homepage/images/apple-watch-ultra-4/promo_apple_watch_ultra_4__e4r3qertak2u_large.jpg",
+   "country": "in",
+   "page": "https://www.apple.com/in/",
+   "caption": "Apple Watch Ultra 4, titanium case, natural color, right exterior, Digital Crown, raised side button, digital watch face, translucent gray Ocean Band"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSS92",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/shop/product/hss92zm/a/native-union-daruma-airtag-case6%E3%81%A4%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%BC%E5%B1%8A%E3%81%8F%E8%89%B2%E3%81%AF%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSS92_AV1",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/shop/product/hss92zm/a/native-union-daruma-airtag-case6%E3%81%A4%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%BC%E5%B1%8A%E3%81%8F%E8%89%B2%E3%81%AF%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSS92_AV2",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/shop/product/hss92zm/a/native-union-daruma-airtag-case6%E3%81%A4%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%BC%E5%B1%8A%E3%81%8F%E8%89%B2%E3%81%AF%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSS92_AV3",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/shop/product/hss92zm/a/native-union-daruma-airtag-case6%E3%81%A4%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%BC%E5%B1%8A%E3%81%8F%E8%89%B2%E3%81%AF%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MWR43B_SW_COLOR",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/shop/accessories/all/japan-new-year"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MWR53CH_SW_COLOR",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/shop/accessories/all/japan-new-year"
+  },
+  {
+   "url": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/giftcard-email-jny-select-2026",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/shop/buy-giftcard/giftcard/5000%E5%86%86"
+  },
+  {
+   "url": "https://www.apple.com/jp/homepage/images/jny-2027/hero_jny_offer__ebtj4lhqj7yq_large.jpg",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/",
+   "caption": "\u7d05\u767d\u306e\u30ea\u30dc\u30f3\u3067\u63cf\u304b\u308c\u305fApple\u306e\u30ed\u30b4\u304b\u3089\u3001\u300c\u30c9\u30c9\u30f3\uff01\u300d\u3068\u3044\u3046\u6587\u5b57\u304c\u98db\u3073\u51fa\u3057\u3066\u3044\u308b\u3002\u305d\u306e\u6a2a\u306b\u306f\u8d64\u3044\u30c0\u30eb\u30de\u304c\u63cf\u304b\u308c\u3066\u3044\u3066\u3001\u30c0\u30eb\u30de\u306f\u3053\u3061\u3089\u3092\u898b\u3066\u3044\u308b"
+  },
+  {
+   "url": "https://www.apple.com/jp/homepage/images/jny-2027/hero_jny_offer_startframe__cedk3squ5c76_large.jpg",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/",
+   "caption": "\u7d05\u767d\u306e\u30ea\u30dc\u30f3\u3067\u63cf\u304b\u308c\u305fApple\u306e\u30ed\u30b4\u304b\u3089\u3001\u300c\u30c9\u30c9\u30f3\uff01\u300d\u3068\u3044\u3046\u6587\u5b57\u304c\u98db\u3073\u51fa\u3057\u3066\u3044\u308b\u3002\u305d\u306e\u6a2a\u306b\u306f\u8d64\u3044\u30c0\u30eb\u30de\u304c\u63cf\u304b\u308c\u3066\u3044\u3066\u3001\u30c0\u30eb\u30de\u306f\u3053\u3061\u3089\u3092\u898b\u3066\u3044\u308b"
+  },
+  {
+   "url": "https://www.apple.com/jp/homepage/images/jny-2027/hero_logo_jny_offer__c2j0uyjn9bo2_large.png",
+   "country": "jp",
+   "page": "https://www.apple.com/jp/",
+   "caption": "Apple\u306e\u521d\u58f2\u308a"
+  },
+  {
+   "url": "https://www.apple.com/pl/homepage/images/promos/apple-watch-ultra-4/promo_apple_watch_ultra_4_preorder__fvnta8sy0wa6_large.jpg",
+   "country": "pl",
+   "page": "https://www.apple.com/pl/",
+   "caption": "Apple Watch Ultra 4 z kopert\u0105 z tytanu w kolorze naturalnym, prawy bok urz\u0105dzenia, pokr\u0119t\u0142o Digital Crown, wystaj\u0105cy przycisk boczny, tarcza cyfrowa, pasek Ocean w kolorze p\u00f3\u0142przezroczystym szarym"
+  },
+  {
+   "url": "https://www.apple.com/mideast/homepage/promos/apple-watch-ultra-4/images/ar/promo_apple_watch_ultra_4_preorder__fvnta8sy0wa6_large.jpg",
+   "country": "sa-ar",
+   "page": "https://www.apple.com/sa-ar/",
+   "caption": "\u0633\u0627\u0639\u0629 Apple Watch Ultra 4\u060c \u0625\u0637\u0627\u0631 \u0645\u0646 \u0627\u0644\u062a\u064a\u062a\u0627\u0646\u064a\u0648\u0645\u060c \u0644\u0648\u0646 \u0637\u0628\u064a\u0639\u064a\u060c \u0627\u0644\u062c\u0647\u0629 \u0627\u0644\u062e\u0627\u0631\u062c\u064a\u0629 \u0627\u0644\u064a\u0645\u0646\u0649\u060c \u0627\u0644\u062a\u0627\u062c \u0627\u0644\u0631\u0642\u0645\u064a\u060c \u0632\u0631 \u062c\u0627\u0646\u0628\u064a \u0646\u0627\u0641\u0631\u060c \u0648\u0627\u062c\u0647\u0629 \u0627\u0644\u0633\u0627\u0639\u0629 \u0627\u0644\u0631\u0642\u0645\u064a\u0629\u060c \u062d\u0632\u0627\u0645 \u0627\u0644\u0645\u062d\u064a\u0637 \u0628\u0644\u0648\u0646 \u0631\u0645\u0627\u062f\u064a \u0634\u0628\u0647 \u0634\u0641\u0627\u0641"
+  },
+  {
+   "url": "https://www.apple.com/sg/homepage/images/apple-watch-ultra-4/promo_apple_watch_ultra_4__e4r3qertak2u_large.jpg",
+   "country": "sg",
+   "page": "https://www.apple.com/sg/",
+   "caption": "Apple Watch Ultra 4, titanium case, natural color, right exterior, Digital Crown, raised side button, digital watch face, translucent gray Ocean Band"
+  },
+  {
+   "url": "https://www.apple.com/tr/homepage/built_includes/promos/apple-watch-ultra-4/images/promo_apple_watch_ultra_4_preorder__fvnta8sy0wa6_large.jpg",
+   "country": "tr",
+   "page": "https://www.apple.com/tr/",
+   "caption": "Apple Watch Ultra 4, titanyum kasa, nat\u00fcrel renk, sa\u011fdan d\u0131\u015f g\u00f6r\u00fcn\u00fcm, Digital Crown, \u00e7\u0131k\u0131nt\u0131l\u0131 yan d\u00fc\u011fme, dijital saat kadran\u0131, Ocean Kordon, buzlu gri renk"
+  },
+  {
+   "url": "https://www.apple.com/vn/homepage/images/apple-watch-ultra-4/promo_apple_watch_ultra_4__e4r3qertak2u_large.jpg",
+   "country": "vn",
+   "page": "https://www.apple.com/vn/",
+   "caption": "Apple Watch Ultra 4, titanium case, natural color, right exterior, Digital Crown, raised side button, digital watch face, translucent gray Ocean Band"
+  }
+ ]
+}
